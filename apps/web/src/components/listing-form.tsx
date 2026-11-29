@@ -249,7 +249,7 @@ export function ListingForm({ creatorId, categories, initial }: Props) {
         throw new Error(saveData.error ?? "Save failed");
       }
 
-      let datacutId = saveData.id ?? initial?.id;
+      const datacutId = saveData.id ?? initial?.id;
 
       if (file && datacutId) {
         const objectPath = buildDatacutObjectPath(creatorId, datacutId, file.name);
