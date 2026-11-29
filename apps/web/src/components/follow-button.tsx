@@ -13,10 +13,18 @@ type Props = {
   initialFollowers: string;
 };
 
-function parseFollowerCount(raw: string): number {
+/** null = marketing/unknown string — skip optimistic ±1 (no K-formatter). */
+function parseFollowerCount(raw: string): number | null {
   const n = Number(raw);
-  return Number.isFinite(n) ? n : 0;
+  return Number.isFinite(n) ? n : null;
 }
+
+function assertParseFollowerCount() {
+  if (parseFollowerCount("12") !== 12 || parseFollowerCount("18.4K") !== null || parseFollowerCount("") !== 0) {
+    throw new Error("parseFollowerCount");
+  }
+}
+assertParseFollowerCount();
 
 function readFollowerDisplays(): string[] {
   return Array.from(document.querySelectorAll<HTMLElement>("[data-followers]"), (el) =>
@@ -49,7 +57,9 @@ export function FollowButton({
   const [hydrated, setHydrated] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [followerCount, setFollowerCount] = useState(() => parseFollowerCount(initialFollowers));
+  const [followerCount, setFollowerCount] = useState<number | null>(() =>
+    parseFollowerCount(initialFollowers),
+  );
 
   const isOwn = !!user && !!creatorUserId && user.id === creatorUserId;
 
@@ -111,11 +121,13 @@ export function FollowButton({
 
     const next = !following;
     const prevCount = followerCount;
-    const prevDisplays = readFollowerDisplays();
-    const nextCount = Math.max(0, prevCount + (next ? 1 : -1));
+    const prevDisplays = prevCount !== null ? readFollowerDisplays() : null;
     setFollowing(next);
-    setFollowerCount(nextCount);
-    paintFollowerCounts(nextCount);
+    if (prevCount !== null) {
+      const nextCount = Math.max(0, prevCount + (next ? 1 : -1));
+      setFollowerCount(nextCount);
+      paintFollowerCounts(nextCount);
+    }
     setBusy(true);
 
     try {
@@ -136,8 +148,10 @@ export function FollowButton({
       }
     } catch (err) {
       setFollowing(!next);
-      setFollowerCount(prevCount);
-      restoreFollowerDisplays(prevDisplays);
+      if (prevDisplays && prevCount !== null) {
+        setFollowerCount(prevCount);
+        restoreFollowerDisplays(prevDisplays);
+      }
       setError(formatClientError(err, next ? "Couldn't follow" : "Couldn't unfollow"));
     } finally {
       setBusy(false);
@@ -160,7 +174,7 @@ export function FollowButton({
         className={following ? "follow-button following" : "follow-button"}
         aria-pressed={following}
         aria-label={ariaLabel}
-        disabled={busy || authLoading}
+        disabled={busy || authLoading || (!!user && !hydrated)}
         onClick={() => void toggle()}
       >
         {label}
