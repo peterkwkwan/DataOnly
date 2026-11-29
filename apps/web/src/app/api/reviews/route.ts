@@ -96,14 +96,19 @@ export async function GET(request: Request) {
 
   const nameByUser = new Map<string, string | null>();
   if (userIds.length > 0) {
-    const { data: profiles } = await admin
+    const { data: profiles, error: profilesError } = await admin
       .from("profiles")
       .select("id, display_name")
       .in("id", userIds);
-    for (const p of profiles ?? []) {
-      const name =
-        typeof p.display_name === "string" ? p.display_name.trim() || null : null;
-      nameByUser.set(p.id as string, name);
+    if (profilesError) {
+      console.error("[reviews] profiles lookup failed", profilesError.message);
+      // shortcut: names fall back to "Buyer" until service_role profiles GRANT is pasted
+    } else {
+      for (const p of profiles ?? []) {
+        const name =
+          typeof p.display_name === "string" ? p.display_name.trim() || null : null;
+        nameByUser.set(p.id as string, name);
+      }
     }
   }
 

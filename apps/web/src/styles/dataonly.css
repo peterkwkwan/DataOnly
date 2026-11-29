@@ -4322,6 +4322,10 @@ code {
   gap: 8px;
   align-items: center;
 }
+/* empty-hint elsewhere uses margin-top: 24px — kill it so stars + meta share one row center */
+.review-item-head .empty-hint {
+  margin: 0;
+}
 
 .receipt-page {
   max-width: 720px;
