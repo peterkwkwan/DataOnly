@@ -1,18 +1,27 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { DatacutCard } from "@/components/datacut-card";
 import { Icon } from "@/components/icons";
 import { SearchBox } from "@/components/search-box";
+import { SearchResults } from "@/components/search-results";
 import { getCatalog } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Search",
 };
 
-type Props = { searchParams: Promise<{ q?: string }> };
+type Props = {
+  searchParams: Promise<{
+    q?: string;
+    sort?: string;
+    format?: string | string[];
+    license?: string | string[];
+    type?: string;
+  }>;
+};
 
 export default async function SearchPage({ searchParams }: Props) {
-  const { q = "" } = await searchParams;
+  const params = await searchParams;
+  const q = params.q ?? "";
   const catalog = await getCatalog();
   const results = await catalog.search(q);
   const empty =
@@ -28,7 +37,7 @@ export default async function SearchPage({ searchParams }: Props) {
       <div className="page-intro">
         <span className="kicker">Search</span>
         <h1>{q ? `Results for “${q}”` : "Search DataOnly"}</h1>
-        <p>Search categories, industries, creators, and datacuts from the live or mock catalog.</p>
+        <p>Search categories, creators, and datacuts from the live or mock catalog.</p>
       </div>
       <SearchBox initialQuery={q} />
       {empty ? (
@@ -69,59 +78,12 @@ export default async function SearchPage({ searchParams }: Props) {
           </div>
         </div>
       ) : (
-        <>
-          {results.categories.length > 0 && (
-            <>
-              <div className="results-header">
-                <div>
-                  <h2>Categories</h2>
-                  <span>{results.categories.length}</span>
-                </div>
-              </div>
-              <div className="filter-row" style={{ marginBottom: 36 }}>
-                {results.categories.map((c) => (
-                  <Link key={c.id} href={`/explore/${c.slug}`}>
-                    {c.name}
-                  </Link>
-                ))}
-              </div>
-            </>
-          )}
-          {results.creators.length > 0 && (
-            <>
-              <div className="results-header">
-                <div>
-                  <h2>Creators</h2>
-                  <span>{results.creators.length}</span>
-                </div>
-              </div>
-              <div className="filter-row" style={{ marginBottom: 36 }}>
-                {results.creators.map((c) => (
-                  <Link key={c.id} href={`/creators/${c.slug}`}>
-                    {c.name}
-                    {c.verified ? (
-                      <>
-                        {" "}
-                        <Icon name="shield" size={13} />
-                      </>
-                    ) : null}
-                  </Link>
-                ))}
-              </div>
-            </>
-          )}
-          <div className="results-header">
-            <div>
-              <h2>Datacuts</h2>
-              <span>{results.datacuts.length} results</span>
-            </div>
-          </div>
-          <div className="datacut-grid page-grid">
-            {results.datacuts.map((cut) => (
-              <DatacutCard key={cut.id} cut={cut} />
-            ))}
-          </div>
-        </>
+        <SearchResults
+          q={q}
+          datacuts={results.datacuts}
+          creators={results.creators}
+          categories={results.categories}
+        />
       )}
     </section>
   );

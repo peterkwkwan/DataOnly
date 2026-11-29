@@ -26,7 +26,7 @@ export default async function HomePage() {
           <p>
             Discover unique, expert-curated datasets from verified creators across every industry.
           </p>
-          <HeroSearch />
+          <HeroSearch categories={categories} />
           <div className="popular-searches">
             <span>Popular:</span> consumer trends, healthcare, machine learning
           </div>

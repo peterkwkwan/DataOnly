@@ -20,16 +20,12 @@ export default function SearchScreen() {
   const [query, setQuery] = useState("");
   const categories = catalog.getCategories();
 
-  const filteredCategories = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return categories;
-    return categories.filter((c) => c.name.toLowerCase().includes(q));
-  }, [categories, query]);
-
   const hits = useMemo(() => {
     if (!query.trim()) return null;
     return catalog.search(query);
   }, [query]);
+
+  const idleCategories = categories.slice(0, 6);
 
   return (
     <Screen>
@@ -58,52 +54,108 @@ export default function SearchScreen() {
             </View>
           </View>
 
-          <Text style={styles.label}>
-            {query ? "MATCHING INDUSTRIES" : "POPULAR INDUSTRIES"}
-          </Text>
-          <View style={styles.categoryList}>
-            {filteredCategories.map((category) => (
-              <Pressable
-                key={category.id}
-                style={styles.categoryRow}
-                onPress={() => {
-                  router.back();
-                  router.push(`/explore/${category.slug}`);
-                }}
-              >
-                <View style={[styles.categoryIcon, { backgroundColor: category.color }]}>
-                  <IndustryMark name={category.icon} size={16} />
-                </View>
-                <View style={styles.categoryCopy}>
-                  <Text style={styles.categoryName}>{category.name}</Text>
-                  <Text style={styles.categoryMeta}>{category.count} datacuts</Text>
-                </View>
-                <Glyph name="arrow" size={16} color={colors.muted} />
-              </Pressable>
-            ))}
-          </View>
-
-          {hits ? (
-            <View style={styles.hits}>
-              <Text style={styles.label}>DATACUTS</Text>
-              {hits.datacuts.map((cut) => (
-                <ResultRow key={cut.id} cut={cut} />
-              ))}
-              {hits.datacuts.length === 0 ? (
-                <Text style={styles.emptyHint}>No datacuts match “{query}”.</Text>
-              ) : null}
-            </View>
-          ) : (
-            <View style={styles.recent}>
-              <Text style={styles.label}>RECENT SEARCHES</Text>
-              <View style={styles.recentRow}>
-                {RECENT.map((item) => (
-                  <Pressable key={item} style={styles.recentChip} onPress={() => setQuery(item)}>
-                    <Text style={styles.recentText}>{item}</Text>
-                    <Glyph name="close" size={12} color={colors.muted} />
+          {!hits ? (
+            <>
+              <Text style={styles.label}>POPULAR CATEGORIES</Text>
+              <View style={styles.categoryList}>
+                {idleCategories.map((category) => (
+                  <Pressable
+                    key={category.id}
+                    style={styles.categoryRow}
+                    onPress={() => {
+                      router.back();
+                      router.push(`/explore/${category.slug}`);
+                    }}
+                  >
+                    <View style={[styles.categoryIcon, { backgroundColor: category.color }]}>
+                      <IndustryMark name={category.icon} size={16} />
+                    </View>
+                    <View style={styles.categoryCopy}>
+                      <Text style={styles.categoryName}>{category.name}</Text>
+                      <Text style={styles.categoryMeta}>{category.count} datacuts</Text>
+                    </View>
+                    <Glyph name="arrow" size={16} color={colors.muted} />
                   </Pressable>
                 ))}
               </View>
+              <View style={styles.recent}>
+                <Text style={styles.label}>RECENT SEARCHES</Text>
+                <View style={styles.recentRow}>
+                  {RECENT.map((item) => (
+                    <Pressable key={item} style={styles.recentChip} onPress={() => setQuery(item)}>
+                      <Text style={styles.recentText}>{item}</Text>
+                      <Glyph name="close" size={12} color={colors.muted} />
+                    </Pressable>
+                  ))}
+                </View>
+              </View>
+            </>
+          ) : (
+            <View style={styles.hits}>
+              {hits.datacuts.length > 0 ? (
+                <>
+                  <Text style={styles.label}>DATACUTS</Text>
+                  {hits.datacuts.map((cut) => (
+                    <ResultRow key={cut.id} cut={cut} />
+                  ))}
+                </>
+              ) : null}
+
+              {hits.creators.length > 0 ? (
+                <>
+                  <Text style={styles.label}>CREATORS</Text>
+                  {hits.creators.map((creator) => (
+                    <Pressable
+                      key={creator.id}
+                      style={styles.categoryRow}
+                      onPress={() => {
+                        router.back();
+                        router.push(`/creators/${creator.slug}`);
+                      }}
+                    >
+                      <View style={[styles.categoryIcon, { backgroundColor: creator.color }]}>
+                        <Text style={styles.initials}>{creator.initials}</Text>
+                      </View>
+                      <View style={styles.categoryCopy}>
+                        <Text style={styles.categoryName}>{creator.name}</Text>
+                        <Text style={styles.categoryMeta}>{creator.specialty}</Text>
+                      </View>
+                      <Glyph name="arrow" size={16} color={colors.muted} />
+                    </Pressable>
+                  ))}
+                </>
+              ) : null}
+
+              {hits.categories.length > 0 ? (
+                <>
+                  <Text style={styles.label}>CATEGORIES</Text>
+                  <View style={styles.categoryList}>
+                    {hits.categories.map((category) => (
+                      <Pressable
+                        key={category.id}
+                        style={styles.categoryRow}
+                        onPress={() => {
+                          router.back();
+                          router.push(`/explore/${category.slug}`);
+                        }}
+                      >
+                        <View style={[styles.categoryIcon, { backgroundColor: category.color }]}>
+                          <IndustryMark name={category.icon} size={16} />
+                        </View>
+                        <View style={styles.categoryCopy}>
+                          <Text style={styles.categoryName}>{category.name}</Text>
+                          <Text style={styles.categoryMeta}>{category.count} datacuts</Text>
+                        </View>
+                        <Glyph name="arrow" size={16} color={colors.muted} />
+                      </Pressable>
+                    ))}
+                  </View>
+                </>
+              ) : null}
+
+              {!hits.datacuts.length && !hits.creators.length && !hits.categories.length ? (
+                <Text style={styles.emptyHint}>No matches for “{query}”.</Text>
+              ) : null}
             </View>
           )}
         </ScrollView>
@@ -195,6 +247,11 @@ const styles = StyleSheet.create({
     color: "#89948e",
     fontSize: 8,
     marginTop: 3,
+  },
+  initials: {
+    fontSize: 11,
+    fontWeight: "700",
+    color: colors.ink,
   },
   hits: {
     marginTop: 8,

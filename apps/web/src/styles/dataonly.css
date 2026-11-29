@@ -588,8 +588,16 @@
   gap: 10px;
   color: var(--ink);
 }
-.suggestions button:hover {
+.suggestions button:hover,
+.suggestions button.active {
   background: #f1f4ed;
+}
+.suggestions-label + .suggestions-label {
+  margin-top: 8px;
+}
+.category-layout aside .checkbox.checked {
+  background: var(--ink);
+  border-color: var(--ink);
 }
 .suggestion-icon {
   width: 36px;

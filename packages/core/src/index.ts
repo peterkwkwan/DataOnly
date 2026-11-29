@@ -59,6 +59,32 @@ export {
   serializeExploreQuery,
 } from "./explore-query";
 export type { ExploreQuery, ExploreSort } from "./explore-query";
+export {
+  AUTOCOMPLETE_CAPS,
+  assertAutocompleteCaps,
+  buildAutocompleteSuggestions,
+} from "./autocomplete";
+export {
+  assertSearchRelevance,
+  scoreDatacutRelevance,
+  scoreNameMatch,
+  sortCategoriesByRelevance,
+  sortCreatorsByRelevance,
+  sortDatacutsByRelevance,
+} from "./search-relevance";
+export {
+  applySearchCategories,
+  applySearchCreators,
+  applySearchDatacuts,
+  assertSearchPageQuery,
+  DEFAULT_SEARCH_SORT,
+  parseSearchPageQuery,
+  SEARCH_SORT_OPTIONS,
+  SEARCH_SORTS,
+  SEARCH_TYPES,
+  serializeSearchPageQuery,
+} from "./search-query";
+export type { SearchPageQuery, SearchSort, SearchType } from "./search-query";
 export { hasSupabaseEnv, resolveSupabaseEnv } from "./supabase/env";
 export { createSupabaseClient } from "./supabase/client";
 export {

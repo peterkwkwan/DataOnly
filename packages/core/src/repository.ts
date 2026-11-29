@@ -1,8 +1,8 @@
+import { buildAutocompleteSuggestions } from "./autocomplete";
 import {
   categories,
   creators,
   datacuts,
-  EXTRA_INDUSTRIES,
   INITIAL_SAVED_IDS,
 } from "./mock-data";
 import type {
@@ -68,57 +68,12 @@ export const mockCatalog: CatalogRepository = {
   },
 
   searchAutocomplete(query) {
-    const q = normalize(query);
-    const suggestions: AutocompleteSuggestion[] = [];
-
-    for (const category of categories) {
-      if (!q || normalize(category.name).includes(q)) {
-        suggestions.push({
-          kind: "category",
-          label: category.name,
-          href: `/explore/${category.slug}`,
-          subtitle: `${category.count} datacuts`,
-        });
-      }
-    }
-
-    for (const industry of EXTRA_INDUSTRIES) {
-      if (!q || normalize(industry).includes(q)) {
-        if (!suggestions.some((s) => normalize(s.label) === normalize(industry))) {
-          suggestions.push({
-            kind: "industry",
-            label: industry,
-            href: `/search?q=${encodeURIComponent(industry)}`,
-            subtitle: `Browse ${industry.toLowerCase()} data`,
-          });
-        }
-      }
-    }
-
-    if (q) {
-      for (const cut of datacuts) {
-        if (normalize(cut.title).includes(q)) {
-          suggestions.push({
-            kind: "datacut",
-            label: cut.title,
-            href: `/datacuts/${cut.slug}`,
-            subtitle: cut.creatorName,
-          });
-        }
-      }
-      for (const creator of creators) {
-        if (normalize(creator.name).includes(q)) {
-          suggestions.push({
-            kind: "creator",
-            label: creator.name,
-            href: `/creators/${creator.slug}`,
-            subtitle: creator.specialty,
-          });
-        }
-      }
-    }
-
-    return suggestions.slice(0, 8);
+    return buildAutocompleteSuggestions({
+      query,
+      categories,
+      creators,
+      datacuts,
+    });
   },
 
   search(query) {
