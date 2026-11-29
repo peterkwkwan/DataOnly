@@ -39,6 +39,7 @@ export function NotificationsBell() {
   const [rows, setRows] = useState<NotificationRow[]>([]);
   const [listLoading, setListLoading] = useState(false);
   const [listError, setListError] = useState<string | null>(null);
+  const [clearing, setClearing] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const listGen = useRef(0);
   const countGen = useRef(0);
@@ -122,7 +123,7 @@ export function NotificationsBell() {
         .from("notifications")
         .select("id, title, body, href, read_at, created_at")
         .order("created_at", { ascending: false })
-        .limit(20);
+        .limit(5);
       if (gen !== listGen.current) return;
       if (error) {
         setRows([]);
@@ -147,6 +148,31 @@ export function NotificationsBell() {
       setListError(formatClientError(err, "Couldn't load notifications"));
     } finally {
       if (gen === listGen.current) setListLoading(false);
+    }
+  }
+
+  async function clearAll() {
+    if (clearing || !isSupabaseConfigured()) return;
+    setClearing(true);
+    setListError(null);
+    try {
+      const supabase = createBrowserSupabaseClient();
+      const readAt = new Date().toISOString();
+      const { error } = await supabase
+        .from("notifications")
+        .update({ read_at: readAt })
+        .is("read_at", null);
+      if (error) {
+        setListError(formatClientError(error, "Couldn't clear notifications"));
+        return;
+      }
+      countGen.current += 1;
+      setUnread(0);
+      setRows([]);
+    } catch (err) {
+      setListError(formatClientError(err, "Couldn't clear notifications"));
+    } finally {
+      setClearing(false);
     }
   }
 
@@ -189,12 +215,22 @@ export function NotificationsBell() {
           role="dialog"
           aria-label="Notifications"
         >
-          <p className="notifications-panel-title">Notifications</p>
+          <div className="notifications-panel-header">
+            <p className="notifications-panel-title">Notifications</p>
+            <button
+              type="button"
+              className="text-button notifications-clear"
+              disabled={clearing || (rows.length === 0 && unread === 0)}
+              onClick={() => void clearAll()}
+            >
+              Clear
+            </button>
+          </div>
           {listError ? <p className="form-error">{listError}</p> : null}
           {!listError && !listLoading && rows.length === 0 ? (
             <p className="notifications-empty">No notifications yet.</p>
           ) : null}
-          {rows.length > 0 ? (
+          {!listError ? (
             <div className="account-menu-items">
               {rows.map((row) => (
                 <Link
@@ -212,6 +248,13 @@ export function NotificationsBell() {
                   </span>
                 </Link>
               ))}
+              <Link
+                href="/notifications"
+                className="account-menu-item notifications-view-all"
+                onClick={() => setOpen(false)}
+              >
+                View all
+              </Link>
             </div>
           ) : null}
         </div>

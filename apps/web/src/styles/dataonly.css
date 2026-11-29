@@ -323,11 +323,26 @@
   max-height: min(70vh, 420px);
   overflow-y: auto;
 }
+.notifications-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px 6px;
+}
 .notifications-panel-title {
   margin: 0;
-  padding: 8px 12px 6px;
   font: 700 14px "DM Sans", sans-serif;
   color: var(--ink);
+}
+.notifications-clear {
+  padding: 0;
+  font-size: 13px;
+  color: #7a8680;
+}
+.notifications-clear:disabled {
+  opacity: 0.45;
+  cursor: default;
 }
 .notifications-empty,
 .notifications-panel .form-error {
@@ -339,6 +354,11 @@
 }
 .notification-row {
   align-items: flex-start;
+}
+.notifications-view-all {
+  justify-content: center;
+  font-weight: 600;
+  color: #7a8680;
 }
 .notification-copy {
   display: flex;
@@ -360,6 +380,29 @@
   border-radius: 50%;
   background: var(--lime);
   flex-shrink: 0;
+}
+.notification-dot-spacer {
+  width: 6px;
+  flex-shrink: 0;
+}
+.notifications-page-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 640px;
+}
+.notification-page-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 4px;
+  border-bottom: 1px solid rgba(16, 27, 24, 0.08);
+  color: inherit;
+  text-decoration: none;
+}
+.notification-page-row:hover,
+.notification-page-row:focus-visible {
+  background: rgba(16, 27, 24, 0.03);
 }
 .account-menu-header {
   display: flex;
