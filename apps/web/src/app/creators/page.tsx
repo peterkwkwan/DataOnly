@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FollowButton } from "@/components/follow-button";
 import { Icon } from "@/components/icons";
 import { getCatalog } from "@/lib/catalog";
 
@@ -46,9 +47,13 @@ export default async function CreatorsPage() {
               <div className="large-avatar" style={{ background: creator.color }}>
                 {creator.initials}
               </div>
-              <button type="button" className="follow-button">
-                Follow
-              </button>
+              <FollowButton
+                creatorId={creator.id}
+                creatorSlug={creator.slug}
+                creatorUserId={creator.userId}
+                creatorName={creator.name}
+                initialFollowers={creator.followers}
+              />
               <h2 className="creator-title">
                 <Link href={`/creators/${creator.slug}`}>{creator.name}</Link>
                 {creator.verified ? <Icon name="shield" size={16} /> : null}
