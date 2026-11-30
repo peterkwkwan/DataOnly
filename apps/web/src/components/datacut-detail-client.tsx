@@ -58,6 +58,7 @@ export function DatacutDetailClient({
   const [sampleBusy, setSampleBusy] = useState(false);
   const [sampleError, setSampleError] = useState<string | null>(null);
   const [banner, setBanner] = useState<string | null>(null);
+  const [needsSignInAfterPay, setNeedsSignInAfterPay] = useState(false);
   const [receiptHref, setReceiptHref] = useState<string | null>(null);
   const [shareHint, setShareHint] = useState<string | null>(null);
   const [sharePop, setSharePop] = useState(false);
@@ -166,33 +167,68 @@ export function DatacutDetailClient({
 
     async function confirmAndRefresh() {
       setBanner("Payment received. Activating access…");
-      if (sessionId?.startsWith("cs_") && configured && user) {
+      setNeedsSignInAfterPay(false);
+
+      // Confirm even when logged out — service_role upserts for session metadata buyer.
+      if (sessionId?.startsWith("cs_") && configured) {
         try {
           const res = await fetch("/api/stripe/confirm", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ sessionId }),
           });
-          const data = (await res.json()) as { ok?: boolean; error?: string };
+          const data = (await res.json()) as {
+            ok?: boolean;
+            error?: string;
+            needsSignIn?: boolean;
+          };
           if (cancelled) return;
           if (res.ok && data.ok) {
-            setBanner("Payment received. Access is active.");
+            if (!user || data.needsSignIn) {
+              setNeedsSignInAfterPay(true);
+              setBanner(
+                "Payment received. Sign in with the same account to unlock Download.",
+              );
+            } else {
+              setBanner("Payment received. Access is active.");
+            }
           } else {
             console.error("[checkout confirm]", data.error ?? res.status);
-            setBanner(
-              "Payment received. Access usually activates within a few seconds — refresh if it doesn’t.",
-            );
+            if (!user) {
+              setNeedsSignInAfterPay(true);
+              setBanner(
+                "Payment received. Sign in with the same account to unlock Download.",
+              );
+            } else {
+              setBanner(
+                "Payment received. Access usually activates within a few seconds — refresh if it doesn’t.",
+              );
+            }
           }
         } catch (err) {
           console.error("[checkout confirm]", err);
           if (!cancelled) {
-            setBanner(
-              "Payment received. Access usually activates within a few seconds — refresh if it doesn’t.",
-            );
+            if (!user) {
+              setNeedsSignInAfterPay(true);
+              setBanner(
+                "Payment received. Sign in with the same account to unlock Download.",
+              );
+            } else {
+              setBanner(
+                "Payment received. Access usually activates within a few seconds — refresh if it doesn’t.",
+              );
+            }
           }
         }
       } else if (!cancelled) {
-        setBanner("Payment received. Access usually activates within a few seconds.");
+        if (!user) {
+          setNeedsSignInAfterPay(true);
+          setBanner(
+            "Payment received. Sign in with the same account to unlock Download.",
+          );
+        } else {
+          setBanner("Payment received. Access usually activates within a few seconds.");
+        }
       }
       if (!cancelled) {
         const href = await resolveReceiptHref();
@@ -378,7 +414,23 @@ export function DatacutDetailClient({
             {banner ? (
               <p className="empty-hint">
                 {banner}
-                {receiptHref ? (
+                {needsSignInAfterPay ? (
+                  <>
+                    {" "}
+                    <Link
+                      href={`/auth/sign-in?next=${encodeURIComponent(
+                        `/datacuts/${cut.slug}?checkout=success${
+                          searchParams.get("session_id")
+                            ? `&session_id=${searchParams.get("session_id")}`
+                            : ""
+                        }`,
+                      )}`}
+                    >
+                      Sign in
+                    </Link>
+                  </>
+                ) : null}
+                {receiptHref && user ? (
                   <>
                     {" "}
                     <Link href={receiptHref}>View receipt</Link>

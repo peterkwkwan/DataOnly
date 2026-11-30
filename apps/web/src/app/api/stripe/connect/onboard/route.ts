@@ -12,7 +12,7 @@ import { createServerSupabaseClient } from "@/lib/supabase/server";
  * (recipient + Express Dashboard) and returns a v2 Account Link URL
  * for hosted onboarding / continuing KYC.
  */
-export async function POST() {
+export async function POST(request: Request) {
   if (!isStripeConfigured()) {
     return NextResponse.json(
       {
@@ -87,7 +87,7 @@ export async function POST() {
     }
   }
 
-  const origin = appOrigin();
+  const origin = appOrigin(request);
   try {
     const link = await createConnectOnboardingLinkV2({
       accountId,

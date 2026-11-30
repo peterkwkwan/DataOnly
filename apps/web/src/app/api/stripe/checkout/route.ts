@@ -180,16 +180,18 @@ export async function POST(request: Request) {
 
   const fee = platformFeeCents(amountCents);
   const license = cut.license === "commercial" ? "commercial" : "personal";
-  const origin = appOrigin();
+  // Pass request so success/cancel use the buyer’s host (not VERCEL_URL’s cookie-less deploy URL).
+  const origin = appOrigin(request);
   const successUrl = mobileReturnUrl
     ? mobileCheckoutBridgeUrl({
         to: mobileReturnUrl,
         status: "success",
         includeSessionPlaceholder: true,
+        request,
       })
     : `${origin}/datacuts/${cut.slug}?checkout=success&session_id={CHECKOUT_SESSION_ID}`;
   const cancelUrl = mobileReturnUrl
-    ? mobileCheckoutBridgeUrl({ to: mobileReturnUrl, status: "cancel" })
+    ? mobileCheckoutBridgeUrl({ to: mobileReturnUrl, status: "cancel", request })
     : `${origin}/datacuts/${cut.slug}?checkout=cancel`;
   const stripe = getStripe();
 

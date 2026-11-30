@@ -18,6 +18,10 @@ type Body = {
  * Buyer-side recovery: after Checkout success_url lands with session_id,
  * confirm the paid session against Stripe and upsert the entitlement.
  * Same write path as the webhook (service_role). Safe to call repeatedly.
+ *
+ * Auth is preferred (ownership check) but not required: a logged-out return
+ * (cookie-less deploy host) can still grant the buyer in session metadata so
+ * Download appears after they sign back in.
  */
 export async function POST(request: Request) {
   if (!isStripeConfigured()) {
@@ -52,9 +56,6 @@ export async function POST(request: Request) {
   }
 
   const { user } = await getAuthedRequest(request);
-  if (!user) {
-    return NextResponse.json({ error: "Sign in required", code: "auth_required" }, { status: 401 });
-  }
 
   const stripe = getStripe();
   let session;
@@ -83,7 +84,13 @@ export async function POST(request: Request) {
       ? session.client_reference_id.trim()
       : "";
   const buyerId = metaUser || clientRef;
-  if (!buyerId || buyerId !== user.id) {
+  if (!buyerId) {
+    return NextResponse.json(
+      { error: "Checkout session missing buyer id", code: "missing_buyer" },
+      { status: 400 },
+    );
+  }
+  if (user && buyerId !== user.id) {
     return NextResponse.json(
       { error: "This Checkout session does not belong to the signed-in user", code: "forbidden" },
       { status: 403 },
@@ -95,6 +102,7 @@ export async function POST(request: Request) {
     return NextResponse.json({
       ok: true,
       entitled: true,
+      needsSignIn: !user,
       sessionId: result.sessionId,
       datacutId: result.datacutId,
     });

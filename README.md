@@ -180,7 +180,7 @@ npm run seed:help
 | `STRIPE_SECRET_KEY` | `apps/web/.env.local` (server-only) | Stripe secret key |
 | `STRIPE_WEBHOOK_SECRET` | `apps/web/.env.local` (server-only) | Webhook signing secret (`whsec_…`) |
 | `STRIPE_PLATFORM_FEE_PERCENT` | optional, default `10` | Platform fee % of listing price |
-| `NEXT_PUBLIC_APP_URL` | optional | Canonical origin for Checkout / Connect return URLs (defaults to `http://localhost:3000`) |
+| `NEXT_PUBLIC_APP_URL` | **required on Vercel** | Stable origin for Checkout / Connect return URLs (e.g. `https://data-only.vercel.app`). Do **not** use a unique `*-*.vercel.app` deploy URL — auth cookies won’t follow. Falls back to request Host, then `VERCEL_PROJECT_PRODUCTION_URL`, then localhost. |
 | `EXPO_PUBLIC_SUPABASE_URL` | `apps/mobile/.env` | Mobile Supabase auth (same project as web) |
 | `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | `apps/mobile/.env` | Mobile publishable key |
 | `EXPO_PUBLIC_API_URL` | `apps/mobile/.env` | Web origin for `/api/stripe/*` + `/api/entitlements/*` |

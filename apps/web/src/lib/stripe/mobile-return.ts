@@ -23,8 +23,9 @@ export function mobileCheckoutBridgeUrl(opts: {
   to: string;
   status: "success" | "cancel";
   includeSessionPlaceholder?: boolean;
+  request?: Request;
 }): string {
-  const origin = appOrigin();
+  const origin = appOrigin(opts.request);
   const params = new URLSearchParams({
     to: opts.to,
     status: opts.status,
