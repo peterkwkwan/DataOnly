@@ -8,6 +8,7 @@ import {
 } from "@dataonly/core";
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { CardBrandMark } from "@/components/card-brand-mark";
 import { Icon } from "@/components/icons";
 import { MenuSelect } from "@/components/menu-select";
 import {
@@ -581,7 +582,8 @@ function PaymentMethod({ userId }: { userId: string }) {
               />
               {number.replace(/\s+/g, "").length > 0 ? (
                 <span className="payment-card-brand" aria-live="polite">
-                  {liveBrand}
+                  <CardBrandMark brand={liveBrand} />
+                  <span>{liveBrand}</span>
                 </span>
               ) : null}
             </span>

@@ -3461,17 +3461,24 @@ footer button {
   min-width: 0;
 }
 .payment-card-number-field input {
-  padding-right: 6.5rem;
+  padding-right: 8.75rem;
 }
 .payment-card-brand {
   position: absolute;
-  right: 14px;
+  right: 12px;
   top: 50%;
   transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-size: 13px;
   font-weight: 600;
   color: var(--muted);
   pointer-events: none;
+}
+.payment-card-brand svg {
+  display: block;
+  flex-shrink: 0;
 }
 /* large-avatar is absolute on the store card; keep this preview in the form flow */
 .account-profile-form .large-avatar {
