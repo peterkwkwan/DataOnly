@@ -6,6 +6,7 @@ import {
   type AsyncCatalogRepository,
   type CatalogRepository,
 } from "@dataonly/core";
+import { connection } from "next/server";
 import { getSupabasePublicEnv, isSupabaseConfigured } from "@/lib/supabase/config";
 
 /**
@@ -18,8 +19,13 @@ export const catalog: CatalogRepository = mockCatalog;
  * Async catalog for public server pages.
  * Uses the publishable key without cookies (published rows are public under RLS).
  * Falls back to mock when env is missing or the probe query fails.
+ *
+ * Always request-dynamic: without this, Explore/Creators/etc. prerender at build and
+ * Vercel CDN keeps serving that snapshot after SQL seeds land in Supabase.
  */
 export async function getCatalog(): Promise<AsyncCatalogRepository> {
+  await connection();
+
   const env = getSupabasePublicEnv();
   if (!isSupabaseConfigured() || !env) {
     return asAsyncCatalog(mockCatalog);
