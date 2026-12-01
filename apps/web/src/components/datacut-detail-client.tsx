@@ -1,6 +1,6 @@
 "use client";
 
-import type { Datacut } from "@dataonly/core";
+import { CURATED_BY_DATAONLY, isHouseCreator, type Datacut } from "@dataonly/core";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
@@ -67,6 +67,7 @@ export function DatacutDetailClient({
   const [tab, setTab] = useState<"overview" | "reviews">("overview");
   const saved = isSaved(cut.id);
   const verified = creatorVerified || !!cut.creatorVerified;
+  const curated = isHouseCreator({ userId: creatorUserId });
   const isOwner = !!user && !!creatorUserId && user.id === creatorUserId;
   const hasSample = !!cut.sampleStoragePath?.trim();
 
@@ -338,6 +339,7 @@ export function DatacutDetailClient({
           >
             {cut.creatorName}
             {verified ? <Icon name="shield" size={13} /> : null}
+            {curated ? <span className="curated-badge">{CURATED_BY_DATAONLY}</span> : null}
           </Link>
           <span>
             <Icon name="star" size={14} filled /> {liveRating} ({liveReviews})

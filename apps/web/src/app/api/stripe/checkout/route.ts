@@ -12,7 +12,7 @@ import {
   isAllowedMobileReturnUrl,
   mobileCheckoutBridgeUrl,
 } from "@/lib/stripe/mobile-return";
-import { isCreatorConnectReady } from "@/lib/stripe/connect-ready";
+import { resolveCheckoutDestination } from "@/lib/stripe/house-seller";
 import {
   createServiceSupabaseClient,
   hasServiceRoleKey,
@@ -122,10 +122,8 @@ export async function POST(request: Request) {
   }
 
   const creator = creatorRow as CheckoutCreator | null;
-  if (
-    !creator ||
-    !isCreatorConnectReady(creator.stripe_account_id, creator.stripe_charges_enabled)
-  ) {
+  const destination = creator ? resolveCheckoutDestination(creator) : null;
+  if (!creator || !destination) {
     console.error(
       "[stripe checkout] creator not ready for destination charges",
       {
@@ -134,6 +132,10 @@ export async function POST(request: Request) {
         creatorRowFound: Boolean(creator),
         hasStripeAccount: Boolean(creator?.stripe_account_id),
         chargesEnabled: Boolean(creator?.stripe_charges_enabled),
+        houseCreator: creator ? !creator.user_id : false,
+        houseAccountConfigured: Boolean(
+          process.env.STRIPE_HOUSE_CONNECT_ACCOUNT_ID?.trim(),
+        ),
       },
     );
     return NextResponse.json(
@@ -145,7 +147,7 @@ export async function POST(request: Request) {
     );
   }
 
-  const stripeAccountId = creator.stripe_account_id!.trim();
+  const stripeAccountId = destination.accountId;
 
   if (creator.user_id && creator.user_id === user.id) {
     return NextResponse.json({ error: "You cannot purchase your own datacut" }, { status: 400 });

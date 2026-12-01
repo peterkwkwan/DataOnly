@@ -1,6 +1,6 @@
 "use client";
 
-import type { Datacut } from "@dataonly/core";
+import { CURATED_BY_DATAONLY, isHouseCreator, type Datacut } from "@dataonly/core";
 import Link from "next/link";
 import { Art } from "@/components/brand";
 import { Icon } from "@/components/icons";
@@ -17,6 +17,9 @@ export function DatacutCard({ cut }: { cut: Datacut }) {
   const saved = isSaved(cut.id);
   const creator = catalog.getCreators().find((c) => c.id === cut.creatorId);
   const verified = isCreatorVerified(cut);
+  const curated = isHouseCreator({
+    userId: cut.creatorUserId ?? creator?.userId ?? null,
+  });
   const storeHref = creator ? `/creators/${creator.slug}` : `/creators`;
 
   return (
@@ -37,6 +40,7 @@ export function DatacutCard({ cut }: { cut: Datacut }) {
         <Link href={storeHref} className="creator-name">
           {cut.creatorName}
           {verified ? <Icon name="shield" size={13} /> : null}
+          {curated ? <span className="curated-badge">{CURATED_BY_DATAONLY}</span> : null}
         </Link>
         <h3>
           <Link href={`/datacuts/${cut.slug}`}>{cut.title}</Link>

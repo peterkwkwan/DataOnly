@@ -125,6 +125,7 @@ export {
 } from "./verified-sources";
 export type { VerifiedSourcesValidation } from "./verified-sources";
 export { ensureCreatorForUser, initialsFrom } from "./supabase/creator";
+export { CURATED_BY_DATAONLY, isHouseCreator } from "./house-creator";
 export {
   CREATOR_TOS_ACCEPT_LABEL,
   CREATOR_TOS_DRAFT_NOTICE,

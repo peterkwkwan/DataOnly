@@ -107,6 +107,8 @@ export interface Datacut {
   creatorName: string;
   /** From creators.verified join / mock creator record */
   creatorVerified?: boolean;
+  /** From creators.user_id — null ⇒ house / Curated by DataOnly */
+  creatorUserId?: string | null;
   categoryId: string;
   categoryName: string;
   price: number;

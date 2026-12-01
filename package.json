@@ -12,6 +12,8 @@
     "build:web": "npm run build -w @dataonly/web",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "seed:help": "node ./scripts/seed-remote.mjs",
+    "seed:heroes": "node --env-file=apps/web/.env.local ./scripts/seed-marketplace/heroes.mjs",
+    "seed:pipeline": "node ./scripts/seed-marketplace/pipeline.mjs",
     "backfill:entitlement": "node --env-file=apps/web/.env.local ./scripts/backfill-entitlement.mjs"
   }
 }

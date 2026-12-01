@@ -1,3 +1,4 @@
+import { CURATED_BY_DATAONLY, isHouseCreator } from "@dataonly/core";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -77,6 +78,9 @@ export default async function CreatorStorefrontPage({ params }: Props) {
           <h2 className="creator-title">
             {creator.name}
             {creator.verified ? <Icon name="shield" size={16} /> : null}
+            {isHouseCreator(creator) ? (
+              <span className="curated-badge">{CURATED_BY_DATAONLY}</span>
+            ) : null}
           </h2>
           <p>{creator.specialty} · Steam-like shop for expert-curated datacuts.</p>
           {creator.bio.trim() ? <p>{creator.bio}</p> : null}

@@ -2,7 +2,8 @@
 
 export interface Review {
   id: string;
-  userId: string;
+  /** Null for platform-seeded anonymous rows. */
+  userId: string | null;
   datacutId: number;
   rating: number;
   body: string | null;
@@ -11,23 +12,29 @@ export interface Review {
   updatedAt: string;
   /** Public display; never email. Null → UI shows "Buyer". */
   displayName?: string | null;
+  /** Platform-seeded trust filler; hide via kill-switch / env. */
+  isSeeded?: boolean;
 }
 
 export type ReviewRow = {
   id: string;
-  user_id: string;
+  user_id: string | null;
   datacut_id: number;
   rating: number;
   body: string | null;
   visible: boolean;
   created_at: string;
   updated_at: string;
+  is_seeded?: boolean | null;
+  display_name?: string | null;
 };
 
 export function mapReview(
   row: ReviewRow,
   displayName?: string | null,
 ): Review {
+  const seeded = !!row.is_seeded;
+  const seededLabel = row.display_name?.trim() || null;
   return {
     id: row.id,
     userId: row.user_id,
@@ -37,7 +44,10 @@ export function mapReview(
     visible: !!row.visible,
     createdAt: row.created_at,
     updatedAt: row.updated_at,
-    displayName: displayName?.trim() || null,
+    displayName:
+      (displayName?.trim() || null) ??
+      (seeded ? seededLabel || "Anonymous" : null),
+    isSeeded: seeded,
   };
 }
 

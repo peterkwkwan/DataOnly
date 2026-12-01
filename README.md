@@ -65,9 +65,13 @@ Do this in the [Supabase dashboard](https://supabase.com/dashboard) — this rep
    - `supabase/migrations/20260312000000_verification_sources.sql` (adds `sources jsonb` if you already ran init before this column existed)
    - `supabase/migrations/20260313000000_creator_tos.sql` (adds `profiles.tos_accepted_at` + `profiles.tos_version` for Creator ToS acceptance)
    - `supabase/migrations/20260314000000_stripe_entitlements.sql` (Stripe Connect fields + `entitlements` table)
+   - `supabase/migrations/20260315000000_datacut_storage.sql` (private `datacuts` bucket + file columns)
    - `supabase/migrations/20260318000000_service_role_creators_grant.sql` (`service_role` SELECT/UPDATE on `creators` for checkout + Connect webhook)
+   - `supabase/migrations/20260322000000_datacut_sample.sql` / `20260323000000_purchaser_reviews.sql`
    - `supabase/migrations/20260324000000_service_role_datacuts_grant.sql` (`service_role` SELECT/UPDATE on `datacuts` for sample download + reviews summary)
+   - `supabase/migrations/20260331000000_seed_marketplace.sql` (seed verticals + seeded reviews + `source_url`)
    - `supabase/seed.sql` (categories / creators / datacuts from mock)
+   - `supabase/seed-heroes.sql` (~20 curated house heroes; then `npm run seed:heroes -- --upload`)
 
    **Checkout fails with `permission denied for table creators`?** Paste this (same as `20260318000000_service_role_creators_grant.sql`):
 
@@ -180,6 +184,8 @@ npm run seed:help
 | `STRIPE_SECRET_KEY` | `apps/web/.env.local` (server-only) | Stripe secret key |
 | `STRIPE_WEBHOOK_SECRET` | `apps/web/.env.local` (server-only) | Webhook signing secret (`whsec_…`) |
 | `STRIPE_PLATFORM_FEE_PERCENT` | optional, default `10` | Platform fee % of listing price |
+| `STRIPE_HOUSE_CONNECT_ACCOUNT_ID` | `apps/web/.env.local` (server-only) | Shared Connect `acct_…` for house / “Curated by DataOnly” listings (`creators.user_id` null) |
+| `NEXT_PUBLIC_SHOW_SEEDED_REVIEWS` | optional, default `1` | Soft kill-switch for seeded anonymous reviews (`0` hides). Hard kill: `update reviews set visible=false where is_seeded` |
 | `NEXT_PUBLIC_APP_URL` | **required on Vercel** | Stable origin for Checkout / Connect return URLs (e.g. `https://data-only.vercel.app`). Do **not** use a unique `*-*.vercel.app` deploy URL — auth cookies won’t follow. Falls back to request Host, then `VERCEL_PROJECT_PRODUCTION_URL`, then localhost. |
 | `EXPO_PUBLIC_SUPABASE_URL` | `apps/mobile/.env` | Mobile Supabase auth (same project as web) |
 | `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | `apps/mobile/.env` | Mobile publishable key |
@@ -337,6 +343,25 @@ grant select, insert, update, delete on public.entitlements to service_role;
 ### SQL for Storage delivery
 
 Paste `supabase/migrations/20260315000000_datacut_storage.sql` in the Supabase SQL Editor after the entitlements migration. It adds `datacuts.storage_path` / `file_name`, creates the private `datacuts` bucket, and owner-only Storage RLS.
+
+### Seed marketplace (house heroes)
+
+1. Paste `supabase/migrations/20260331000000_seed_marketplace.sql` (climate / ecommerce / geospatial / labor categories, `source_url`, seeded-review columns).
+2. Paste `supabase/seed-heroes.sql` (12 house creators + 20 published heroes + seeded anonymous reviews).
+3. Set `STRIPE_HOUSE_CONNECT_ACCOUNT_ID` to one platform-owned Connect account (charges/transfers enabled).
+4. Upload sample CSV + full ZIP (CSV + `LICENSE` + `README.md`):
+
+```bash
+npm run seed:heroes -- --upload
+```
+
+5. Smoke one hero: open `/datacuts/us-equity-daily-factor-panel` → **Download sample** (no auth) → sign in → **Buy** → webhook entitlement → **Download** full ZIP. Confirm “Curated by DataOnly” on the listing + storefront.
+6. Pipeline scaffold only (no 200 dump): `npm run seed:pipeline` (dry-run). `--apply` writes a plan file after heroes upload is proven.
+
+**Seeded reviews kill-switch**
+
+- Soft: `NEXT_PUBLIC_SHOW_SEEDED_REVIEWS=0`
+- Hard: `update public.reviews set visible = false where is_seeded = true;`
 
 ### SQL for download-gated refunds
 

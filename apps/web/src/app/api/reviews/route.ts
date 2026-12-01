@@ -52,14 +52,24 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: "datacutId query required" }, { status: 400 });
   }
 
+  // Soft kill-switch for seeded anonymous reviews (hard kill: visible=false in SQL).
+  const showSeeded = !["0", "false", "off", "no"].includes(
+    (process.env.NEXT_PUBLIC_SHOW_SEEDED_REVIEWS ?? "1").trim().toLowerCase(),
+  );
+
   const admin = createServiceSupabaseClient();
-  const { data, error } = await admin
+  let listQuery = admin
     .from("reviews")
-    .select("id, user_id, datacut_id, rating, body, visible, created_at, updated_at")
+    .select(
+      "id, user_id, datacut_id, rating, body, visible, created_at, updated_at, is_seeded, display_name",
+    )
     .eq("datacut_id", datacutId)
     .eq("visible", true)
     .order("created_at", { ascending: false })
     .limit(LIST_LIMIT);
+  if (!showSeeded) listQuery = listQuery.eq("is_seeded", false);
+
+  const { data, error } = await listQuery;
 
   if (error) {
     console.error("[reviews] list failed", error.message);
@@ -68,7 +78,13 @@ export async function GET(request: Request) {
   }
 
   const rows = (data ?? []) as ReviewRow[];
-  const userIds = [...new Set(rows.map((r) => r.user_id))];
+  const userIds = [
+    ...new Set(
+      rows
+        .map((r) => r.user_id)
+        .filter((id): id is string => typeof id === "string" && !!id),
+    ),
+  ];
 
   const supabase = await createServerSupabaseClient();
   const {
@@ -79,7 +95,9 @@ export async function GET(request: Request) {
   if (user) {
     const { data: own, error: ownError } = await admin
       .from("reviews")
-      .select("id, user_id, datacut_id, rating, body, visible, created_at, updated_at")
+      .select(
+        "id, user_id, datacut_id, rating, body, visible, created_at, updated_at, is_seeded, display_name",
+      )
       .eq("datacut_id", datacutId)
       .eq("user_id", user.id)
       .maybeSingle();
@@ -90,7 +108,7 @@ export async function GET(request: Request) {
     }
     if (own) {
       mine = mapReview(own as ReviewRow);
-      if (!userIds.includes(user.id)) userIds.push(user.id);
+      if (mine.userId && !userIds.includes(mine.userId)) userIds.push(mine.userId);
     }
   }
 
@@ -113,12 +131,17 @@ export async function GET(request: Request) {
   }
 
   const reviews = rows.map((row) =>
-    mapReview(row, nameByUser.get(row.user_id) ?? null),
+    mapReview(
+      row,
+      row.user_id ? nameByUser.get(row.user_id) ?? null : null,
+    ),
   );
   if (mine) {
     mine = {
       ...mine,
-      displayName: nameByUser.get(mine.userId) ?? null,
+      displayName: mine.userId
+        ? nameByUser.get(mine.userId) ?? null
+        : mine.displayName ?? null,
     };
   }
 

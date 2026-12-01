@@ -12,3 +12,5 @@ figma-make
 apps/mobile/.expo
 apps/web/.next
 *.tsbuildinfo
+scripts/seed-marketplace/.heroes-uploaded.json
+scripts/seed-marketplace/out/
