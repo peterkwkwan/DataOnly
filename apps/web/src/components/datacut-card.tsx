@@ -20,7 +20,8 @@ export function DatacutCard({ cut }: { cut: Datacut }) {
   const curated = isHouseCreator({
     userId: cut.creatorUserId ?? creator?.userId ?? null,
   });
-  const storeHref = creator ? `/creators/${creator.slug}` : `/creators`;
+  const storeSlug = cut.creatorSlug ?? creator?.slug;
+  const storeHref = storeSlug ? `/creators/${storeSlug}` : `/creators`;
 
   return (
     <article className="datacut-card">

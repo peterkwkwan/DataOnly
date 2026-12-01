@@ -70,8 +70,9 @@ Do this in the [Supabase dashboard](https://supabase.com/dashboard) — this rep
    - `supabase/migrations/20260322000000_datacut_sample.sql` / `20260323000000_purchaser_reviews.sql`
    - `supabase/migrations/20260324000000_service_role_datacuts_grant.sql` (`service_role` SELECT/UPDATE on `datacuts` for sample download + reviews summary)
    - `supabase/migrations/20260331000000_seed_marketplace.sql` (seed verticals + seeded reviews + `source_url`)
-   - `supabase/seed.sql` (categories / creators / datacuts from mock)
+   - `supabase/seed.sql` (baseline categories only — no MVP dummy creators/cuts)
    - `supabase/seed-heroes.sql` (~20 curated house heroes; then `npm run seed:heroes -- --upload`)
+   - `supabase/delete-mvp-dummy-catalog.sql` (paste to drop leftover Meridian/Kinetic/… rows from an older seed)
 
    **Checkout fails with `permission denied for table creators`?** Paste this (same as `20260318000000_service_role_creators_grant.sql`):
 

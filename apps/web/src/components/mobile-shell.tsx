@@ -234,34 +234,40 @@ export function MobileShell() {
               <Icon name="users" />
             </Link>
           </header>
-          <div className="m-featured-creator">
-            <div className="m-creator-cover">
-              <span>FEATURED CREATOR</span>
-              <div />
-            </div>
-            <div className="m-creator-info">
-              <div className="large-avatar" style={{ background: creators[0].color }}>
-                {creators[0].initials}
+          {creators[0] ? (
+            <div className="m-featured-creator">
+              <div className="m-creator-cover">
+                <span>FEATURED CREATOR</span>
+                <div />
               </div>
-              <button type="button">Follow</button>
-              <h2>
-                <Link href={`/creators/${creators[0].slug}`}>{creators[0].name}</Link>
-              </h2>
-              {creators[0].verified ? <Verified /> : null}
-              <p>{creators[0].bio}</p>
-              <div>
-                <span>
-                  <b>{creators[0].cuts}</b> Datacuts
-                </span>
-                <span>
-                  <b>{creators[0].followers}</b> Followers
-                </span>
-                <span>
-                  <b>4.9</b> Rating
-                </span>
+              <div className="m-creator-info">
+                <div className="large-avatar" style={{ background: creators[0].color }}>
+                  {creators[0].initials}
+                </div>
+                <button type="button">Follow</button>
+                <h2>
+                  <Link href={`/creators/${creators[0].slug}`}>{creators[0].name}</Link>
+                </h2>
+                {creators[0].verified ? <Verified /> : null}
+                <p>{creators[0].bio}</p>
+                <div>
+                  <span>
+                    <b>{creators[0].cuts}</b> Datacuts
+                  </span>
+                  <span>
+                    <b>{creators[0].followers}</b> Followers
+                  </span>
+                  <span>
+                    <b>4.9</b> Rating
+                  </span>
+                </div>
               </div>
             </div>
-          </div>
+          ) : (
+            <p className="empty-hint" style={{ padding: "0 16px" }}>
+              No creators in the offline catalog. Open Creators on web for the live directory.
+            </p>
+          )}
           <section className="m-section">
             <div className="m-section-title">
               <h2>Creators to follow</h2>

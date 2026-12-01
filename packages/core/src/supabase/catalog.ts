@@ -43,7 +43,7 @@ function normalize(value: string) {
 
 // Embed can null out under RLS; we always fill names via creator_id (same pattern as checkout).
 const DATACUT_SELECT =
-  "id, slug, title, creator_id, category_id, price, rating, reviews, size, records, accent, art, updated_label, updated_at, format, license, description, status, storage_path, file_name, sample_storage_path, sample_file_name, creators(name, verified, user_id), categories(name)";
+  "id, slug, title, creator_id, category_id, price, rating, reviews, size, records, accent, art, updated_label, updated_at, format, license, description, status, storage_path, file_name, sample_storage_path, sample_file_name, creators(name, slug, verified, user_id), categories(name)";
 
 function embedCreatorName(
   rel: DatacutRow["creators"],
@@ -68,7 +68,7 @@ export function createSupabaseCatalog(client: SupabaseClient): AsyncCatalogRepos
 
     const { data, error } = await client
       .from("creators")
-      .select("id, name, verified, user_id")
+      .select("id, name, slug, verified, user_id")
       .in("id", needIds);
     if (error) throw error;
 
@@ -76,11 +76,17 @@ export function createSupabaseCatalog(client: SupabaseClient): AsyncCatalogRepos
       ((data ?? []) as {
         id: string;
         name: string;
+        slug?: string | null;
         verified?: boolean | null;
         user_id?: string | null;
       }[]).map((row) => [
         row.id,
-        { name: row.name, verified: row.verified, user_id: row.user_id },
+        {
+          name: row.name,
+          slug: row.slug,
+          verified: row.verified,
+          user_id: row.user_id,
+        },
       ]),
     );
 

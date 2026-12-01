@@ -136,8 +136,18 @@ export type DatacutRow = {
   sample_storage_path?: string | null;
   sample_file_name?: string | null;
   creators?:
-    | { name: string; verified?: boolean | null; user_id?: string | null }
-    | { name: string; verified?: boolean | null; user_id?: string | null }[]
+    | {
+        name: string;
+        slug?: string | null;
+        verified?: boolean | null;
+        user_id?: string | null;
+      }
+    | {
+        name: string;
+        slug?: string | null;
+        verified?: boolean | null;
+        user_id?: string | null;
+      }[]
     | null;
   categories?: { name: string } | { name: string }[] | null;
 };
@@ -202,6 +212,19 @@ function oneUserId(
   if (!rel) return null;
   if (Array.isArray(rel)) return rel[0]?.user_id ?? null;
   return rel.user_id ?? null;
+}
+
+function oneSlug(
+  rel:
+    | { slug?: string | null }
+    | { slug?: string | null }[]
+    | null
+    | undefined,
+): string | undefined {
+  if (!rel) return undefined;
+  const raw = Array.isArray(rel) ? rel[0]?.slug : rel.slug;
+  const slug = raw?.trim();
+  return slug || undefined;
 }
 
 export function mapCategory(row: CategoryRow): Category {
@@ -313,6 +336,7 @@ export function mapDatacut(row: DatacutRow): Datacut {
     title: row.title,
     creatorId: row.creator_id,
     creatorName: oneName(row.creators, "Unknown creator"),
+    creatorSlug: oneSlug(row.creators),
     creatorVerified: oneVerified(row.creators),
     creatorUserId: oneUserId(row.creators),
     categoryId: row.category_id,

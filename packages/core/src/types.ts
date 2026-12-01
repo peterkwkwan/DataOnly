@@ -105,6 +105,8 @@ export interface Datacut {
   title: string;
   creatorId: string;
   creatorName: string;
+  /** From creators.slug join — storefront href without mock catalog */
+  creatorSlug?: string;
   /** From creators.verified join / mock creator record */
   creatorVerified?: boolean;
   /** From creators.user_id — null ⇒ house / Curated by DataOnly */
