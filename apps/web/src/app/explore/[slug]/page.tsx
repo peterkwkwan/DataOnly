@@ -34,8 +34,8 @@ export default async function CategoryPage({ params }: Props) {
   if (!category) notFound();
 
   const categories = await catalog.getCategories();
-  const all = await catalog.getDatacuts({ categoryId: category.id });
-  const cuts = all.length ? all : await catalog.getDatacuts();
+  // Empty category stays empty — never widen to the full catalog (that re-surfaced MVP rows).
+  const cuts = await catalog.getDatacuts({ categoryId: category.id });
 
   return (
     <section className="page-view">

@@ -1,5 +1,4 @@
 import {
-  asAsyncCatalog,
   createSupabaseCatalog,
   createSupabaseClient,
   mockCatalog,
@@ -10,15 +9,17 @@ import { connection } from "next/server";
 import { getSupabasePublicEnv, isSupabaseConfigured } from "@/lib/supabase/config";
 
 /**
- * Sync mock catalog for client components and offline fallback.
- * Prefer `getCatalog()` in Server Components when Supabase may be live.
+ * Sync empty mock catalog for client helpers that still import `catalog`
+ * (e.g. card fallbacks). Public pages must use `getCatalog()` → live Supabase.
  */
 export const catalog: CatalogRepository = mockCatalog;
 
 /**
  * Async catalog for public server pages.
  * Uses the publishable key without cookies (published rows are public under RLS).
- * Falls back to mock when env is missing or the probe query fails.
+ *
+ * Never falls back to mock — empty mock would hide house inventory, and a stale
+ * mock merge reintroduces Meridian/Kinetic MVP rows. Misconfig / probe failure throws.
  *
  * Always request-dynamic: without this, Explore/Creators/etc. prerender at build and
  * Vercel CDN keeps serving that snapshot after SQL seeds land in Supabase.
@@ -31,17 +32,13 @@ export async function getCatalog(): Promise<AsyncCatalogRepository> {
 
   const env = getSupabasePublicEnv();
   if (!isSupabaseConfigured() || !env) {
-    return asAsyncCatalog(mockCatalog);
+    throw new Error("Supabase is not configured; public catalog requires a live project.");
   }
 
-  try {
-    const client = createSupabaseClient(env);
-    const repo = createSupabaseCatalog(client);
-    await repo.getCategories();
-    return repo;
-  } catch {
-    return asAsyncCatalog(mockCatalog);
-  }
+  const client = createSupabaseClient(env);
+  const repo = createSupabaseCatalog(client);
+  await repo.getCategories();
+  return repo;
 }
 
 export function usingLiveSupabase() {

@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { startTransition, useOptimistic, type ReactNode } from "react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { startTransition, Suspense, useOptimistic, type ReactNode } from "react";
+import { ExplorePendingContext } from "@/components/explore-pending";
 
 type CategoryPill = {
   id: string;
@@ -16,17 +17,11 @@ function slugFromExplorePath(path: string): string | null {
   return match?.[1] ?? null;
 }
 
-function ExploreResultsPending() {
-  return (
-    <div className="explore-results-pending" role="status" aria-live="polite">
-      <span className="dashboard-payouts-spinner" aria-hidden="true" />
-      <span>Loading datacuts…</span>
-    </div>
-  );
+function withQuery(path: string, qs: string) {
+  return qs ? `${path}?${qs}` : path;
 }
 
-/** Category pills with optimistic active state; results show a spinner until navigation resolves. */
-export function ExploreCategoryPills({
+function ExploreCategoryPillsInner({
   categories,
   children,
 }: {
@@ -34,13 +29,15 @@ export function ExploreCategoryPills({
   children: ReactNode;
 }) {
   const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const qs = searchParams.toString();
   const [optimisticPath, setOptimisticPath] = useOptimistic(pathname);
   const pending = optimisticPath !== pathname;
   const selectedSlug = slugFromExplorePath(optimisticPath);
 
   function select(href: string) {
     startTransition(() => {
-      setOptimisticPath(href);
+      setOptimisticPath(href.split("?")[0] || href);
     });
   }
 
@@ -48,7 +45,7 @@ export function ExploreCategoryPills({
     <>
       <div className="filter-row" aria-busy={pending || undefined}>
         <Link
-          href="/explore"
+          href={withQuery("/explore", qs)}
           className={selectedSlug === null ? "active" : undefined}
           onNavigate={() => {
             select("/explore");
@@ -57,14 +54,14 @@ export function ExploreCategoryPills({
           All data
         </Link>
         {categories.map((category) => {
-          const href = `/explore/${category.slug}`;
+          const path = `/explore/${category.slug}`;
           return (
             <Link
               key={category.id}
-              href={href}
+              href={withQuery(path, qs)}
               className={selectedSlug === category.slug ? "active" : undefined}
               onNavigate={() => {
-                select(href);
+                select(path);
               }}
             >
               {category.name}
@@ -72,7 +69,36 @@ export function ExploreCategoryPills({
           );
         })}
       </div>
-      {pending ? <ExploreResultsPending /> : children}
+      {/* Keep Refine sidebar mounted; ExploreResults swaps only the grid when pending. */}
+      <ExplorePendingContext.Provider value={pending}>{children}</ExplorePendingContext.Provider>
     </>
+  );
+}
+
+/** Category pills with optimistic active state; results keep the refine aside while the grid spins. */
+export function ExploreCategoryPills(props: {
+  categories: CategoryPill[];
+  children: ReactNode;
+}) {
+  return (
+    <Suspense
+      fallback={
+        <>
+          <div className="filter-row">
+            <Link href="/explore" className="active">
+              All data
+            </Link>
+            {props.categories.map((category) => (
+              <Link key={category.id} href={`/explore/${category.slug}`}>
+                {category.name}
+              </Link>
+            ))}
+          </div>
+          {props.children}
+        </>
+      }
+    >
+      <ExploreCategoryPillsInner {...props} />
+    </Suspense>
   );
 }

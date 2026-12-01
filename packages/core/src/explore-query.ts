@@ -131,6 +131,24 @@ export function applyExploreQuery(
   return sortCuts(filterCuts(cuts, query), query.sort, savedIds);
 }
 
+/** Listing formats shown in Explore refine (matches listing-form enums people actually pick). */
+export const EXPLORE_FORMAT_OPTIONS = ["CSV", "Parquet", "JSON", "JSONL"] as const;
+
+/** Facet counts from the page's catalog list (category-scoped), not hardcoded. */
+export function countExploreFacets(cuts: Datacut[]): {
+  formats: Record<string, number>;
+  licenses: Record<LicenseTemplate, number>;
+} {
+  const formats: Record<string, number> = {};
+  const licenses: Record<LicenseTemplate, number> = { personal: 0, commercial: 0 };
+  for (const cut of cuts) {
+    const format = cut.format.trim() || "Unknown";
+    formats[format] = (formats[format] ?? 0) + 1;
+    licenses[cut.license] += 1;
+  }
+  return { formats, licenses };
+}
+
 function assert(condition: boolean, message: string) {
   if (!condition) throw new Error(`explore-query self-check: ${message}`);
 }
@@ -189,6 +207,13 @@ export function assertExploreQuery(): void {
     applyExploreQuery(cuts, { ...empty, formats: ["json"] }).map((c) => c.id).join() === "2",
     "format filter",
   );
+  assert(
+    applyExploreQuery(cuts, { ...empty, licenses: ["commercial"] }).map((c) => c.id).join() === "3",
+    "license filter",
+  );
+  const facets = countExploreFacets(cuts);
+  assert(facets.formats.CSV === 2 && facets.formats.JSON === 1, "format counts");
+  assert(facets.licenses.personal === 2 && facets.licenses.commercial === 1, "license counts");
   assert(parseExploreQuery(new URLSearchParams("sort=nope")).sort === "popular", "bad sort");
   assert(serializeExploreQuery(empty) === "", "default URL bare");
   assert(serializeExploreQuery({ ...empty, sort: "price" }) === "sort=price", "sort URL");

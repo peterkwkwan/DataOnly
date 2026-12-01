@@ -52,7 +52,9 @@ export type { CatalogRepository } from "./repository";
 export {
   applyExploreQuery,
   assertExploreQuery,
+  countExploreFacets,
   DEFAULT_EXPLORE_SORT,
+  EXPLORE_FORMAT_OPTIONS,
   EXPLORE_SORT_OPTIONS,
   EXPLORE_SORTS,
   parseExploreQuery,
