@@ -1,0 +1,2001 @@
+year,state,cause_name,deaths,age_adjusted_death_rate
+2012,Vermont,Kidney disease,21,2.6
+2017,Vermont,Kidney disease,29,3.3
+2016,Vermont,Kidney disease,30,3.7
+2013,Vermont,Kidney disease,30,3.8
+2000,District of Columbia,Suicide,23,3.8
+2014,Arizona,Kidney disease,325,4.1
+2009,District of Columbia,Suicide,29,4.4
+2015,Vermont,Kidney disease,39,4.5
+2014,Vermont,Kidney disease,37,4.5
+2011,South Dakota,Kidney disease,49,4.5
+2015,District of Columbia,Suicide,34,4.9
+2013,Arizona,Kidney disease,374,4.9
+2001,Washington,Kidney disease,279,5.0
+1999,District of Columbia,Suicide,30,5.1
+2016,District of Columbia,Suicide,40,5.2
+2006,District of Columbia,Suicide,30,5.2
+2002,District of Columbia,Suicide,31,5.2
+1999,Washington,Kidney disease,278,5.2
+2017,Washington,Kidney disease,439,5.3
+2003,Washington,Kidney disease,304,5.3
+2011,Vermont,Kidney disease,43,5.4
+2008,Vermont,Kidney disease,39,5.4
+2005,District of Columbia,Suicide,33,5.4
+2002,Washington,Kidney disease,306,5.4
+2000,Washington,Kidney disease,293,5.4
+2015,Arizona,Kidney disease,458,5.5
+2004,District of Columbia,Suicide,33,5.5
+2012,South Dakota,Kidney disease,58,5.6
+2011,District of Columbia,Suicide,37,5.6
+2011,Arizona,Kidney disease,395,5.6
+2016,Arizona,Kidney disease,487,5.7
+2013,District of Columbia,Suicide,38,5.7
+2012,District of Columbia,Suicide,37,5.7
+2012,Arizona,Kidney disease,414,5.7
+2006,Iowa,Kidney disease,225,5.8
+2005,South Dakota,Kidney disease,55,5.8
+2015,Washington,Kidney disease,474,5.9
+2013,South Dakota,Kidney disease,64,5.9
+2004,Washington,Kidney disease,348,5.9
+2003,New York,Suicide,1169,5.9
+2000,New York,Suicide,1132,5.9
+2007,District of Columbia,Suicide,36,6.0
+2005,New York,Suicide,1189,6.0
+2004,New York,Suicide,1187,6.0
+2001,Iowa,Kidney disease,220,6.0
+2000,Massachusetts,Suicide,387,6.0
+2013,Washington,Kidney disease,461,6.1
+2005,New Jersey,Suicide,536,6.1
+2003,District of Columbia,Suicide,36,6.1
+2017,Arizona,Kidney disease,540,6.2
+2014,Washington,Kidney disease,481,6.2
+2009,New Jersey,Suicide,557,6.2
+2001,North Dakota,Kidney disease,50,6.2
+2000,California,Kidney disease,1785,6.2
+2007,North Dakota,Kidney disease,56,6.3
+2005,Rhode Island,Suicide,71,6.3
+2002,New Jersey,Suicide,553,6.3
+2002,New York,Suicide,1228,6.3
+1999,New York,Suicide,1196,6.3
+2006,South Dakota,Kidney disease,62,6.4
+2005,Iowa,Kidney disease,250,6.4
+2004,Massachusetts,Suicide,425,6.4
+2004,North Dakota,Kidney disease,55,6.4
+1999,Iowa,Kidney disease,226,6.4
+2014,South Dakota,Kidney disease,72,6.5
+2006,New Jersey,Suicide,585,6.5
+2003,Massachusetts,Suicide,433,6.5
+2003,Iowa,Kidney disease,241,6.5
+2001,District of Columbia,Suicide,40,6.5
+2001,Massachusetts,Suicide,426,6.5
+2001,New York,Suicide,1253,6.5
+2017,District of Columbia,Suicide,47,6.6
+2016,Washington,Kidney disease,532,6.6
+2012,Washington,Kidney disease,482,6.6
+2006,North Dakota,Kidney disease,59,6.6
+2003,North Dakota,Kidney disease,56,6.6
+2002,Massachusetts,Suicide,436,6.6
+2000,New Jersey,Suicide,560,6.6
+1999,New Jersey,Suicide,563,6.6
+2010,Vermont,Kidney disease,50,6.7
+2007,New Jersey,Suicide,596,6.7
+2006,Massachusetts,Suicide,450,6.7
+2006,New York,Suicide,1326,6.7
+2006,Washington,Kidney disease,423,6.7
+2003,New Jersey,Suicide,588,6.7
+1999,Massachusetts,Suicide,431,6.7
+2017,South Dakota,Kidney disease,75,6.8
+2011,Oregon,Kidney disease,316,6.8
+2011,Washington,Kidney disease,492,6.8
+2009,Vermont,Kidney disease,49,6.8
+2008,New Jersey,Suicide,615,6.8
+2007,Washington,Kidney disease,440,6.8
+2004,New Jersey,Suicide,597,6.8
+2002,Alaska,Kidney disease,21,6.8
+2001,New Jersey,Suicide,588,6.8
+2001,California,Kidney disease,1994,6.8
+1999,Wyoming,Kidney disease,30,6.8
+2013,Oregon,Kidney disease,327,6.9
+2012,Oregon,Kidney disease,320,6.9
+2010,District of Columbia,Suicide,41,6.9
+2007,Iowa,Kidney disease,272,6.9
+2002,North Dakota,Kidney disease,57,6.9
+2016,Vermont,Influenza and pneumonia,59,7.0
+2011,California,Kidney disease,2599,7.0
+2009,Vermont,Influenza and pneumonia,52,7.0
+2009,New York,Suicide,1417,7.0
+2002,Idaho,Kidney disease,86,7.0
+1999,New York,Alzheimer's disease,1357,7.0
+2008,New York,Suicide,1409,7.1
+2008,Washington,Kidney disease,471,7.1
+2007,New York,Suicide,1396,7.1
+2004,Alaska,Kidney disease,23,7.1
+2002,Iowa,Kidney disease,261,7.1
+2000,Rhode Island,Suicide,75,7.1
+2016,New Jersey,Suicide,687,7.2
+2013,California,Kidney disease,2840,7.2
+2012,California,Kidney disease,2728,7.2
+2012,District of Columbia,Kidney disease,44,7.2
+2005,Massachusetts,Suicide,480,7.2
+2004,Iowa,Kidney disease,266,7.2
+2002,California,Kidney disease,2164,7.2
+2002,Oregon,Kidney disease,266,7.2
+2001,Alaska,Kidney disease,24,7.2
+2017,Oregon,Kidney disease,377,7.3
+2010,South Dakota,Kidney disease,74,7.3
+2008,District of Columbia,Suicide,43,7.3
+2007,Connecticut,Suicide,271,7.3
+2002,Connecticut,Suicide,260,7.3
+1999,Oregon,Kidney disease,260,7.3
+2015,South Dakota,Kidney disease,79,7.4
+2012,New Jersey,Suicide,683,7.4
+2006,Vermont,Kidney disease,52,7.4
+2005,Oregon,Kidney disease,295,7.4
+2011,New Jersey,Suicide,689,7.5
+2009,Washington,Kidney disease,509,7.5
+2008,Massachusetts,Suicide,509,7.5
+2005,Washington,Kidney disease,450,7.5
+2003,Connecticut,Suicide,272,7.5
+2016,South Dakota,Kidney disease,90,7.6
+2014,Iowa,Kidney disease,313,7.6
+2009,Iowa,Kidney disease,302,7.6
+2007,Vermont,Kidney disease,54,7.6
+2004,Rhode Island,Suicide,85,7.6
+2004,California,Kidney disease,2373,7.6
+2003,California,Kidney disease,2334,7.6
+2017,Minnesota,Kidney disease,537,7.7
+2016,Oregon,Kidney disease,398,7.7
+2014,California,Kidney disease,3119,7.7
+2014,Oregon,Kidney disease,378,7.7
+2010,New Jersey,Suicide,719,7.7
+2010,New York,Suicide,1547,7.7
+2007,Massachusetts,Suicide,516,7.7
+2007,South Dakota,Kidney disease,77,7.7
+2005,California,Kidney disease,2482,7.7
+2005,Vermont,Kidney disease,52,7.7
+2003,Rhode Island,Suicide,84,7.7
+2003,Idaho,Kidney disease,97,7.7
+2016,Minnesota,Influenza and pneumonia,529,7.8
+2015,New York,Suicide,1652,7.8
+2014,District of Columbia,Suicide,52,7.8
+2011,Iowa,Kidney disease,316,7.8
+2009,Massachusetts,Suicide,530,7.8
+2008,Arizona,Kidney disease,503,7.8
+2008,Iowa,Kidney disease,304,7.8
+2000,New York,Alzheimer's disease,1539,7.8
+2012,Iowa,Kidney disease,322,7.9
+2010,Arizona,Kidney disease,537,7.9
+2006,Illinois,Suicide,1010,7.9
+2005,North Dakota,Kidney disease,67,7.9
+2002,Rhode Island,Suicide,86,7.9
+1999,Connecticut,Suicide,274,7.9
+2015,Iowa,Kidney disease,336,8.0
+2014,District of Columbia,Kidney disease,49,8.0
+2014,Idaho,Kidney disease,137,8.0
+2013,New Jersey,Suicide,757,8.0
+2012,Montana,Kidney disease,100,8.0
+2010,Vermont,Influenza and pneumonia,60,8.0
+2010,Washington,Kidney disease,552,8.0
+2006,Connecticut,Suicide,292,8.0
+2004,Oregon,Kidney disease,308,8.0
+2003,Illinois,Suicide,1011,8.0
+2001,Idaho,Kidney disease,95,8.0
+2000,North Dakota,Kidney disease,67,8.0
+1999,California,Kidney disease,2261,8.0
+1999,New Hampshire,Kidney disease,93,8.0
+2017,New York,Suicide,1696,8.1
+2016,New York,Suicide,1679,8.1
+2014,New York,Suicide,1700,8.1
+2013,New York,Suicide,1687,8.1
+2012,Oregon,Influenza and pneumonia,382,8.1
+2010,Iowa,Kidney disease,323,8.1
+2005,Connecticut,Suicide,295,8.1
+2004,Illinois,Suicide,1028,8.1
+2003,Oregon,Kidney disease,306,8.1
+2003,Vermont,Kidney disease,53,8.1
+2001,Connecticut,Suicide,283,8.1
+2001,Rhode Island,Suicide,88,8.1
+2000,Illinois,Suicide,1003,8.1
+2015,Oregon,Kidney disease,409,8.2
+2014,Massachusetts,Suicide,596,8.2
+2013,Massachusetts,Suicide,572,8.2
+2011,New York,Suicide,1658,8.2
+2006,Rhode Island,Suicide,90,8.2
+2006,California,Kidney disease,2676,8.2
+2005,Hawaii,Suicide,107,8.2
+2005,Idaho,Kidney disease,110,8.2
+2004,Connecticut,Suicide,294,8.2
+2000,Idaho,Kidney disease,96,8.2
+2000,Oregon,Kidney disease,295,8.2
+2017,New Jersey,Suicide,795,8.3
+2016,Iowa,Kidney disease,352,8.3
+2015,New Jersey,Suicide,789,8.3
+2014,New Jersey,Suicide,786,8.3
+2012,New York,Suicide,1708,8.3
+2010,Washington,Influenza and pneumonia,578,8.3
+2010,Maryland,Suicide,502,8.3
+2009,Arizona,Kidney disease,546,8.3
+2008,California,Kidney disease,2854,8.3
+2002,Vermont,Kidney disease,53,8.3
+1999,Illinois,Suicide,1020,8.3
+1999,Maryland,Suicide,435,8.3
+2015,Alaska,Influenza and pneumonia,41,8.4
+2011,Vermont,Influenza and pneumonia,68,8.4
+2011,Massachusetts,Suicide,585,8.4
+2005,Maryland,Suicide,472,8.4
+2003,Alaska,Kidney disease,28,8.4
+2001,Maryland,Suicide,454,8.4
+2015,Colorado,Kidney disease,458,8.5
+2014,Colorado,Kidney disease,448,8.5
+2012,Florida,Influenza and pneumonia,2338,8.5
+2009,Connecticut,Suicide,316,8.5
+2008,Connecticut,Suicide,315,8.5
+2007,Arizona,Kidney disease,528,8.5
+2007,California,Kidney disease,2835,8.5
+2004,Idaho,Kidney disease,109,8.5
+2004,Vermont,Kidney disease,57,8.5
+2001,New York,Alzheimer's disease,1705,8.5
+2001,California,Suicide,2831,8.5
+2016,California,Kidney disease,3640,8.6
+2015,California,Kidney disease,3557,8.6
+2009,California,Kidney disease,3033,8.6
+2007,Illinois,Suicide,1108,8.6
+2006,Maryland,Suicide,495,8.6
+2005,Illinois,Suicide,1086,8.6
+2000,Iowa,Kidney disease,313,8.6
+1999,Idaho,Kidney disease,99,8.6
+2015,Idaho,Kidney disease,154,8.7
+2013,Connecticut,Suicide,330,8.7
+2012,Massachusetts,Suicide,604,8.7
+2011,Oregon,Influenza and pneumonia,401,8.7
+2010,California,Kidney disease,3112,8.7
+2008,Maryland,Suicide,507,8.7
+2017,Iowa,Kidney disease,367,8.8
+2016,Massachusetts,Suicide,631,8.8
+2016,Minnesota,Kidney disease,588,8.8
+2016,Nevada,Kidney disease,274,8.8
+2015,Maryland,Suicide,553,8.8
+2013,District of Columbia,Kidney disease,54,8.8
+2013,Idaho,Kidney disease,148,8.8
+2013,Iowa,Kidney disease,369,8.8
+2012,Idaho,Kidney disease,148,8.8
+2011,Montana,Kidney disease,104,8.8
+2010,Massachusetts,Suicide,598,8.8
+2007,Rhode Island,Suicide,96,8.8
+2006,Oregon,Kidney disease,353,8.8
+2004,Maryland,Suicide,500,8.8
+2002,Maryland,Suicide,477,8.8
+2000,Connecticut,Suicide,304,8.8
+2017,California,Kidney disease,3887,8.9
+2017,Colorado,Kidney disease,503,8.9
+2016,Oregon,Influenza and pneumonia,452,8.9
+2016,Colorado,Kidney disease,491,8.9
+2015,Florida,Influenza and pneumonia,2676,8.9
+2015,Massachusetts,Suicide,642,8.9
+2012,Colorado,Kidney disease,428,8.9
+2011,Rhode Island,Suicide,101,8.9
+2010,Florida,Influenza and pneumonia,2259,8.9
+2010,Oregon,Kidney disease,400,8.9
+2009,Oregon,Kidney disease,387,8.9
+2004,Hawaii,Suicide,116,8.9
+2003,Maryland,Suicide,491,8.9
+2002,New York,Alzheimer's disease,1803,8.9
+2000,Minnesota,Suicide,440,8.9
+2000,Florida,Kidney disease,1888,8.9
+1999,Florida,Kidney disease,1846,8.9
+2017,Idaho,Kidney disease,170,9.0
+2017,Nevada,Kidney disease,299,9.0
+2016,District of Columbia,Kidney disease,57,9.0
+2015,Oregon,Influenza and pneumonia,453,9.0
+2013,Colorado,Kidney disease,450,9.0
+2010,Illinois,Suicide,1178,9.0
+2007,Maryland,Suicide,518,9.0
+2006,Hawaii,Suicide,120,9.0
+2003,New York,Alzheimer's disease,1866,9.0
+2000,Maryland,Suicide,474,9.0
+2000,New Hampshire,Kidney disease,106,9.0
+1999,Minnesota,Suicide,437,9.0
+1999,Rhode Island,Kidney disease,111,9.0
+2017,New York,Kidney disease,2296,9.1
+2014,Oregon,Influenza and pneumonia,450,9.1
+2009,Illinois,Suicide,1177,9.1
+2008,South Dakota,Kidney disease,89,9.1
+2007,New York,Alzheimer's disease,1999,9.1
+2005,California,Suicide,3206,9.1
+2003,Hawaii,Kidney disease,123,9.1
+2002,Delaware,Suicide,74,9.1
+2001,Oregon,Kidney disease,331,9.1
+2000,California,Suicide,2969,9.1
+1999,Rhode Island,Suicide,96,9.1
+1999,Utah,Kidney disease,135,9.1
+2017,Montana,Kidney disease,129,9.2
+2013,Maryland,Suicide,569,9.2
+2011,Maryland,Suicide,558,9.2
+2010,Oregon,Influenza and pneumonia,417,9.2
+2002,Illinois,Suicide,1145,9.2
+2002,Wyoming,Kidney disease,43,9.2
+2001,Illinois,Suicide,1139,9.2
+2000,Hawaii,Kidney disease,113,9.2
+1999,Vermont,Kidney disease,56,9.2
+2016,Florida,Influenza and pneumonia,2808,9.3
+2015,Montana,Kidney disease,121,9.3
+2015,New York,Kidney disease,2245,9.3
+2014,Vermont,Influenza and pneumonia,74,9.3
+2014,New York,Kidney disease,2207,9.3
+2013,Vermont,Influenza and pneumonia,77,9.3
+2011,Florida,Influenza and pneumonia,2453,9.3
+2011,Illinois,Suicide,1226,9.3
+2009,Maryland,Suicide,551,9.3
+2009,Nebraska,Suicide,170,9.3
+2008,Illinois,Suicide,1198,9.3
+2006,California,Suicide,3334,9.3
+2006,Arizona,Kidney disease,565,9.3
+2004,Wyoming,Kidney disease,45,9.3
+2003,Ohio,Suicide,1074,9.3
+2000,New Mexico,Kidney disease,152,9.3
+2017,New Hampshire,Kidney disease,169,9.4
+2016,Maryland,Suicide,586,9.4
+2016,New Hampshire,Kidney disease,161,9.4
+2014,Washington,Influenza and pneumonia,729,9.4
+2014,Rhode Island,Kidney disease,135,9.4
+2013,Wyoming,Kidney disease,56,9.4
+2010,Connecticut,Suicide,353,9.4
+2008,Florida,Influenza and pneumonia,2300,9.4
+2008,Oregon,Kidney disease,397,9.4
+2007,Florida,Influenza and pneumonia,2246,9.4
+2007,Idaho,Kidney disease,134,9.4
+2006,New York,Alzheimer's disease,2021,9.4
+2006,Idaho,Kidney disease,130,9.4
+2001,Rhode Island,Kidney disease,118,9.4
+1999,Hawaii,Alzheimer's disease,109,9.4
+2017,Massachusetts,Suicide,682,9.5
+2017,Nebraska,Kidney disease,226,9.5
+2017,Wyoming,Kidney disease,63,9.5
+2016,Nebraska,Kidney disease,220,9.5
+2015,Arizona,Influenza and pneumonia,775,9.5
+2013,Florida,Influenza and pneumonia,2662,9.5
+2012,Arizona,Influenza and pneumonia,683,9.5
+2012,Maryland,Suicide,583,9.5
+2012,Rhode Island,Suicide,105,9.5
+2012,Alaska,Kidney disease,44,9.5
+2011,Colorado,Kidney disease,450,9.5
+2007,Hawaii,Suicide,133,9.5
+2004,New York,Alzheimer's disease,1989,9.5
+2004,Nebraska,Suicide,166,9.5
+2002,Hawaii,Suicide,120,9.5
+2000,Ohio,Suicide,1088,9.5
+1999,District of Columbia,Alzheimer's disease,53,9.5
+2017,Florida,Influenza and pneumonia,3057,9.6
+2016,Colorado,Influenza and pneumonia,533,9.6
+2014,Florida,Influenza and pneumonia,2719,9.6
+2010,Colorado,Kidney disease,426,9.6
+2002,California,Suicide,3228,9.6
+2001,Minnesota,Suicide,480,9.6
+2001,Hawaii,Kidney disease,123,9.6
+1999,California,Suicide,3077,9.6
+1999,Colorado,Kidney disease,312,9.6
+1999,Montana,Kidney disease,92,9.6
+2017,Vermont,Influenza and pneumonia,86,9.7
+2015,Minnesota,Kidney disease,639,9.7
+2014,Montana,Kidney disease,125,9.7
+2013,New York,Kidney disease,2285,9.7
+2012,Rhode Island,Kidney disease,135,9.7
+2011,Idaho,Kidney disease,154,9.7
+2011,Nebraska,Kidney disease,214,9.7
+2011,New York,Kidney disease,2197,9.7
+2010,Minnesota,Influenza and pneumonia,595,9.7
+2008,Hawaii,Suicide,133,9.7
+2005,New York,Alzheimer's disease,2065,9.7
+2005,Delaware,Suicide,83,9.7
+2004,California,Suicide,3368,9.7
+1999,Ohio,Suicide,1102,9.7
+2016,New York,Kidney disease,2385,9.8
+2015,Rhode Island,Kidney disease,142,9.8
+2014,Minnesota,Influenza and pneumonia,638,9.8
+2014,Connecticut,Suicide,379,9.8
+2014,Maryland,Suicide,606,9.8
+2012,Illinois,Suicide,1292,9.8
+2012,Nebraska,Kidney disease,217,9.8
+2012,New York,Kidney disease,2240,9.8
+2011,Connecticut,Suicide,370,9.8
+2007,Montana,Kidney disease,110,9.8
+2003,Minnesota,Suicide,497,9.8
+2002,Minnesota,Suicide,497,9.8
+2001,Hawaii,Alzheimer's disease,122,9.8
+2000,Iowa,Suicide,289,9.8
+2017,Minnesota,Influenza and pneumonia,697,9.9
+2017,Maryland,Suicide,630,9.9
+2017,Alaska,Kidney disease,54,9.9
+2016,Rhode Island,Kidney disease,141,9.9
+2015,Connecticut,Suicide,384,9.9
+2015,District of Columbia,Kidney disease,65,9.9
+2013,Illinois,Suicide,1321,9.9
+2012,Vermont,Influenza and pneumonia,81,9.9
+2012,Washington,Influenza and pneumonia,728,9.9
+2012,Connecticut,Suicide,368,9.9
+2009,Florida,Influenza and pneumonia,2410,9.9
+2008,Rhode Island,Suicide,110,9.9
+2007,Vermont,Influenza and pneumonia,70,9.9
+2007,California,Suicide,3602,9.9
+2004,New Hampshire,Suicide,133,9.9
+2004,Rhode Island,Kidney disease,131,9.9
+2004,South Dakota,Kidney disease,92,9.9
+2003,California,Suicide,3397,9.9
+2003,Montana,Kidney disease,101,9.9
+2000,Michigan,Suicide,974,9.9
+2000,Rhode Island,Kidney disease,123,9.9
+2000,Wyoming,Kidney disease,45,9.9
+1999,Michigan,Suicide,974,9.9
+2017,District of Columbia,Kidney disease,67,10.0
+2016,Washington,Influenza and pneumonia,815,10.0
+2016,Alaska,Kidney disease,53,10.0
+2016,Wyoming,Kidney disease,66,10.0
+2015,Vermont,Influenza and pneumonia,85,10.0
+2015,Alaska,Kidney disease,50,10.0
+2014,Arizona,Influenza and pneumonia,779,10.0
+2013,Nebraska,Kidney disease,222,10.0
+2012,Alaska,Influenza and pneumonia,52,10.0
+2012,California,Suicide,3893,10.0
+2011,Arizona,Influenza and pneumonia,690,10.0
+2011,District of Columbia,Kidney disease,60,10.0
+2009,Ohio,Suicide,1176,10.0
+2004,Florida,Kidney disease,2252,10.0
+2003,Maine,Suicide,137,10.0
+2000,Hawaii,Alzheimer's disease,118,10.0
+2000,Vermont,Kidney disease,62,10.0
+2017,Arizona,Influenza and pneumonia,876,10.1
+2017,Colorado,Influenza and pneumonia,577,10.1
+2017,Florida,Kidney disease,3172,10.1
+2016,Connecticut,Suicide,397,10.1
+2014,Rhode Island,Suicide,113,10.1
+2014,Alaska,Kidney disease,45,10.1
+2013,Washington,Influenza and pneumonia,768,10.1
+2013,Alaska,Kidney disease,49,10.1
+2011,Washington,Influenza and pneumonia,734,10.1
+2009,South Dakota,Kidney disease,102,10.1
+2007,Nebraska,Suicide,181,10.1
+2001,Florida,Kidney disease,2172,10.1
+1999,New Mexico,Kidney disease,162,10.1
+2017,Oklahoma,Kidney disease,461,10.2
+2016,Florida,Kidney disease,3144,10.2
+2014,New Hampshire,Kidney disease,167,10.2
+2013,California,Suicide,4025,10.2
+2013,Minnesota,Kidney disease,653,10.2
+2012,New Hampshire,Kidney disease,161,10.2
+2009,California,Suicide,3823,10.2
+2008,Vermont,Influenza and pneumonia,74,10.2
+2007,Oregon,Kidney disease,426,10.2
+2004,Minnesota,Suicide,524,10.2
+2003,Hawaii,Suicide,131,10.2
+2003,Michigan,Suicide,1029,10.2
+2003,Nebraska,Suicide,176,10.2
+2003,Florida,Kidney disease,2265,10.2
+2002,Florida,Kidney disease,2201,10.2
+2001,Iowa,Suicide,304,10.2
+2001,Pennsylvania,Suicide,1276,10.2
+2000,Texas,Suicide,2053,10.2
+2000,Tennessee,Kidney disease,565,10.2
+1999,Texas,Suicide,2005,10.2
+2016,Idaho,Kidney disease,190,10.3
+2015,California,Suicide,4167,10.3
+2015,Illinois,Suicide,1363,10.3
+2013,Montana,Kidney disease,130,10.3
+2010,California,Suicide,3913,10.3
+2009,Minnesota,Influenza and pneumonia,618,10.3
+2009,Colorado,Kidney disease,447,10.3
+2008,New York,Alzheimer's disease,2303,10.3
+2008,California,Suicide,3775,10.3
+2006,Delaware,Suicide,91,10.3
+2006,Georgia,Suicide,923,10.3
+2006,Texas,Suicide,2347,10.3
+2005,Montana,Kidney disease,109,10.3
+2005,Utah,Kidney disease,177,10.3
+2004,Montana,Kidney disease,108,10.3
+2003,Louisiana,Suicide,461,10.3
+2002,New Hampshire,Suicide,132,10.3
+2002,Hawaii,Kidney disease,136,10.3
+2001,New Mexico,Kidney disease,172,10.3
+2000,New Hampshire,Suicide,131,10.3
+1999,Iowa,Suicide,305,10.3
+1999,Pennsylvania,Suicide,1284,10.3
+1999,Vermont,Suicide,63,10.3
+1999,Texas,Kidney disease,1669,10.3
+2016,Arizona,Influenza and pneumonia,885,10.4
+2014,Minnesota,Kidney disease,676,10.4
+2013,New York,Alzheimer's disease,2556,10.4
+2013,Arizona,Influenza and pneumonia,776,10.4
+2013,Oregon,Influenza and pneumonia,496,10.4
+2013,Rhode Island,Kidney disease,149,10.4
+2011,Hawaii,Alzheimer's disease,197,10.4
+2011,California,Suicide,3996,10.4
+2010,Nebraska,Suicide,193,10.4
+2009,District of Columbia,Kidney disease,57,10.4
+2008,Georgia,Suicide,981,10.4
+2007,Minnesota,Influenza and pneumonia,603,10.4
+2003,Arizona,Kidney disease,563,10.4
+2002,Tennessee,Kidney disease,586,10.4
+2000,Delaware,Suicide,82,10.4
+2000,North Dakota,Suicide,68,10.4
+2000,United States,Suicide,29350,10.4
+1999,Indiana,Suicide,628,10.4
+2017,California,Suicide,4312,10.5
+2017,Connecticut,Suicide,405,10.5
+2016,California,Suicide,4294,10.5
+2015,Nevada,Kidney disease,316,10.5
+2014,California,Suicide,4214,10.5
+2014,Illinois,Suicide,1398,10.5
+2011,Nebraska,Suicide,193,10.5
+2010,Hawaii,Alzheimer's disease,189,10.5
+2009,New York,Alzheimer's disease,2396,10.5
+2007,Texas,Suicide,2433,10.5
+2006,Florida,Influenza and pneumonia,2454,10.5
+2005,Minnesota,Suicide,547,10.5
+2005,Alaska,Kidney disease,38,10.5
+2005,Arizona,Kidney disease,608,10.5
+2005,Florida,Kidney disease,2416,10.5
+2005,Hawaii,Kidney disease,150,10.5
+2002,Montana,Kidney disease,105,10.5
+2001,Michigan,Suicide,1051,10.5
+2000,Mississippi,Suicide,294,10.5
+1999,Nebraska,Suicide,177,10.5
+1999,South Carolina,Suicide,418,10.5
+1999,United States,Suicide,29199,10.5
+1999,North Dakota,Kidney disease,85,10.5
+2014,Florida,Kidney disease,3076,10.6
+2012,Minnesota,Influenza and pneumonia,674,10.6
+2012,New Jersey,Influenza and pneumonia,1131,10.6
+2012,Florida,Kidney disease,2912,10.6
+2009,Washington,Influenza and pneumonia,728,10.6
+2008,Nebraska,Suicide,191,10.6
+2007,Delaware,Suicide,95,10.6
+2006,Minnesota,Suicide,554,10.6
+2005,Georgia,Suicide,924,10.6
+2003,Pennsylvania,Suicide,1340,10.6
+2001,Ohio,Suicide,1219,10.6
+2017,Hawaii,Kidney disease,208,10.7
+2016,Delaware,Influenza and pneumonia,132,10.7
+2016,New Jersey,Influenza and pneumonia,1208,10.7
+2016,Illinois,Suicide,1415,10.7
+2015,Washington,Influenza and pneumonia,851,10.7
+2014,New York,Alzheimer's disease,2639,10.7
+2011,Minnesota,Influenza and pneumonia,680,10.7
+2009,Utah,Kidney disease,212,10.7
+2007,Iowa,Suicide,322,10.7
+2004,Texas,Suicide,2300,10.7
+2002,Iowa,Suicide,314,10.7
+2002,Pennsylvania,Suicide,1341,10.7
+2001,United States,Suicide,30622,10.7
+2000,Georgia,Suicide,847,10.7
+2000,Louisiana,Suicide,468,10.7
+2015,Florida,Kidney disease,3203,10.8
+2015,Hawaii,Kidney disease,202,10.8
+2012,Minnesota,Kidney disease,669,10.8
+2011,New York,Alzheimer's disease,2563,10.8
+2009,Minnesota,Suicide,584,10.8
+2009,Rhode Island,Suicide,118,10.8
+2008,Texas,Suicide,2552,10.8
+2008,Wyoming,Kidney disease,56,10.8
+2007,Minnesota,Suicide,572,10.8
+2007,New Hampshire,Kidney disease,149,10.8
+2006,Pennsylvania,Suicide,1396,10.8
+2003,United States,Suicide,31484,10.8
+2002,South Carolina,Suicide,440,10.8
+2000,Pennsylvania,Suicide,1356,10.8
+2000,Virginia,Suicide,768,10.8
+2000,Colorado,Kidney disease,357,10.8
+1999,South Dakota,Kidney disease,97,10.8
+2015,Minnesota,Influenza and pneumonia,738,10.9
+2012,New York,Alzheimer's disease,2640,10.9
+2009,Louisiana,Suicide,490,10.9
+2007,Georgia,Suicide,997,10.9
+2006,Vermont,Influenza and pneumonia,77,10.9
+2005,Nebraska,Suicide,187,10.9
+2005,Texas,Suicide,2418,10.9
+2005,United States,Suicide,32637,10.9
+2004,Michigan,Suicide,1098,10.9
+2004,Virginia,Suicide,828,10.9
+2003,Virginia,Suicide,808,10.9
+2002,Hawaii,Alzheimer's disease,141,10.9
+2002,Virginia,Suicide,799,10.9
+2001,Hawaii,Suicide,136,10.9
+2001,Kansas,Suicide,293,10.9
+2001,Nebraska,Suicide,187,10.9
+2001,Texas,Suicide,2225,10.9
+2000,Wisconsin,Suicide,590,10.9
+2016,Rhode Island,Influenza and pneumonia,165,11.0
+2014,North Dakota,Kidney disease,104,11.0
+2013,New Hampshire,Kidney disease,175,11.0
+2012,Colorado,Influenza and pneumonia,525,11.0
+2011,Delaware,Suicide,105,11.0
+2011,Utah,Kidney disease,228,11.0
+2010,New Jersey,Influenza and pneumonia,1128,11.0
+2010,New York,Kidney disease,2439,11.0
+2008,Utah,Kidney disease,212,11.0
+2007,Colorado,Kidney disease,444,11.0
+2006,Minnesota,Influenza and pneumonia,630,11.0
+2006,Maine,Suicide,158,11.0
+2006,United States,Suicide,33300,11.0
+2005,Louisiana,Suicide,505,11.0
+2005,Michigan,Suicide,1108,11.0
+2004,Delaware,Suicide,93,11.0
+2004,United States,Suicide,32439,11.0
+2002,United States,Suicide,31655,11.0
+2001,Virginia,Suicide,797,11.0
+1999,Delaware,Suicide,86,11.0
+1999,Mississippi,Suicide,304,11.0
+1999,North Carolina,Suicide,884,11.0
+2017,Oregon,Influenza and pneumonia,573,11.1
+2016,Montana,Influenza and pneumonia,147,11.1
+2016,Texas,Influenza and pneumonia,2860,11.1
+2013,Florida,Kidney disease,3130,11.1
+2009,New York,Kidney disease,2426,11.1
+2008,New York,Kidney disease,2394,11.1
+2007,Michigan,Suicide,1131,11.1
+2007,Ohio,Suicide,1295,11.1
+2007,Pennsylvania,Suicide,1441,11.1
+2007,Virginia,Suicide,880,11.1
+2007,Alaska,Kidney disease,40,11.1
+2006,Virginia,Suicide,876,11.1
+2005,Pennsylvania,Suicide,1430,11.1
+2004,North Dakota,Suicide,73,11.1
+2004,Pennsylvania,Suicide,1410,11.1
+2004,Colorado,Kidney disease,406,11.1
+2003,Texas,Suicide,2363,11.1
+2002,Georgia,Suicide,909,11.1
+2002,Michigan,Suicide,1106,11.1
+2002,Texas,Suicide,2311,11.1
+2000,South Carolina,Suicide,443,11.1
+1999,Hawaii,Suicide,136,11.1
+1999,North Dakota,Suicide,73,11.1
+1999,Wisconsin,Suicide,593,11.1
+1999,Arizona,Kidney disease,544,11.1
+1999,Hawaii,Kidney disease,133,11.1
+2017,Texas,Influenza and pneumonia,2954,11.2
+2017,Illinois,Suicide,1474,11.2
+2017,Connecticut,Kidney disease,554,11.2
+2016,Rhode Island,Suicide,126,11.2
+2016,Hawaii,Kidney disease,215,11.2
+2015,Rhode Island,Suicide,127,11.2
+2015,Nebraska,Kidney disease,264,11.2
+2012,Rhode Island,Influenza and pneumonia,161,11.2
+2012,Hawaii,Kidney disease,199,11.2
+2010,Minnesota,Suicide,606,11.2
+2008,Minnesota,Suicide,596,11.2
+2007,Oregon,Influenza and pneumonia,477,11.2
+2007,New Hampshire,Suicide,158,11.2
+2007,New York,Kidney disease,2387,11.2
+2006,Iowa,Suicide,334,11.2
+2006,Michigan,Suicide,1139,11.2
+2006,Nebraska,Suicide,202,11.2
+2006,New Hampshire,Suicide,151,11.2
+2006,Florida,Kidney disease,2620,11.2
+2006,New York,Kidney disease,2351,11.2
+2005,Iowa,Suicide,333,11.2
+2005,Virginia,Suicide,866,11.2
+2004,Arizona,Kidney disease,634,11.2
+2003,North Carolina,Suicide,955,11.2
+2002,Louisiana,Suicide,499,11.2
+2002,Ohio,Suicide,1287,11.2
+2002,Rhode Island,Kidney disease,142,11.2
+2001,Louisiana,Suicide,493,11.2
+2001,South Dakota,Kidney disease,103,11.2
+2001,Tennessee,Kidney disease,624,11.2
+2000,Hawaii,Suicide,137,11.2
+1999,Georgia,Suicide,873,11.2
+1999,Kansas,Suicide,299,11.2
+1999,New Hampshire,Suicide,137,11.2
+1999,Virginia,Suicide,791,11.2
+2016,Idaho,Influenza and pneumonia,207,11.3
+2016,Montana,Kidney disease,155,11.3
+2016,North Dakota,Kidney disease,106,11.3
+2014,Idaho,Influenza and pneumonia,200,11.3
+2014,New Jersey,Influenza and pneumonia,1234,11.3
+2014,New Mexico,Kidney disease,267,11.3
+2013,Hawaii,Kidney disease,209,11.3
+2012,Delaware,Influenza and pneumonia,121,11.3
+2012,Idaho,Influenza and pneumonia,189,11.3
+2012,Maryland,Kidney disease,704,11.3
+2011,New Hampshire,Kidney disease,172,11.3
+2010,New York,Alzheimer's disease,2616,11.3
+2010,Delaware,Suicide,106,11.3
+2010,Montana,Kidney disease,133,11.3
+2009,Montana,Kidney disease,129,11.3
+2007,United States,Suicide,34598,11.3
+2006,Ohio,Suicide,1325,11.3
+2004,Georgia,Suicide,973,11.3
+2004,Indiana,Suicide,704,11.3
+2004,South Carolina,Suicide,482,11.3
+2002,Wisconsin,Suicide,627,11.3
+2000,Indiana,Suicide,683,11.3
+2000,Nebraska,Suicide,193,11.3
+2000,Utah,Kidney disease,170,11.3
+2017,District of Columbia,Influenza and pneumonia,79,11.4
+2015,Maine,Kidney disease,211,11.4
+2015,New Hampshire,Kidney disease,194,11.4
+2014,Nevada,Diabetes,350,11.4
+2013,Maryland,Kidney disease,737,11.4
+2011,Florida,Kidney disease,3012,11.4
+2011,Minnesota,Kidney disease,696,11.4
+2010,Arizona,Influenza and pneumonia,768,11.4
+2009,New Hampshire,Kidney disease,165,11.4
+2007,Washington,Influenza and pneumonia,743,11.4
+2006,Mississippi,Suicide,325,11.4
+2005,New York,Kidney disease,2360,11.4
+2004,Ohio,Suicide,1319,11.4
+2003,Alabama,Suicide,521,11.4
+2003,Delaware,Suicide,94,11.4
+2001,Alabama,Suicide,512,11.4
+2001,Georgia,Suicide,935,11.4
+2001,South Carolina,Suicide,467,11.4
+2001,Vermont,Suicide,72,11.4
+2001,Colorado,Kidney disease,391,11.4
+2001,New Hampshire,Kidney disease,136,11.4
+2000,Texas,Kidney disease,1870,11.4
+1999,Connecticut,Alzheimer's disease,449,11.4
+2016,District of Columbia,Influenza and pneumonia,78,11.5
+2016,Delaware,Suicide,119,11.5
+2014,District of Columbia,Influenza and pneumonia,74,11.5
+2014,New Hampshire,Influenza and pneumonia,194,11.5
+2014,Maryland,Kidney disease,751,11.5
+2014,Nebraska,Kidney disease,265,11.5
+2011,Texas,Suicide,2896,11.5
+2011,Hawaii,Kidney disease,201,11.5
+2010,North Dakota,Kidney disease,104,11.5
+2009,Michigan,Suicide,1169,11.5
+2008,Colorado,Kidney disease,483,11.5
+2006,Louisiana,Suicide,492,11.5
+2005,Alabama,Suicide,535,11.5
+2005,North Carolina,Suicide,1009,11.5
+2005,Ohio,Suicide,1341,11.5
+2004,Iowa,Suicide,343,11.5
+2003,South Carolina,Suicide,476,11.5
+2003,Colorado,Kidney disease,409,11.5
+2003,Maryland,Kidney disease,583,11.5
+2003,Rhode Island,Kidney disease,149,11.5
+2002,Alabama,Suicide,514,11.5
+2001,Utah,Kidney disease,178,11.5
+2017,Delaware,Suicide,112,11.6
+2017,Rhode Island,Kidney disease,176,11.6
+2016,Iowa,Influenza and pneumonia,504,11.6
+2013,Minnesota,Influenza and pneumonia,751,11.6
+2013,Nebraska,Suicide,220,11.6
+2012,Maine,Influenza and pneumonia,205,11.6
+2009,Texas,Suicide,2809,11.6
+2008,Washington,Influenza and pneumonia,771,11.6
+2008,United States,Suicide,36035,11.6
+2007,North Carolina,Suicide,1077,11.6
+2007,South Carolina,Suicide,530,11.6
+2006,Utah,Kidney disease,210,11.6
+2006,Wyoming,Kidney disease,58,11.6
+2005,Wisconsin,Suicide,643,11.6
+2004,New York,Kidney disease,2383,11.6
+2003,Georgia,Suicide,972,11.6
+2003,Wisconsin,Suicide,647,11.6
+2002,New Hampshire,Kidney disease,141,11.6
+2000,Alaska,Kidney disease,30,11.6
+1999,Kentucky,Suicide,470,11.6
+2017,Alaska,Influenza and pneumonia,66,11.7
+2017,New Jersey,Influenza and pneumonia,1337,11.7
+2016,Connecticut,Influenza and pneumonia,572,11.7
+2016,New Mexico,Kidney disease,293,11.7
+2015,Nebraska,Suicide,223,11.7
+2014,Rhode Island,Influenza and pneumonia,176,11.7
+2014,Maine,Kidney disease,223,11.7
+2013,Texas,Suicide,3059,11.7
+2012,Georgia,Suicide,1168,11.7
+2011,Georgia,Suicide,1157,11.7
+2010,Georgia,Suicide,1133,11.7
+2010,Virginia,Suicide,963,11.7
+2009,Oregon,Influenza and pneumonia,507,11.7
+2009,Delaware,Suicide,107,11.7
+2009,Virginia,Suicide,963,11.7
+2007,Hawaii,Kidney disease,176,11.7
+2004,Alabama,Suicide,541,11.7
+2004,Tennessee,Kidney disease,680,11.7
+2002,Utah,Kidney disease,184,11.7
+2001,Indiana,Suicide,715,11.7
+2001,Mississippi,Suicide,328,11.7
+2001,Wisconsin,Suicide,639,11.7
+2001,Wyoming,Kidney disease,54,11.7
+2017,Rhode Island,Suicide,129,11.8
+2016,New Hampshire,Influenza and pneumonia,203,11.8
+2014,Hawaii,Kidney disease,220,11.8
+2013,Hawaii,Suicide,171,11.8
+2012,Connecticut,Influenza and pneumonia,558,11.8
+2011,Tennessee,Kidney disease,810,11.8
+2010,Texas,Suicide,2891,11.8
+2009,United States,Suicide,36909,11.8
+2008,Michigan,Suicide,1180,11.8
+2008,Pennsylvania,Suicide,1539,11.8
+2008,Virginia,Suicide,948,11.8
+2008,Idaho,Kidney disease,173,11.8
+2008,North Dakota,Kidney disease,98,11.8
+2006,South Carolina,Suicide,524,11.8
+2006,New Hampshire,Kidney disease,160,11.8
+2005,South Carolina,Suicide,510,11.8
+2004,Hawaii,Kidney disease,164,11.8
+2003,Missouri,Suicide,679,11.8
+2003,Tennessee,Kidney disease,677,11.8
+2002,Nebraska,Suicide,201,11.8
+2002,North Carolina,Suicide,986,11.8
+2000,Maine,Suicide,154,11.8
+1999,South Carolina,Kidney disease,434,11.8
+2017,Maryland,Kidney disease,830,11.9
+2016,Wisconsin,Influenza and pneumonia,888,11.9
+2013,Connecticut,Kidney disease,565,11.9
+2012,Texas,Suicide,3037,11.9
+2011,Maryland,Kidney disease,713,11.9
+2010,Nebraska,Influenza and pneumonia,266,11.9
+2010,Pennsylvania,Suicide,1576,11.9
+2009,Georgia,Suicide,1134,11.9
+2009,Iowa,Suicide,361,11.9
+2009,New Hampshire,Suicide,166,11.9
+2008,Delaware,Suicide,109,11.9
+2007,District of Columbia,Kidney disease,67,11.9
+2005,Indiana,Suicide,745,11.9
+2005,Rhode Island,Kidney disease,156,11.9
+2004,Louisiana,Suicide,537,11.9
+2004,North Carolina,Suicide,1027,11.9
+2004,Wisconsin,Suicide,662,11.9
+2003,Hawaii,Alzheimer's disease,161,11.9
+2003,Indiana,Suicide,736,11.9
+2003,Iowa,Suicide,352,11.9
+2003,Mississippi,Suicide,336,11.9
+2003,New York,Kidney disease,2415,11.9
+2003,Wyoming,Kidney disease,57,11.9
+2002,Arizona,Kidney disease,622,11.9
+2002,Colorado,Kidney disease,417,11.9
+2001,Washington,Suicide,712,11.9
+1999,Alaska,Alzheimer's disease,24,11.9
+1999,Louisiana,Suicide,518,11.9
+1999,Oklahoma,Kidney disease,425,11.9
+1999,Wisconsin,Kidney disease,677,11.9
+2016,Maine,Influenza and pneumonia,231,12.0
+2016,South Carolina,Influenza and pneumonia,690,12.0
+2013,Colorado,Influenza and pneumonia,606,12.0
+2013,Georgia,Suicide,1212,12.0
+2012,Minnesota,Suicide,656,12.0
+2011,New Mexico,Kidney disease,268,12.0
+2011,North Dakota,Kidney disease,110,12.0
+2010,North Carolina,Suicide,1174,12.0
+2008,Oregon,Influenza and pneumonia,517,12.0
+2008,Louisiana,Suicide,532,12.0
+2008,South Carolina,Suicide,565,12.0
+2008,Rhode Island,Kidney disease,163,12.0
+2007,Louisiana,Suicide,522,12.0
+2007,Utah,Kidney disease,220,12.0
+2006,Wisconsin,Suicide,670,12.0
+2006,Montana,Kidney disease,132,12.0
+2005,New Hampshire,Suicide,162,12.0
+2005,Tennessee,Kidney disease,719,12.0
+2003,New Hampshire,Suicide,158,12.0
+2003,New Hampshire,Kidney disease,150,12.0
+2001,North Carolina,Suicide,997,12.0
+2000,North Carolina,Suicide,971,12.0
+2000,Maine,Kidney disease,175,12.0
+2000,Montana,Kidney disease,116,12.0
+1999,New Jersey,Alzheimer's disease,1041,12.0
+1999,Maryland,Kidney disease,563,12.0
+1999,New York,Kidney disease,2302,12.0
+2016,Hawaii,Suicide,174,12.1
+2016,Connecticut,Kidney disease,570,12.1
+2016,Maryland,Kidney disease,823,12.1
+2015,Connecticut,Kidney disease,584,12.1
+2013,Minnesota,Suicide,678,12.1
+2012,District of Columbia,Influenza and pneumonia,76,12.1
+2011,New Jersey,Influenza and pneumonia,1257,12.1
+2010,Connecticut,Influenza and pneumonia,568,12.1
+2010,Iowa,Suicide,372,12.1
+2010,United States,Suicide,38364,12.1
+2010,Idaho,Kidney disease,186,12.1
+2009,Nebraska,Kidney disease,258,12.1
+2008,Kansas,Suicide,337,12.1
+2008,Florida,Kidney disease,2946,12.1
+2006,Colorado,Kidney disease,472,12.1
+2005,District of Columbia,Kidney disease,68,12.1
+2002,Indiana,Suicide,743,12.1
+2002,Missouri,Suicide,693,12.1
+2001,Kentucky,Suicide,495,12.1
+2001,Maine,Suicide,161,12.1
+2001,Maryland,Kidney disease,593,12.1
+1999,West Virginia,Suicide,229,12.1
+1999,Connecticut,Kidney disease,457,12.1
+1999,Minnesota,Kidney disease,605,12.1
+1999,Nebraska,Kidney disease,232,12.1
+2014,Minnesota,Suicide,686,12.2
+2014,Texas,Suicide,3254,12.2
+2014,Wyoming,Kidney disease,78,12.2
+2013,Connecticut,Influenza and pneumonia,604,12.2
+2013,Rhode Island,Suicide,132,12.2
+2012,Montana,Influenza and pneumonia,155,12.2
+2011,Michigan,Suicide,1221,12.2
+2010,Ohio,Suicide,1439,12.2
+2009,North Carolina,Suicide,1174,12.2
+2009,Pennsylvania,Suicide,1631,12.2
+2009,Florida,Kidney disease,3050,12.2
+2008,Ohio,Suicide,1412,12.2
+2007,Florida,Kidney disease,2923,12.2
+2006,North Carolina,Suicide,1106,12.2
+2006,Vermont,Suicide,81,12.2
+2006,District of Columbia,Kidney disease,68,12.2
+2006,Hawaii,Kidney disease,179,12.2
+2005,Florida,Influenza and pneumonia,2802,12.2
+2004,Hawaii,Alzheimer's disease,171,12.2
+2004,Mississippi,Suicide,350,12.2
+2002,Mississippi,Suicide,343,12.2
+2001,Tennessee,Suicide,711,12.2
+2001,New York,Kidney disease,2421,12.2
+2000,Kansas,Suicide,325,12.2
+2000,Arizona,Kidney disease,614,12.2
+1999,Florida,Suicide,2029,12.2
+2017,South Carolina,Influenza and pneumonia,723,12.3
+2015,Colorado,Influenza and pneumonia,659,12.3
+2015,Maryland,Kidney disease,834,12.3
+2012,Wyoming,Kidney disease,72,12.3
+2011,North Carolina,Suicide,1213,12.3
+2011,Ohio,Suicide,1465,12.3
+2011,United States,Suicide,39518,12.3
+2010,Colorado,Influenza and pneumonia,550,12.3
+2010,Louisiana,Suicide,557,12.3
+2010,Rhode Island,Suicide,129,12.3
+2009,Nebraska,Influenza and pneumonia,266,12.3
+2008,North Carolina,Suicide,1162,12.3
+2007,Indiana,Suicide,790,12.3
+2006,Washington,Suicide,809,12.3
+2006,Nebraska,Kidney disease,249,12.3
+2005,Minnesota,Kidney disease,669,12.3
+2005,Nebraska,Kidney disease,245,12.3
+2003,North Dakota,Suicide,81,12.3
+2003,Minnesota,Kidney disease,654,12.3
+2003,New Mexico,Kidney disease,217,12.3
+2002,South Dakota,Suicide,94,12.3
+2002,New York,Kidney disease,2465,12.3
+2000,Vermont,Suicide,77,12.3
+1999,Tennessee,Kidney disease,675,12.3
+2016,Oklahoma,Influenza and pneumonia,546,12.4
+2016,Maine,Kidney disease,239,12.4
+2015,Idaho,Influenza and pneumonia,218,12.4
+2013,Louisiana,Suicide,583,12.4
+2012,Hawaii,Alzheimer's disease,249,12.4
+2012,Louisiana,Suicide,567,12.4
+2012,Pennsylvania,Suicide,1647,12.4
+2012,Wisconsin,Suicide,723,12.4
+2012,Connecticut,Kidney disease,569,12.4
+2012,Utah,Kidney disease,270,12.4
+2011,Rhode Island,Kidney disease,174,12.4
+2009,District of Columbia,Influenza and pneumonia,73,12.4
+2009,Idaho,Kidney disease,186,12.4
+2008,New Hampshire,Kidney disease,174,12.4
+2007,Alabama,Suicide,592,12.4
+2006,Alabama,Suicide,580,12.4
+2005,Maine,Suicide,175,12.4
+2004,Washington,Influenza and pneumonia,738,12.4
+2004,Maine,Suicide,171,12.4
+2004,Missouri,Suicide,715,12.4
+2000,Florida,Suicide,2086,12.4
+2000,Washington,Suicide,727,12.4
+2000,Maryland,Kidney disease,594,12.4
+2017,Wisconsin,Kidney disease,922,12.5
+2016,Alaska,Influenza and pneumonia,61,12.5
+2015,New Jersey,Influenza and pneumonia,1402,12.5
+2015,Texas,Suicide,3403,12.5
+2015,North Dakota,Kidney disease,118,12.5
+2014,Mississippi,Suicide,380,12.5
+2013,Delaware,Suicide,122,12.5
+2013,Virginia,Suicide,1072,12.5
+2012,New Mexico,Influenza and pneumonia,281,12.5
+2012,Michigan,Suicide,1261,12.5
+2012,Nebraska,Suicide,232,12.5
+2011,Louisiana,Suicide,573,12.5
+2011,Minnesota,Suicide,683,12.5
+2011,Alaska,Kidney disease,53,12.5
+2010,Michigan,Suicide,1263,12.5
+2010,Wyoming,Kidney disease,69,12.5
+2009,Alaska,Influenza and pneumonia,51,12.5
+2009,Hawaii,Suicide,175,12.5
+2009,Wisconsin,Suicide,724,12.5
+2008,Minnesota,Influenza and pneumonia,745,12.5
+2008,Hawaii,Kidney disease,197,12.5
+2007,South Dakota,Suicide,102,12.5
+2005,Florida,Suicide,2347,12.5
+2005,Missouri,Suicide,727,12.5
+2005,Vermont,Suicide,78,12.5
+2005,Colorado,Kidney disease,470,12.5
+2004,Minnesota,Kidney disease,669,12.5
+2002,Maine,Suicide,166,12.5
+2002,District of Columbia,Kidney disease,70,12.5
+2001,Arizona,Kidney disease,644,12.5
+2000,Missouri,Suicide,699,12.5
+2000,New York,Kidney disease,2440,12.5
+1999,Alabama,Suicide,555,12.5
+2017,Washington,Influenza and pneumonia,1041,12.6
+2016,Indiana,Influenza and pneumonia,962,12.6
+2016,Texas,Suicide,3488,12.6
+2015,New York,Alzheimer's disease,3174,12.6
+2015,Delaware,Suicide,122,12.6
+2014,Georgia,Suicide,1295,12.6
+2014,Ohio,Suicide,1491,12.6
+2013,Hawaii,Alzheimer's disease,260,12.6
+2013,New Jersey,Influenza and pneumonia,1356,12.6
+2013,North Carolina,Suicide,1284,12.6
+2013,United States,Suicide,41149,12.6
+2012,United States,Suicide,40600,12.6
+2012,New Mexico,Kidney disease,285,12.6
+2011,Alaska,Influenza and pneumonia,58,12.6
+2011,Virginia,Suicide,1054,12.6
+2010,New Hampshire,Influenza and pneumonia,191,12.6
+2008,Alabama,Suicide,604,12.6
+2008,Indiana,Suicide,809,12.6
+2008,Iowa,Suicide,380,12.6
+2007,Rhode Island,Kidney disease,167,12.6
+2006,Oregon,Influenza and pneumonia,522,12.6
+2006,Florida,Suicide,2440,12.6
+2006,Tennessee,Kidney disease,768,12.6
+2004,New Mexico,Kidney disease,227,12.6
+2002,Maryland,Kidney disease,630,12.6
+2002,Minnesota,Kidney disease,649,12.6
+1999,Arkansas,Suicide,336,12.6
+1999,Missouri,Suicide,700,12.6
+2016,Virginia,Influenza and pneumonia,1177,12.7
+2016,Mississippi,Suicide,383,12.7
+2015,Georgia,Suicide,1317,12.7
+2015,Virginia,Suicide,1118,12.7
+2012,Nebraska,Influenza and pneumonia,291,12.7
+2012,Iowa,Suicide,383,12.7
+2012,North Carolina,Suicide,1286,12.7
+2012,Virginia,Suicide,1063,12.7
+2012,Delaware,Kidney disease,139,12.7
+2009,Alaska,Kidney disease,47,12.7
+2008,Maine,Suicide,181,12.7
+2007,Delaware,Influenza and pneumonia,117,12.7
+2007,Hawaii,Influenza and pneumonia,199,12.7
+2007,Wisconsin,Suicide,729,12.7
+2005,Alaska,Influenza and pneumonia,44,12.7
+2005,Mississippi,Suicide,363,12.7
+2004,Vermont,Influenza and pneumonia,86,12.7
+2003,Utah,Kidney disease,207,12.7
+2002,Kansas,Suicide,345,12.7
+2002,Texas,Kidney disease,2166,12.7
+2001,North Dakota,Suicide,79,12.7
+2000,South Dakota,Suicide,95,12.7
+2000,Tennessee,Suicide,730,12.7
+1999,Tennessee,Suicide,726,12.7
+2014,Nevada,Kidney disease,365,12.8
+2013,New Hampshire,Suicide,185,12.8
+2012,New Hampshire,Influenza and pneumonia,204,12.8
+2011,Montana,Influenza and pneumonia,156,12.8
+2011,Hawaii,Suicide,181,12.8
+2011,Wisconsin,Suicide,745,12.8
+2010,Hawaii,Kidney disease,208,12.8
+2009,Indiana,Suicide,828,12.8
+2008,Wisconsin,Suicide,743,12.8
+2008,Nebraska,Kidney disease,270,12.8
+2007,Nebraska,Kidney disease,269,12.8
+2007,New Mexico,Kidney disease,252,12.8
+2005,Washington,Suicide,822,12.8
+2004,New Hampshire,Kidney disease,163,12.8
+2003,Florida,Suicide,2297,12.8
+2003,Kansas,Suicide,347,12.8
+2001,Missouri,Suicide,725,12.8
+2000,Kentucky,Suicide,521,12.8
+2017,Wisconsin,Influenza and pneumonia,974,12.9
+2017,New Mexico,Kidney disease,330,12.9
+2017,North Dakota,Kidney disease,122,12.9
+2016,Oklahoma,Kidney disease,577,12.9
+2015,New Mexico,Kidney disease,316,12.9
+2014,Iowa,Suicide,407,12.9
+2014,Virginia,Suicide,1123,12.9
+2014,Connecticut,Kidney disease,605,12.9
+2013,Rhode Island,Influenza and pneumonia,195,12.9
+2013,Michigan,Suicide,1295,12.9
+2013,Ohio,Suicide,1526,12.9
+2013,North Dakota,Kidney disease,117,12.9
+2010,Florida,Kidney disease,3297,12.9
+2009,South Dakota,Influenza and pneumonia,134,12.9
+2006,Washington,Influenza and pneumonia,814,12.9
+2006,Alaska,Kidney disease,44,12.9
+2006,Minnesota,Kidney disease,711,12.9
+2006,Rhode Island,Kidney disease,167,12.9
+2003,Tennessee,Suicide,762,12.9
+2002,New Mexico,Kidney disease,220,12.9
+2001,Montana,Kidney disease,128,12.9
+2017,United States,Kidney disease,50633,13.0
+2017,Maine,Kidney disease,260,13.0
+2016,North Carolina,Suicide,1373,13.0
+2016,Wisconsin,Kidney disease,960,13.0
+2015,Texas,Influenza and pneumonia,3214,13.0
+2014,United States,Suicide,42826,13.0
+2013,Mississippi,Suicide,388,13.0
+2012,Ohio,Suicide,1542,13.0
+2012,Vermont,Suicide,87,13.0
+2011,Delaware,Influenza and pneumonia,133,13.0
+2011,North Dakota,Influenza and pneumonia,120,13.0
+2010,Mississippi,Suicide,388,13.0
+2009,New Jersey,Influenza and pneumonia,1309,13.0
+2009,South Carolina,Suicide,619,13.0
+2009,Vermont,Suicide,87,13.0
+2008,Missouri,Suicide,779,13.0
+2007,Nevada,Diabetes,312,13.0
+2006,Nevada,Diabetes,294,13.0
+2006,Indiana,Suicide,824,13.0
+2005,New Mexico,Kidney disease,239,13.0
+2004,Arkansas,Suicide,361,13.0
+2004,Florida,Suicide,2389,13.0
+2003,Vermont,Suicide,83,13.0
+2002,Kentucky,Suicide,540,13.0
+2000,Arkansas,Suicide,349,13.0
+1999,United States,Kidney disease,35525,13.0
+2017,Connecticut,Influenza and pneumonia,675,13.1
+2017,New Hampshire,Influenza and pneumonia,230,13.1
+2017,Virginia,Influenza and pneumonia,1245,13.1
+2016,New York,Alzheimer's disease,3349,13.1
+2016,Nebraska,Suicide,246,13.1
+2016,United States,Kidney disease,50046,13.1
+2014,North Carolina,Suicide,1352,13.1
+2014,Wisconsin,Suicide,769,13.1
+2012,Hawaii,Suicide,190,13.1
+2012,United States,Kidney disease,45622,13.1
+2011,Colorado,Influenza and pneumonia,618,13.1
+2011,Mississippi,Suicide,389,13.1
+2011,Connecticut,Kidney disease,602,13.1
+2010,Indiana,Suicide,864,13.1
+2010,New Mexico,Kidney disease,276,13.1
+2010,Utah,Kidney disease,263,13.1
+2009,New Hampshire,Influenza and pneumonia,194,13.1
+2009,Mississippi,Suicide,381,13.1
+2009,West Virginia,Suicide,253,13.1
+2008,New Hampshire,Suicide,179,13.1
+2008,North Dakota,Suicide,86,13.1
+2008,Montana,Kidney disease,151,13.1
+2007,Washington,Suicide,865,13.1
+2005,Hawaii,Alzheimer's disease,192,13.1
+2005,New Hampshire,Kidney disease,173,13.1
+2003,Washington,Suicide,803,13.1
+2003,South Dakota,Kidney disease,124,13.1
+2001,Alaska,Influenza and pneumonia,36,13.1
+2000,Connecticut,Alzheimer's disease,526,13.1
+2000,District of Columbia,Alzheimer's disease,75,13.1
+2000,Alabama,Suicide,583,13.1
+2000,Wisconsin,Kidney disease,751,13.1
+2017,New York,Alzheimer's disease,3521,13.2
+2017,Iowa,Influenza and pneumonia,578,13.2
+2016,Minnesota,Suicide,745,13.2
+2016,Virginia,Suicide,1166,13.2
+2016,Massachusetts,Kidney disease,1139,13.2
+2015,Minnesota,Suicide,730,13.2
+2014,Delaware,Suicide,126,13.2
+2014,United States,Kidney disease,48146,13.2
+2013,District of Columbia,Influenza and pneumonia,83,13.2
+2013,New Jersey,Kidney disease,1400,13.2
+2013,New Mexico,Kidney disease,302,13.2
+2013,United States,Kidney disease,47112,13.2
+2012,Delaware,Suicide,125,13.2
+2011,Alabama,Suicide,654,13.2
+2011,Pennsylvania,Suicide,1747,13.2
+2010,Maine,Suicide,186,13.2
+2009,New Mexico,Kidney disease,274,13.2
+2008,Alaska,Influenza and pneumonia,51,13.2
+2008,Washington,Suicide,889,13.2
+2007,Florida,Suicide,2587,13.2
+2007,Connecticut,Kidney disease,566,13.2
+2007,Maryland,Kidney disease,731,13.2
+2006,Hawaii,Alzheimer's disease,201,13.2
+2005,West Virginia,Suicide,255,13.2
+2004,Tennessee,Suicide,792,13.2
+2001,New Hampshire,Suicide,167,13.2
+2000,West Virginia,Suicide,245,13.2
+2000,Minnesota,Kidney disease,661,13.2
+1999,Kansas,Kidney disease,390,13.2
+2017,Montana,Influenza and pneumonia,185,13.3
+2017,Utah,Influenza and pneumonia,334,13.3
+2016,Georgia,Suicide,1409,13.3
+2016,Michigan,Suicide,1364,13.3
+2015,United States,Suicide,44193,13.3
+2015,Wyoming,Kidney disease,86,13.3
+2014,Colorado,Influenza and pneumonia,701,13.3
+2014,Connecticut,Influenza and pneumonia,644,13.3
+2014,Michigan,Suicide,1354,13.3
+2014,Pennsylvania,Suicide,1817,13.3
+2013,Nevada,Kidney disease,370,13.3
+2012,Michigan,Influenza and pneumonia,1565,13.3
+2012,North Dakota,Kidney disease,117,13.3
+2010,Massachusetts,Diabetes,1028,13.3
+2010,Wisconsin,Influenza and pneumonia,904,13.3
+2009,Massachusetts,Diabetes,1007,13.3
+2009,Washington,Suicide,921,13.3
+2009,Connecticut,Kidney disease,585,13.3
+2009,North Dakota,Kidney disease,118,13.3
+2008,Hawaii,Alzheimer's disease,218,13.3
+2007,Tennessee,Kidney disease,831,13.3
+2006,Arkansas,Suicide,376,13.3
+2006,North Dakota,Suicide,90,13.3
+2005,Kansas,Suicide,362,13.3
+2004,Kentucky,Suicide,560,13.3
+2004,Washington,Suicide,830,13.3
+2002,Florida,Suicide,2338,13.3
+2002,Tennessee,Suicide,778,13.3
+2000,Idaho,Suicide,167,13.3
+2000,Nebraska,Kidney disease,254,13.3
+1999,Mississippi,Alzheimer's disease,356,13.3
+2017,Texas,Suicide,3778,13.4
+2017,Virginia,Suicide,1179,13.4
+2017,Massachusetts,Kidney disease,1193,13.4
+2015,Nevada,Diabetes,420,13.4
+2015,North Carolina,Suicide,1406,13.4
+2015,United States,Kidney disease,49959,13.4
+2014,Nebraska,Suicide,251,13.4
+2013,Pennsylvania,Suicide,1788,13.4
+2012,Texas,Influenza and pneumonia,2974,13.4
+2012,Oklahoma,Kidney disease,554,13.4
+2012,Tennessee,Kidney disease,933,13.4
+2011,Rhode Island,Diabetes,180,13.4
+2011,Oklahoma,Kidney disease,550,13.4
+2011,United States,Kidney disease,45591,13.4
+2010,Maine,Influenza and pneumonia,234,13.4
+2010,Wisconsin,Suicide,793,13.4
+2010,Connecticut,Kidney disease,599,13.4
+2010,Nebraska,Kidney disease,290,13.4
+2007,Nevada,Alzheimer's disease,248,13.4
+2007,Ohio,Influenza and pneumonia,1743,13.4
+2007,Tennessee,Suicide,844,13.4
+2007,Wyoming,Kidney disease,68,13.4
+2006,New Mexico,Kidney disease,262,13.4
+2005,Kentucky,Suicide,566,13.4
+2002,Washington,Suicide,811,13.4
+1999,Maine,Suicide,175,13.4
+1999,Alaska,Kidney disease,34,13.4
+1999,Delaware,Kidney disease,100,13.4
+1999,Maine,Kidney disease,191,13.4
+2016,United States,Influenza and pneumonia,51537,13.5
+2016,United States,Suicide,44965,13.5
+2015,Hawaii,Suicide,201,13.5
+2014,Wisconsin,Kidney disease,980,13.5
+2012,Indiana,Influenza and pneumonia,973,13.5
+2012,Pennsylvania,Influenza and pneumonia,2360,13.5
+2012,Michigan,Kidney disease,1586,13.5
+2011,Idaho,Influenza and pneumonia,217,13.5
+2011,Indiana,Suicide,881,13.5
+2010,District of Columbia,Influenza and pneumonia,80,13.5
+2010,Idaho,Influenza and pneumonia,208,13.5
+2010,South Carolina,Suicide,637,13.5
+2010,Alaska,Kidney disease,56,13.5
+2009,Delaware,Influenza and pneumonia,132,13.5
+2009,Kentucky,Suicide,592,13.5
+2008,Alaska,Kidney disease,50,13.5
+2008,Connecticut,Kidney disease,589,13.5
+2007,Missouri,Suicide,808,13.5
+2007,Ohio,Kidney disease,1747,13.5
+2006,Missouri,Suicide,799,13.5
+2006,Connecticut,Kidney disease,567,13.5
+2004,Florida,Influenza and pneumonia,3044,13.5
+2004,Maryland,Kidney disease,699,13.5
+2003,South Dakota,Suicide,102,13.5
+2001,Hawaii,Diabetes,173,13.5
+2001,Delaware,Suicide,108,13.5
+2001,Florida,Suicide,2314,13.5
+2001,Vermont,Kidney disease,86,13.5
+2001,Wisconsin,Kidney disease,791,13.5
+2000,United States,Kidney disease,37251,13.5
+2017,New Mexico,Influenza and pneumonia,338,13.6
+2017,Georgia,Suicide,1451,13.6
+2015,Connecticut,Influenza and pneumonia,667,13.6
+2015,New Mexico,Influenza and pneumonia,322,13.6
+2013,Delaware,Influenza and pneumonia,150,13.6
+2013,Maine,Kidney disease,252,13.6
+2012,Massachusetts,Diabetes,1099,13.6
+2012,New Jersey,Kidney disease,1431,13.6
+2011,South Carolina,Suicide,658,13.6
+2010,Michigan,Influenza and pneumonia,1529,13.6
+2010,Montana,Influenza and pneumonia,168,13.6
+2010,Pennsylvania,Influenza and pneumonia,2324,13.6
+2010,Maryland,Kidney disease,803,13.6
+2009,Idaho,Influenza and pneumonia,207,13.6
+2009,Kansas,Suicide,382,13.6
+2007,Maine,Suicide,191,13.6
+2007,Mississippi,Suicide,396,13.6
+2005,Wyoming,Kidney disease,66,13.6
+2004,Minnesota,Influenza and pneumonia,750,13.6
+2003,Florida,Influenza and pneumonia,2996,13.6
+2003,Arkansas,Suicide,374,13.6
+2003,Kentucky,Suicide,567,13.6
+2002,Connecticut,Alzheimer's disease,570,13.6
+2001,Texas,Kidney disease,2269,13.6
+2000,Connecticut,Kidney disease,524,13.6
+1999,Nevada,Alzheimer's disease,174,13.6
+2017,Idaho,Influenza and pneumonia,255,13.7
+2016,Michigan,Influenza and pneumonia,1672,13.7
+2015,Montana,Influenza and pneumonia,183,13.7
+2015,Wisconsin,Kidney disease,996,13.7
+2014,Iowa,Influenza and pneumonia,582,13.7
+2014,Maine,Influenza and pneumonia,258,13.7
+2014,Montana,Influenza and pneumonia,179,13.7
+2012,South Carolina,Suicide,673,13.7
+2010,Iowa,Influenza and pneumonia,560,13.7
+2010,Florida,Suicide,2789,13.7
+2009,Alabama,Suicide,673,13.7
+2009,Minnesota,Kidney disease,807,13.7
+2009,Rhode Island,Kidney disease,190,13.7
+2008,West Virginia,Suicide,261,13.7
+2008,Maryland,Kidney disease,775,13.7
+2007,Alaska,Influenza and pneumonia,48,13.7
+2007,Kansas,Suicide,382,13.7
+2006,District of Columbia,Influenza and pneumonia,76,13.7
+2006,New Jersey,Influenza and pneumonia,1315,13.7
+2005,North Dakota,Suicide,92,13.7
+2005,Connecticut,Kidney disease,580,13.7
+2004,Kansas,Suicide,370,13.7
+2003,Oklahoma,Suicide,476,13.7
+1999,Colorado,Suicide,574,13.7
+1999,South Dakota,Suicide,103,13.7
+2017,Georgia,Influenza and pneumonia,1400,13.8
+2017,Indiana,Influenza and pneumonia,1078,13.8
+2016,New Jersey,Kidney disease,1535,13.8
+2015,Michigan,Suicide,1410,13.8
+2014,Delaware,Influenza and pneumonia,156,13.8
+2014,Wisconsin,Influenza and pneumonia,1002,13.8
+2014,Hawaii,Suicide,204,13.8
+2014,New Jersey,Kidney disease,1502,13.8
+2013,Florida,Suicide,2928,13.8
+2012,Oklahoma,Influenza and pneumonia,573,13.8
+2011,Kansas,Suicide,394,13.8
+2011,New Hampshire,Suicide,198,13.8
+2010,Nevada,Diabetes,350,13.8
+2010,Delaware,Influenza and pneumonia,138,13.8
+2010,Rhode Island,Influenza and pneumonia,197,13.8
+2007,New Jersey,Influenza and pneumonia,1343,13.8
+2007,Minnesota,Kidney disease,780,13.8
+2004,Hawaii,Diabetes,194,13.8
+2017,Oklahoma,Influenza and pneumonia,625,13.9
+2017,Rhode Island,Influenza and pneumonia,206,13.9
+2017,Minnesota,Suicide,783,13.9
+2017,New Jersey,Kidney disease,1591,13.9
+2016,Pennsylvania,Influenza and pneumonia,2491,13.9
+2015,Connecticut,Diabetes,653,13.9
+2015,Indiana,Influenza and pneumonia,1044,13.9
+2015,Iowa,Suicide,433,13.9
+2015,Ohio,Suicide,1650,13.9
+2014,South Carolina,Influenza and pneumonia,751,13.9
+2014,Florida,Suicide,3035,13.9
+2013,New Hampshire,Influenza and pneumonia,226,13.9
+2013,Michigan,Kidney disease,1660,13.9
+2011,Florida,Suicide,2880,13.9
+2011,Iowa,Suicide,422,13.9
+2010,North Dakota,Influenza and pneumonia,128,13.9
+2010,Washington,Suicide,957,13.9
+2009,North Dakota,Suicide,90,13.9
+2009,Maryland,Kidney disease,803,13.9
+2008,District of Columbia,Influenza and pneumonia,78,13.9
+2008,Florida,Suicide,2740,13.9
+2008,Mississippi,Suicide,409,13.9
+2008,District of Columbia,Kidney disease,78,13.9
+2007,Vermont,Suicide,89,13.9
+2006,Kansas,Suicide,379,13.9
+2006,Ohio,Kidney disease,1758,13.9
+2004,Nevada,Diabetes,290,13.9
+2002,Oklahoma,Kidney disease,500,13.9
+2002,South Dakota,Kidney disease,128,13.9
+2001,Delaware,Kidney disease,108,13.9
+2001,District of Columbia,Kidney disease,79,13.9
+1999,Oregon,Suicide,478,13.9
+2017,Maryland,Influenza and pneumonia,990,14.0
+2017,United States,Suicide,47173,14.0
+2017,Florida,Suicide,3227,14.0
+2016,California,Influenza and pneumonia,5981,14.0
+2016,Florida,Suicide,3143,14.0
+2015,Mississippi,Suicide,431,14.0
+2015,Pennsylvania,Suicide,1894,14.0
+2013,Maine,Influenza and pneumonia,258,14.0
+2013,South Carolina,Suicide,696,14.0
+2013,Ohio,Kidney disease,1985,14.0
+2013,Wisconsin,Kidney disease,993,14.0
+2012,Mississippi,Suicide,410,14.0
+2010,Alabama,Suicide,679,14.0
+2010,Kansas,Suicide,401,14.0
+2010,Missouri,Suicide,856,14.0
+2009,Maine,Suicide,197,14.0
+2009,Wyoming,Kidney disease,76,14.0
+2008,Idaho,Influenza and pneumonia,206,14.0
+2008,Kentucky,Suicide,612,14.0
+2006,Alaska,Influenza and pneumonia,49,14.0
+2006,West Virginia,Suicide,269,14.0
+2005,Tennessee,Suicide,856,14.0
+2003,West Virginia,Suicide,266,14.0
+2003,Connecticut,Kidney disease,567,14.0
+2002,Arkansas,Suicide,377,14.0
+2002,Connecticut,Kidney disease,554,14.0
+2001,Connecticut,Alzheimer's disease,573,14.0
+2001,South Dakota,Suicide,105,14.0
+2001,Maine,Kidney disease,208,14.0
+1999,Utah,Suicide,282,14.0
+1999,Washington,Suicide,816,14.0
+2017,Michigan,Suicide,1457,14.1
+2016,Massachusetts,Influenza and pneumonia,1251,14.1
+2014,Alaska,Influenza and pneumonia,68,14.1
+2014,Ohio,Kidney disease,2002,14.1
+2014,Tennessee,Kidney disease,1036,14.1
+2013,Massachusetts,Diabetes,1142,14.1
+2013,Alaska,Influenza and pneumonia,66,14.1
+2013,Washington,Suicide,1027,14.1
+2013,Utah,Kidney disease,312,14.1
+2012,Wisconsin,Influenza and pneumonia,996,14.1
+2012,New Hampshire,Suicide,202,14.1
+2011,New Hampshire,Influenza and pneumonia,220,14.1
+2010,New Hampshire,Suicide,196,14.1
+2010,West Virginia,Suicide,279,14.1
+2008,Vermont,Suicide,94,14.1
+2008,Minnesota,Kidney disease,813,14.1
+2008,New Mexico,Kidney disease,287,14.1
+2006,Tennessee,Suicide,874,14.1
+2005,Maryland,Kidney disease,752,14.1
+2004,Oregon,Influenza and pneumonia,558,14.1
+2001,United States,Kidney disease,39480,14.1
+2000,Oregon,Suicide,493,14.1
+2017,Michigan,Influenza and pneumonia,1798,14.2
+2016,Louisiana,Suicide,677,14.2
+2016,Ohio,Suicide,1707,14.2
+2015,Iowa,Influenza and pneumonia,618,14.2
+2015,Wisconsin,Influenza and pneumonia,1052,14.2
+2015,Oklahoma,Kidney disease,616,14.2
+2014,Pennsylvania,Influenza and pneumonia,2541,14.2
+2014,Texas,Influenza and pneumonia,3452,14.2
+2014,Oklahoma,Kidney disease,604,14.2
+2013,Wyoming,Diabetes,89,14.2
+2013,South Carolina,Influenza and pneumonia,747,14.2
+2012,Connecticut,Diabetes,631,14.2
+2011,Nebraska,Influenza and pneumonia,325,14.2
+2011,Texas,Influenza and pneumonia,3055,14.2
+2011,Wisconsin,Influenza and pneumonia,986,14.2
+2011,Delaware,Kidney disease,149,14.2
+2011,Ohio,Kidney disease,1943,14.2
+2010,Nevada,Alzheimer's disease,296,14.2
+2010,New Mexico,Influenza and pneumonia,294,14.2
+2010,Kentucky,Suicide,631,14.2
+2010,New Hampshire,Kidney disease,206,14.2
+2009,Hawaii,Kidney disease,225,14.2
+2008,New Jersey,Influenza and pneumonia,1413,14.2
+2007,Maine,Influenza and pneumonia,236,14.2
+2007,Arkansas,Suicide,402,14.2
+2007,North Dakota,Suicide,95,14.2
+2006,Maryland,Kidney disease,767,14.2
+2003,Connecticut,Alzheimer's disease,612,14.2
+2002,Nebraska,Kidney disease,277,14.2
+2017,United States,Influenza and pneumonia,55672,14.3
+2017,North Carolina,Suicide,1521,14.3
+2016,Georgia,Influenza and pneumonia,1423,14.3
+2016,Louisiana,Influenza and pneumonia,720,14.3
+2016,Nebraska,Influenza and pneumonia,342,14.3
+2016,Michigan,Kidney disease,1791,14.3
+2015,Massachusetts,Kidney disease,1228,14.3
+2014,Indiana,Influenza and pneumonia,1063,14.3
+2014,Indiana,Suicide,948,14.3
+2014,Louisiana,Suicide,679,14.3
+2013,Maryland,Alzheimer's disease,919,14.3
+2013,Indiana,Suicide,944,14.3
+2012,North Dakota,Influenza and pneumonia,133,14.3
+2012,Indiana,Suicide,940,14.3
+2012,Maine,Kidney disease,257,14.3
+2011,Washington,Suicide,1021,14.3
+2011,Michigan,Kidney disease,1642,14.3
+2011,Wisconsin,Kidney disease,979,14.3
+2009,Missouri,Suicide,860,14.3
+2008,Ohio,Kidney disease,1865,14.3
+2008,Tennessee,Kidney disease,908,14.3
+2007,District of Columbia,Influenza and pneumonia,82,14.3
+2005,Arkansas,Suicide,400,14.3
+2004,Utah,Kidney disease,235,14.3
+2002,North Dakota,Suicide,91,14.3
+2002,Vermont,Suicide,92,14.3
+2001,Arkansas,Suicide,382,14.3
+2001,Minnesota,Kidney disease,729,14.3
+2000,Colorado,Suicide,613,14.3
+1999,Florida,Alzheimer's disease,3059,14.3
+2017,Tennessee,Kidney disease,1140,14.4
+2016,Kansas,Influenza and pneumonia,522,14.4
+2015,Florida,Suicide,3205,14.4
+2015,Indiana,Suicide,960,14.4
+2015,New Jersey,Kidney disease,1582,14.4
+2015,Tennessee,Kidney disease,1090,14.4
+2013,Texas,Influenza and pneumonia,3339,14.4
+2013,Alabama,Suicide,721,14.4
+2013,Iowa,Suicide,447,14.4
+2013,Wisconsin,Suicide,850,14.4
+2013,Oklahoma,Kidney disease,606,14.4
+2012,South Carolina,Influenza and pneumonia,726,14.4
+2012,Florida,Suicide,3002,14.4
+2012,Nevada,Kidney disease,385,14.4
+2011,Tennessee,Suicide,955,14.4
+2009,Florida,Suicide,2858,14.4
+2009,Ohio,Kidney disease,1909,14.4
+2008,Delaware,Influenza and pneumonia,135,14.4
+2005,Vermont,Influenza and pneumonia,97,14.4
+2004,Oklahoma,Suicide,506,14.4
+2004,District of Columbia,Kidney disease,79,14.4
+2004,Texas,Kidney disease,2561,14.4
+2002,Oklahoma,Suicide,501,14.4
+2002,Oregon,Suicide,518,14.4
+2002,United States,Kidney disease,40974,14.4
+2001,Oregon,Suicide,505,14.4
+2000,New Jersey,Alzheimer's disease,1267,14.4
+2000,Delaware,Kidney disease,111,14.4
+1999,Pennsylvania,Alzheimer's disease,2192,14.4
+1999,Oklahoma,Suicide,492,14.4
+2017,Connecticut,Diabetes,694,14.5
+2016,Illinois,Influenza and pneumonia,2178,14.5
+2016,North Dakota,Influenza and pneumonia,134,14.5
+2015,Hawaii,Diabetes,263,14.5
+2015,Delaware,Kidney disease,174,14.5
+2015,Ohio,Kidney disease,2100,14.5
+2014,Maryland,Alzheimer's disease,934,14.5
+2014,Massachusetts,Diabetes,1202,14.5
+2014,Alabama,Suicide,715,14.5
+2014,Massachusetts,Kidney disease,1228,14.5
+2013,Nebraska,Influenza and pneumonia,343,14.5
+2012,United States,Influenza and pneumonia,50636,14.5
+2012,Maine,Suicide,209,14.5
+2012,Washington,Suicide,1038,14.5
+2011,New Jersey,Kidney disease,1490,14.5
+2010,District of Columbia,Kidney disease,84,14.5
+2010,Rhode Island,Kidney disease,199,14.5
+2009,Connecticut,Diabetes,624,14.5
+2009,Michigan,Influenza and pneumonia,1613,14.5
+2009,Arkansas,Suicide,422,14.5
+2009,Tennessee,Kidney disease,949,14.5
+2008,Nevada,Alzheimer's disease,279,14.5
+2008,Massachusetts,Diabetes,1079,14.5
+2008,Oregon,Suicide,572,14.5
+2007,Colorado,Influenza and pneumonia,592,14.5
+2004,Vermont,Suicide,93,14.5
+2004,Nebraska,Kidney disease,283,14.5
+2004,United States,Kidney disease,42480,14.5
+2003,District of Columbia,Kidney disease,81,14.5
+2003,Wisconsin,Kidney disease,873,14.5
+2002,District of Columbia,Influenza and pneumonia,81,14.5
+2002,Delaware,Kidney disease,117,14.5
+2002,Wisconsin,Kidney disease,852,14.5
+2000,Nevada,Alzheimer's disease,195,14.5
+2000,South Carolina,Kidney disease,539,14.5
+2017,California,Influenza and pneumonia,6340,14.6
+2017,Pennsylvania,Influenza and pneumonia,2718,14.6
+2016,New Mexico,Influenza and pneumonia,353,14.6
+2016,Iowa,Suicide,451,14.6
+2013,North Dakota,Influenza and pneumonia,134,14.6
+2012,Tennessee,Suicide,978,14.6
+2011,Massachusetts,Diabetes,1140,14.6
+2011,Connecticut,Influenza and pneumonia,696,14.6
+2011,Indiana,Influenza and pneumonia,1031,14.6
+2010,Ohio,Influenza and pneumonia,1975,14.6
+2010,Texas,Influenza and pneumonia,3022,14.6
+2010,Tennessee,Suicide,943,14.6
+2009,Maine,Influenza and pneumonia,251,14.6
+2009,Wisconsin,Influenza and pneumonia,979,14.6
+2009,Tennessee,Suicide,947,14.6
+2008,Montana,Influenza and pneumonia,168,14.6
+2008,New Hampshire,Influenza and pneumonia,211,14.6
+2006,Kentucky,Suicide,622,14.6
+2001,Nebraska,Influenza and pneumonia,296,14.6
+2000,Arkansas,Alzheimer's disease,430,14.6
+2000,Oklahoma,Suicide,497,14.6
+2017,Nebraska,Suicide,275,14.7
+2017,Michigan,Kidney disease,1874,14.7
+2016,Pennsylvania,Suicide,1970,14.7
+2016,Wisconsin,Suicide,866,14.7
+2015,Wisconsin,Suicide,877,14.7
+2014,California,Influenza and pneumonia,5970,14.7
+2013,Kansas,Suicide,425,14.7
+2012,Maryland,Alzheimer's disease,906,14.7
+2012,Rhode Island,Diabetes,198,14.7
+2012,Alabama,Suicide,724,14.7
+2008,Connecticut,Diabetes,624,14.7
+2007,New Hampshire,Influenza and pneumonia,207,14.7
+2007,Oklahoma,Suicide,531,14.7
+2005,Delaware,Kidney disease,128,14.7
+2005,United States,Kidney disease,43901,14.7
+2003,United States,Kidney disease,42453,14.7
+2000,Utah,Suicide,298,14.7
+2000,South Dakota,Kidney disease,130,14.7
+2017,Ohio,Suicide,1740,14.8
+2015,California,Influenza and pneumonia,6188,14.8
+2015,South Carolina,Suicide,742,14.8
+2015,Vermont,Suicide,103,14.8
+2014,Tennessee,Suicide,997,14.8
+2014,Delaware,Kidney disease,173,14.8
+2013,Connecticut,Diabetes,664,14.8
+2013,Nevada,Diabetes,424,14.8
+2013,New Mexico,Influenza and pneumonia,337,14.8
+2013,Tennessee,Kidney disease,1068,14.8
+2012,Ohio,Kidney disease,2056,14.8
+2012,Wisconsin,Kidney disease,1024,14.8
+2011,Maine,Kidney disease,257,14.8
+2010,Tennessee,Kidney disease,983,14.8
+2009,Hawaii,Alzheimer's disease,253,14.8
+2009,Colorado,Influenza and pneumonia,658,14.8
+2009,Montana,Influenza and pneumonia,176,14.8
+2007,Arizona,Influenza and pneumonia,905,14.8
+2006,United States,Kidney disease,45344,14.8
+2005,Oklahoma,Suicide,522,14.8
+2004,South Dakota,Suicide,112,14.8
+2004,Connecticut,Kidney disease,604,14.8
+2004,Michigan,Kidney disease,1507,14.8
+2003,Hawaii,Diabetes,202,14.8
+2001,Arizona,Suicide,767,14.8
+2000,District of Columbia,Kidney disease,84,14.8
+1999,Arkansas,Alzheimer's disease,434,14.8
+1999,Idaho,Suicide,181,14.8
+2017,Delaware,Influenza and pneumonia,184,14.9
+2017,Ohio,Influenza and pneumonia,2243,14.9
+2016,Connecticut,Diabetes,699,14.9
+2016,Massachusetts,Diabetes,1268,14.9
+2016,Washington,Suicide,1141,14.9
+2016,Tennessee,Kidney disease,1150,14.9
+2015,Alabama,Suicide,750,14.9
+2014,Connecticut,Diabetes,685,14.9
+2013,New Mexico,Alzheimer's disease,339,14.9
+2012,Missouri,Suicide,914,14.9
+2011,North Dakota,Suicide,106,14.9
+2011,Wyoming,Kidney disease,85,14.9
+2009,Michigan,Kidney disease,1650,14.9
+2007,North Dakota,Influenza and pneumonia,133,14.9
+2007,United States,Kidney disease,46448,14.9
+2005,Oregon,Suicide,560,14.9
+2005,Texas,Kidney disease,2729,14.9
+2002,West Virginia,Suicide,276,14.9
+2001,Nevada,Alzheimer's disease,211,14.9
+2001,Oklahoma,Suicide,515,14.9
+2001,Nebraska,Kidney disease,289,14.9
+2017,Kansas,Influenza and pneumonia,546,15.0
+2017,Iowa,Suicide,479,15.0
+2017,Mississippi,Suicide,445,15.0
+2017,Pennsylvania,Suicide,2030,15.0
+2017,Kansas,Kidney disease,541,15.0
+2017,Ohio,Kidney disease,2237,15.0
+2016,Ohio,Influenza and pneumonia,2187,15.0
+2016,Wyoming,Influenza and pneumonia,99,15.0
+2016,Kansas,Kidney disease,533,15.0
+2014,Hawaii,Alzheimer's disease,326,15.0
+2013,Colorado,Diabetes,788,15.0
+2010,Hawaii,Suicide,207,15.0
+2010,Minnesota,Kidney disease,897,15.0
+2010,Oklahoma,Kidney disease,595,15.0
+2007,Idaho,Suicide,223,15.0
+2007,Michigan,Kidney disease,1610,15.0
+2006,Oklahoma,Suicide,537,15.0
+2005,Wisconsin,Kidney disease,930,15.0
+2003,Nevada,Diabetes,301,15.0
+2001,West Virginia,Suicide,286,15.0
+2000,Florida,Alzheimer's disease,3265,15.0
+2000,Michigan,Kidney disease,1433,15.0
+2000,Missouri,Kidney disease,907,15.0
+2000,Oklahoma,Kidney disease,536,15.0
+1999,Delaware,Alzheimer's disease,107,15.0
+1999,Missouri,Alzheimer's disease,914,15.0
+1999,West Virginia,Alzheimer's disease,314,15.0
+1999,Michigan,Kidney disease,1417,15.0
+1999,Ohio,Kidney disease,1748,15.0
+2017,Massachusetts,Diabetes,1321,15.1
+2017,Louisiana,Influenza and pneumonia,785,15.1
+2016,Hawaii,Diabetes,285,15.1
+2016,Maryland,Influenza and pneumonia,1025,15.1
+2016,Missouri,Influenza and pneumonia,1150,15.1
+2014,Nebraska,Influenza and pneumonia,351,15.1
+2014,United States,Influenza and pneumonia,55227,15.1
+2014,South Carolina,Kidney disease,837,15.1
+2013,Idaho,Influenza and pneumonia,259,15.1
+2013,Massachusetts,Kidney disease,1261,15.1
+2011,Maryland,Alzheimer's disease,922,15.1
+2011,Nevada,Diabetes,400,15.1
+2011,Michigan,Influenza and pneumonia,1750,15.1
+2010,United States,Influenza and pneumonia,50097,15.1
+2009,United States,Kidney disease,48935,15.1
+2009,Wisconsin,Kidney disease,994,15.1
+2008,Rhode Island,Diabetes,195,15.1
+2008,Connecticut,Influenza and pneumonia,694,15.1
+2008,Tennessee,Suicide,973,15.1
+2008,United States,Kidney disease,48237,15.1
+2007,Michigan,Influenza and pneumonia,1637,15.1
+2007,Kentucky,Suicide,649,15.1
+2005,Hawaii,Diabetes,218,15.1
+2005,Minnesota,Influenza and pneumonia,846,15.1
+2004,Alaska,Influenza and pneumonia,42,15.1
+2004,Oregon,Suicide,555,15.1
+2004,Delaware,Kidney disease,128,15.1
+2002,Florida,Influenza and pneumonia,3290,15.1
+2001,Connecticut,Kidney disease,585,15.1
+2000,Delaware,Alzheimer's disease,110,15.1
+1999,Missouri,Kidney disease,907,15.1
+2017,Maine,Influenza and pneumonia,301,15.2
+2017,Hawaii,Suicide,227,15.2
+2017,Louisiana,Suicide,720,15.2
+2016,Utah,Kidney disease,370,15.2
+2015,Michigan,Influenza and pneumonia,1894,15.2
+2015,United States,Influenza and pneumonia,57062,15.2
+2015,Louisiana,Suicide,722,15.2
+2014,South Carolina,Suicide,753,15.2
+2014,Washington,Suicide,1119,15.2
+2014,Michigan,Kidney disease,1853,15.2
+2012,Florida,Alzheimer's disease,4422,15.2
+2012,California,Influenza and pneumonia,5849,15.2
+2012,North Dakota,Suicide,105,15.2
+2011,Kentucky,Suicide,675,15.2
+2011,Massachusetts,Kidney disease,1234,15.2
+2010,Colorado,Diabetes,721,15.2
+2008,Michigan,Kidney disease,1663,15.2
+2006,Montana,Influenza and pneumonia,169,15.2
+2005,Oregon,Influenza and pneumonia,614,15.2
+2005,Washington,Influenza and pneumonia,927,15.2
+2005,Ohio,Kidney disease,1902,15.2
+2004,Wisconsin,Kidney disease,925,15.2
+2017,North Dakota,Influenza and pneumonia,147,15.3
+2016,South Carolina,Kidney disease,897,15.3
+2015,Louisiana,Influenza and pneumonia,753,15.3
+2015,South Carolina,Influenza and pneumonia,848,15.3
+2013,Indiana,Influenza and pneumonia,1132,15.3
+2012,Nevada,Alzheimer's disease,356,15.3
+2011,Rhode Island,Influenza and pneumonia,226,15.3
+2011,Missouri,Suicide,933,15.3
+2010,Michigan,Kidney disease,1720,15.3
+2010,United States,Kidney disease,50476,15.3
+2009,Oklahoma,Suicide,567,15.3
+2007,Oregon,Suicide,594,15.3
+2006,North Dakota,Influenza and pneumonia,138,15.3
+2006,Ohio,Influenza and pneumonia,1947,15.3
+2006,Colorado,Suicide,730,15.3
+2006,Oregon,Suicide,579,15.3
+2005,Nevada,Diabetes,336,15.3
+2005,Oklahoma,Kidney disease,564,15.3
+2003,Nebraska,Kidney disease,302,15.3
+2001,Arkansas,Alzheimer's disease,452,15.3
+2001,New Jersey,Alzheimer's disease,1376,15.3
+2001,District of Columbia,Influenza and pneumonia,86,15.3
+2017,Wisconsin,Suicide,926,15.4
+2017,Utah,Kidney disease,384,15.4
+2016,Indiana,Suicide,1034,15.4
+2016,Ohio,Kidney disease,2262,15.4
+2015,Washington,Suicide,1137,15.4
+2014,Hawaii,Diabetes,276,15.4
+2013,Tennessee,Suicide,1030,15.4
+2011,Texas,Kidney disease,3397,15.4
+2010,Connecticut,Diabetes,662,15.4
+2010,Delaware,Kidney disease,158,15.4
+2010,Ohio,Kidney disease,2066,15.4
+2009,Connecticut,Influenza and pneumonia,696,15.4
+2009,Ohio,Influenza and pneumonia,2040,15.4
+2006,New Hampshire,Influenza and pneumonia,212,15.4
+2006,Wisconsin,Kidney disease,962,15.4
+2005,South Dakota,Suicide,121,15.4
+2005,Utah,Suicide,348,15.4
+2004,West Virginia,Suicide,285,15.4
+2004,Ohio,Kidney disease,1896,15.4
+2003,Utah,Suicide,336,15.4
+2003,Texas,Kidney disease,2678,15.4
+2002,Maine,Kidney disease,232,15.4
+2000,Nevada,Diabetes,276,15.4
+1999,Maryland,Alzheimer's disease,681,15.4
+1999,Michigan,Alzheimer's disease,1431,15.4
+1999,Oklahoma,Alzheimer's disease,553,15.4
+1999,North Carolina,Kidney disease,1138,15.4
+2017,South Carolina,Kidney disease,950,15.5
+2016,Utah,Influenza and pneumonia,380,15.5
+2015,Georgia,Influenza and pneumonia,1467,15.5
+2015,South Carolina,Kidney disease,886,15.5
+2014,Colorado,Diabetes,835,15.5
+2014,Michigan,Influenza and pneumonia,1875,15.5
+2013,Hawaii,Diabetes,271,15.5
+2012,Ohio,Influenza and pneumonia,2195,15.5
+2012,Massachusetts,Kidney disease,1271,15.5
+2011,Connecticut,Diabetes,692,15.5
+2010,Virginia,Influenza and pneumonia,1195,15.5
+2010,Arkansas,Suicide,447,15.5
+2009,Nevada,Alzheimer's disease,312,15.5
+2009,Nevada,Diabetes,377,15.5
+2008,Arizona,Suicide,972,15.5
+2008,Arkansas,Suicide,447,15.5
+2008,Wisconsin,Kidney disease,1007,15.5
+2007,Connecticut,Diabetes,646,15.5
+2007,Nebraska,Influenza and pneumonia,331,15.5
+2007,New Mexico,Influenza and pneumonia,298,15.5
+2007,Pennsylvania,Influenza and pneumonia,2555,15.5
+2006,Massachusetts,Diabetes,1132,15.5
+2004,Montana,Influenza and pneumonia,165,15.5
+2004,Oklahoma,Kidney disease,565,15.5
+2003,Arizona,Suicide,840,15.5
+2002,Hawaii,Diabetes,204,15.5
+2002,Idaho,Suicide,202,15.5
+2001,Florida,Influenza and pneumonia,3317,15.5
+2001,Oregon,Influenza and pneumonia,575,15.5
+2001,Utah,Suicide,321,15.5
+1999,Arizona,Suicide,766,15.5
+2017,Illinois,Influenza and pneumonia,2402,15.6
+2015,Michigan,Kidney disease,1921,15.6
+2015,Utah,Kidney disease,363,15.6
+2014,Maryland,Influenza and pneumonia,1019,15.6
+2013,Hawaii,CLRD,279,15.6
+2013,Wisconsin,Influenza and pneumonia,1125,15.6
+2013,Kentucky,Suicide,701,15.6
+2013,Missouri,Suicide,960,15.6
+2012,Iowa,Influenza and pneumonia,664,15.6
+2012,Utah,Influenza and pneumonia,337,15.6
+2012,Texas,Kidney disease,3525,15.6
+2011,Hawaii,Diabetes,264,15.6
+2011,District of Columbia,Influenza and pneumonia,96,15.6
+2010,North Dakota,Suicide,106,15.6
+2010,New Jersey,Kidney disease,1580,15.6
+2009,Pennsylvania,Influenza and pneumonia,2601,15.6
+2008,Nevada,Diabetes,373,15.6
+2008,Maine,Influenza and pneumonia,263,15.6
+2008,Maine,Kidney disease,263,15.6
+2007,Wisconsin,Kidney disease,1002,15.6
+2006,Colorado,Influenza and pneumonia,614,15.6
+2006,Delaware,Influenza and pneumonia,138,15.6
+2003,District of Columbia,Influenza and pneumonia,87,15.6
+2003,Delaware,Kidney disease,130,15.6
+2000,Arizona,Suicide,784,15.6
+2000,Ohio,Kidney disease,1829,15.6
+2016,Alabama,Suicide,788,15.7
+2016,South Carolina,Suicide,815,15.7
+2016,Pennsylvania,Kidney disease,2813,15.7
+2015,Illinois,Influenza and pneumonia,2343,15.7
+2015,Utah,Influenza and pneumonia,372,15.7
+2015,Virginia,Influenza and pneumonia,1416,15.7
+2015,Tennessee,Suicide,1068,15.7
+2014,Kansas,Suicide,455,15.7
+2014,Maine,Suicide,220,15.7
+2014,Pennsylvania,Kidney disease,2798,15.7
+2013,Pennsylvania,Kidney disease,2767,15.7
+2012,Wyoming,Influenza and pneumonia,91,15.7
+2011,Iowa,Influenza and pneumonia,660,15.7
+2011,South Carolina,Influenza and pneumonia,768,15.7
+2011,United States,Influenza and pneumonia,53826,15.7
+2011,South Dakota,Suicide,128,15.7
+2010,Maryland,Influenza and pneumonia,925,15.7
+2010,Vermont,Suicide,106,15.7
+2009,District of Columbia,Alzheimer's disease,94,15.7
+2009,North Dakota,Influenza and pneumonia,138,15.7
+2008,Oklahoma,Suicide,575,15.7
+2008,South Dakota,Suicide,124,15.7
+2007,Hawaii,Alzheimer's disease,247,15.7
+2007,Idaho,Influenza and pneumonia,228,15.7
+2007,Wisconsin,Influenza and pneumonia,1022,15.7
+2007,West Virginia,Suicide,300,15.7
+2006,Maine,Kidney disease,252,15.7
+2004,Connecticut,Alzheimer's disease,684,15.7
+2003,Minnesota,Influenza and pneumonia,858,15.7
+2003,Oklahoma,Kidney disease,566,15.7
+2001,Minnesota,Influenza and pneumonia,828,15.7
+2016,Texas,Kidney disease,4125,15.8
+2014,Massachusetts,Influenza and pneumonia,1370,15.8
+2013,Michigan,Influenza and pneumonia,1896,15.8
+2012,Maryland,Influenza and pneumonia,986,15.8
+2012,Virginia,Influenza and pneumonia,1307,15.8
+2012,Pennsylvania,Kidney disease,2736,15.8
+2011,Nevada,Alzheimer's disease,349,15.8
+2010,Alaska,Influenza and pneumonia,64,15.8
+2010,South Dakota,Influenza and pneumonia,169,15.8
+2010,Maine,Kidney disease,272,15.8
+2008,Ohio,Influenza and pneumonia,2085,15.8
+2007,Utah,Suicide,378,15.8
+2006,Wisconsin,Influenza and pneumonia,1014,15.8
+2006,Idaho,Suicide,222,15.8
+2006,Texas,Kidney disease,2995,15.8
+2004,Arizona,Suicide,880,15.8
+2003,Delaware,Influenza and pneumonia,127,15.8
+2001,Michigan,Kidney disease,1533,15.8
+2001,Oklahoma,Kidney disease,567,15.8
+2000,California,Alzheimer's disease,4419,15.8
+2017,Hawaii,Diabetes,299,15.9
+2017,Massachusetts,Influenza and pneumonia,1433,15.9
+2017,Pennsylvania,Kidney disease,2898,15.9
+2016,Maine,Suicide,226,15.9
+2015,Colorado,Diabetes,887,15.9
+2015,Pennsylvania,Influenza and pneumonia,2899,15.9
+2013,United States,Influenza and pneumonia,56979,15.9
+2013,Texas,Kidney disease,3722,15.9
+2012,Colorado,Diabetes,797,15.9
+2012,Nevada,Diabetes,438,15.9
+2012,Wyoming,Diabetes,97,15.9
+2012,North Carolina,Kidney disease,1656,15.9
+2011,West Virginia,Suicide,306,15.9
+2010,South Carolina,Influenza and pneumonia,747,15.9
+2008,Colorado,Influenza and pneumonia,678,15.9
+2008,Utah,Suicide,390,15.9
+2006,Nevada,Alzheimer's disease,281,15.9
+2006,Michigan,Influenza and pneumonia,1679,15.9
+2006,Michigan,Kidney disease,1673,15.9
+2006,Oklahoma,Kidney disease,594,15.9
+2005,Maine,Kidney disease,250,15.9
+2001,Alaska,Suicide,102,15.9
+1999,Illinois,Alzheimer's disease,1908,15.9
+1999,Virginia,Alzheimer's disease,917,15.9
+1999,Arkansas,Kidney disease,458,15.9
+1999,New Jersey,Kidney disease,1380,15.9
+2017,Texas,Kidney disease,4256,16.0
+2015,Wyoming,Influenza and pneumonia,99,16.0
+2015,Maine,Suicide,235,16.0
+2015,North Carolina,Kidney disease,1821,16.0
+2014,Kentucky,Suicide,728,16.0
+2013,Delaware,Kidney disease,178,16.0
+2013,South Carolina,Kidney disease,869,16.0
+2011,Florida,Alzheimer's disease,4507,16.0
+2011,Pennsylvania,Influenza and pneumonia,2771,16.0
+2011,Arkansas,Suicide,462,16.0
+2010,Rhode Island,Diabetes,211,16.0
+2010,Massachusetts,Influenza and pneumonia,1291,16.0
+2006,Connecticut,Alzheimer's disease,728,16.0
+2006,South Dakota,Suicide,125,16.0
+2006,Utah,Suicide,362,16.0
+2002,Washington,Influenza and pneumonia,907,16.0
+2001,South Dakota,Alzheimer's disease,156,16.0
+2000,Alaska,Influenza and pneumonia,45,16.0
+2000,Florida,Influenza and pneumonia,3365,16.0
+2017,Delaware,Kidney disease,205,16.1
+2015,Delaware,Influenza and pneumonia,189,16.1
+2015,New Hampshire,Influenza and pneumonia,275,16.1
+2015,Texas,Kidney disease,4052,16.1
+2015,Virginia,Kidney disease,1470,16.1
+2014,New Mexico,Influenza and pneumonia,376,16.1
+2012,Massachusetts,Influenza and pneumonia,1356,16.1
+2011,South Carolina,Kidney disease,802,16.1
+2010,New Hampshire,Diabetes,236,16.1
+2010,Illinois,Influenza and pneumonia,2212,16.1
+2009,Rhode Island,Influenza and pneumonia,222,16.1
+2009,Massachusetts,Kidney disease,1269,16.1
+2008,Colorado,Suicide,803,16.1
+2007,Montana,Influenza and pneumonia,183,16.1
+2007,Rhode Island,Influenza and pneumonia,224,16.1
+2003,Colorado,Suicide,728,16.1
+2001,Ohio,Kidney disease,1912,16.1
+1999,Florida,Influenza and pneumonia,3328,16.1
+2017,Nebraska,Influenza and pneumonia,393,16.2
+2016,Colorado,Diabetes,938,16.2
+2015,District of Columbia,Influenza and pneumonia,104,16.2
+2015,Rhode Island,Influenza and pneumonia,246,16.2
+2014,Georgia,Influenza and pneumonia,1510,16.2
+2014,South Dakota,Influenza and pneumonia,181,16.2
+2014,Utah,Influenza and pneumonia,366,16.2
+2013,Connecticut,Alzheimer's disease,824,16.2
+2013,Pennsylvania,Influenza and pneumonia,2884,16.2
+2013,South Dakota,Influenza and pneumonia,184,16.2
+2012,Hawaii,Diabetes,277,16.2
+2012,Kentucky,Suicide,724,16.2
+2009,Arizona,Diabetes,1083,16.2
+2009,Arizona,Influenza and pneumonia,1058,16.2
+2009,Oregon,Suicide,644,16.2
+2009,Oklahoma,Kidney disease,637,16.2
+2008,South Carolina,Influenza and pneumonia,727,16.2
+2007,Maryland,Alzheimer's disease,881,16.2
+2006,Rhode Island,Diabetes,206,16.2
+2006,Idaho,Influenza and pneumonia,225,16.2
+2005,Michigan,Kidney disease,1681,16.2
+2003,Oregon,Suicide,592,16.2
+2002,Colorado,Suicide,727,16.2
+2002,Utah,Suicide,340,16.2
+2000,Kansas,Kidney disease,478,16.2
+1999,New Hampshire,Influenza and pneumonia,187,16.2
+1999,Massachusetts,Kidney disease,1127,16.2
+2017,Indiana,Suicide,1092,16.3
+2017,South Carolina,Suicide,838,16.3
+2016,Tennessee,Suicide,1111,16.3
+2015,Kansas,Suicide,477,16.3
+2014,Missouri,Suicide,1017,16.3
+2014,North Carolina,Kidney disease,1791,16.3
+2013,New Jersey,Alzheimer's disease,1812,16.3
+2012,Illinois,Influenza and pneumonia,2323,16.3
+2012,Arkansas,Suicide,485,16.3
+2011,North Carolina,Influenza and pneumonia,1619,16.3
+2011,South Dakota,Influenza and pneumonia,178,16.3
+2009,Connecticut,Alzheimer's disease,778,16.3
+2009,Maryland,Alzheimer's disease,937,16.3
+2009,Utah,Influenza and pneumonia,332,16.3
+2009,Virginia,Influenza and pneumonia,1237,16.3
+2009,South Dakota,Suicide,129,16.3
+2009,Maine,Kidney disease,272,16.3
+2008,Pennsylvania,Influenza and pneumonia,2705,16.3
+2006,Nebraska,Influenza and pneumonia,345,16.3
+2006,Arizona,Suicide,979,16.3
+2001,Idaho,Suicide,210,16.3
+2001,Missouri,Kidney disease,991,16.3
+2000,Hawaii,Diabetes,203,16.3
+1999,Nebraska,Alzheimer's disease,331,16.3
+1999,South Dakota,Alzheimer's disease,155,16.3
+2015,Maryland,Alzheimer's disease,1095,16.4
+2013,Montana,Influenza and pneumonia,210,16.4

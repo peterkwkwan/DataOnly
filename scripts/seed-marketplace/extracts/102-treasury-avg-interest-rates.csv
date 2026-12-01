@@ -1,0 +1,2501 @@
+record_date,security_type,security,avg_interest_rate_pct,year,month
+2026-10-31,Marketable,Treasury Bills,4.014,2026,10
+2026-10-31,Marketable,Treasury Notes,3.399,2026,10
+2026-10-31,Marketable,Treasury Bonds,3.483,2026,10
+2026-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),1.227,2026,10
+2026-10-31,Marketable,Treasury Floating Rate Notes (FRN),4.17,2026,10
+2026-10-31,Marketable,Federal Financing Bank,2.383,2026,10
+2026-10-31,Marketable,Total Marketable,3.57,2026,10
+2026-10-31,Non-marketable,Domestic Series,7.577,2026,10
+2026-10-31,Non-marketable,Special Purpose Vehicle,3.14,2026,10
+2026-10-31,Non-marketable,State and Local Government Series,3.49,2026,10
+2026-10-31,Non-marketable,United States Savings Securities,3.131,2026,10
+2026-10-31,Non-marketable,United States Savings Inflation Securities,4.594,2026,10
+2026-10-31,Non-marketable,Government Account Series,3.629,2026,10
+2026-10-31,Non-marketable,Government Account Series Inflation Securities,1.393,2026,10
+2026-10-31,Non-marketable,Total Non-marketable,3.63,2026,10
+2026-10-31,Interest-bearing Debt,Total Interest-bearing Debt,3.58,2026,10
+2026-09-30,Marketable,Treasury Bills,3.87,2026,9
+2026-09-30,Marketable,Treasury Notes,3.383,2026,9
+2026-09-30,Marketable,Treasury Bonds,3.466,2026,9
+2026-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),1.149,2026,9
+2026-09-30,Marketable,Treasury Floating Rate Notes (FRN),4.141,2026,9
+2026-09-30,Marketable,Federal Financing Bank,2.383,2026,9
+2026-09-30,Marketable,Total Marketable,3.518,2026,9
+2026-09-30,Non-marketable,Domestic Series,7.577,2026,9
+2026-09-30,Non-marketable,Special Purpose Vehicle,3.189,2026,9
+2026-09-30,Non-marketable,State and Local Government Series,3.459,2026,9
+2026-09-30,Non-marketable,United States Savings Securities,3.138,2026,9
+2026-09-30,Non-marketable,United States Savings Inflation Securities,4.527,2026,9
+2026-09-30,Non-marketable,Government Account Series,3.59,2026,9
+2026-09-30,Non-marketable,Government Account Series Inflation Securities,1.392,2026,9
+2026-09-30,Non-marketable,Total Non-marketable,3.592,2026,9
+2026-09-30,Interest-bearing Debt,Total Interest-bearing Debt,3.531,2026,9
+2026-08-31,Marketable,Treasury Bills,3.788,2026,8
+2026-08-31,Marketable,Treasury Notes,3.345,2026,8
+2026-08-31,Marketable,Treasury Bonds,3.453,2026,8
+2026-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),1.134,2026,8
+2026-08-31,Marketable,Treasury Floating Rate Notes (FRN),3.845,2026,8
+2026-08-31,Marketable,Federal Financing Bank,2.383,2026,8
+2026-08-31,Marketable,Total Marketable,3.475,2026,8
+2026-08-31,Non-marketable,Domestic Series,7.577,2026,8
+2026-08-31,Non-marketable,Special Purpose Vehicle,2.878,2026,8
+2026-08-31,Non-marketable,State and Local Government Series,3.349,2026,8
+2026-08-31,Non-marketable,United States Savings Securities,3.145,2026,8
+2026-08-31,Non-marketable,United States Savings Inflation Securities,4.496,2026,8
+2026-08-31,Non-marketable,Government Account Series,3.558,2026,8
+2026-08-31,Non-marketable,Government Account Series Inflation Securities,1.392,2026,8
+2026-08-31,Non-marketable,Total Non-marketable,3.559,2026,8
+2026-08-31,Interest-bearing Debt,Total Interest-bearing Debt,3.49,2026,8
+2026-07-31,Marketable,Treasury Bills,3.758,2026,7
+2026-07-31,Marketable,Treasury Notes,3.309,2026,7
+2026-07-31,Marketable,Treasury Bonds,3.442,2026,7
+2026-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),1.127,2026,7
+2026-07-31,Marketable,Treasury Floating Rate Notes (FRN),3.948,2026,7
+2026-07-31,Marketable,Federal Financing Bank,2.383,2026,7
+2026-07-31,Marketable,Total Marketable,3.443,2026,7
+2026-07-31,Non-marketable,Domestic Series,7.577,2026,7
+2026-07-31,Non-marketable,Special Purpose Vehicle,2.956,2026,7
+2026-07-31,Non-marketable,State and Local Government Series,3.353,2026,7
+2026-07-31,Non-marketable,United States Savings Securities,3.152,2026,7
+2026-07-31,Non-marketable,United States Savings Inflation Securities,4.466,2026,7
+2026-07-31,Non-marketable,Government Account Series,3.461,2026,7
+2026-07-31,Non-marketable,Government Account Series Inflation Securities,1.392,2026,7
+2026-07-31,Non-marketable,Total Non-marketable,3.463,2026,7
+2026-07-31,Interest-bearing Debt,Total Interest-bearing Debt,3.447,2026,7
+2026-06-30,Marketable,Treasury Bills,3.706,2026,6
+2026-06-30,Marketable,Treasury Notes,3.283,2026,6
+2026-06-30,Marketable,Treasury Bonds,3.43,2026,6
+2026-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),1.09,2026,6
+2026-06-30,Marketable,Treasury Floating Rate Notes (FRN),3.512,2026,6
+2026-06-30,Marketable,Federal Financing Bank,2.383,2026,6
+2026-06-30,Marketable,Total Marketable,3.411,2026,6
+2026-06-30,Non-marketable,Domestic Series,7.577,2026,6
+2026-06-30,Non-marketable,Special Purpose Vehicle,2.898,2026,6
+2026-06-30,Non-marketable,State and Local Government Series,3.336,2026,6
+2026-06-30,Non-marketable,United States Savings Securities,3.16,2026,6
+2026-06-30,Non-marketable,United States Savings Inflation Securities,4.418,2026,6
+2026-06-30,Non-marketable,Government Account Series,3.395,2026,6
+2026-06-30,Non-marketable,Government Account Series Inflation Securities,1.391,2026,6
+2026-06-30,Non-marketable,Total Non-marketable,3.399,2026,6
+2026-06-30,Interest-bearing Debt,Total Interest-bearing Debt,3.409,2026,6
+2026-05-31,Marketable,Treasury Bills,3.69,2026,5
+2026-05-31,Marketable,Treasury Notes,3.248,2026,5
+2026-05-31,Marketable,Treasury Bonds,3.413,2026,5
+2026-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),1.079,2026,5
+2026-05-31,Marketable,Treasury Floating Rate Notes (FRN),3.563,2026,5
+2026-05-31,Marketable,Federal Financing Bank,2.389,2026,5
+2026-05-31,Marketable,Total Marketable,3.386,2026,5
+2026-05-31,Non-marketable,Domestic Series,7.577,2026,5
+2026-05-31,Non-marketable,Special Purpose Vehicle,2.781,2026,5
+2026-05-31,Non-marketable,State and Local Government Series,3.324,2026,5
+2026-05-31,Non-marketable,United States Savings Securities,3.169,2026,5
+2026-05-31,Non-marketable,United States Savings Inflation Securities,4.383,2026,5
+2026-05-31,Non-marketable,Government Account Series,3.194,2026,5
+2026-05-31,Non-marketable,Government Account Series Inflation Securities,1.349,2026,5
+2026-05-31,Non-marketable,Total Non-marketable,3.201,2026,5
+2026-05-31,Interest-bearing Debt,Total Interest-bearing Debt,3.353,2026,5
+2026-04-30,Marketable,Treasury Bills,3.696,2026,4
+2026-04-30,Marketable,Treasury Notes,3.23,2026,4
+2026-04-30,Marketable,Treasury Bonds,3.403,2026,4
+2026-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),1.068,2026,4
+2026-04-30,Marketable,Treasury Floating Rate Notes (FRN),3.764,2026,4
+2026-04-30,Marketable,Federal Financing Bank,2.389,2026,4
+2026-04-30,Marketable,Total Marketable,3.373,2026,4
+2026-04-30,Non-marketable,Domestic Series,7.577,2026,4
+2026-04-30,Non-marketable,Special Purpose Vehicle,2.781,2026,4
+2026-04-30,Non-marketable,State and Local Government Series,3.313,2026,4
+2026-04-30,Non-marketable,United States Savings Securities,3.176,2026,4
+2026-04-30,Non-marketable,United States Savings Inflation Securities,4.349,2026,4
+2026-04-30,Non-marketable,Government Account Series,3.184,2026,4
+2026-04-30,Non-marketable,Government Account Series Inflation Securities,1.348,2026,4
+2026-04-30,Non-marketable,Total Non-marketable,3.191,2026,4
+2026-04-30,Interest-bearing Debt,Total Interest-bearing Debt,3.34,2026,4
+2026-03-31,Marketable,Treasury Bills,3.702,2026,3
+2026-03-31,Marketable,Treasury Notes,3.212,2026,3
+2026-03-31,Marketable,Treasury Bonds,3.392,2026,3
+2026-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.999,2026,3
+2026-03-31,Marketable,Treasury Floating Rate Notes (FRN),3.628,2026,3
+2026-03-31,Marketable,Federal Financing Bank,2.389,2026,3
+2026-03-31,Marketable,Total Marketable,3.365,2026,3
+2026-03-31,Non-marketable,Domestic Series,7.577,2026,3
+2026-03-31,Non-marketable,Special Purpose Vehicle,2.801,2026,3
+2026-03-31,Non-marketable,Foreign Series,0.0,2026,3
+2026-03-31,Non-marketable,State and Local Government Series,3.317,2026,3
+2026-03-31,Non-marketable,United States Savings Securities,3.216,2026,3
+2026-03-31,Non-marketable,United States Savings Inflation Securities,4.281,2026,3
+2026-03-31,Non-marketable,Government Account Series,3.146,2026,3
+2026-03-31,Non-marketable,Government Account Series Inflation Securities,1.348,2026,3
+2026-03-31,Non-marketable,Total Non-marketable,3.154,2026,3
+2026-03-31,Interest-bearing Debt,Total Interest-bearing Debt,3.327,2026,3
+2026-02-28,Marketable,Treasury Bills,3.72,2026,2
+2026-02-28,Marketable,Treasury Notes,3.19,2026,2
+2026-02-28,Marketable,Treasury Bonds,3.377,2026,2
+2026-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.99,2026,2
+2026-02-28,Marketable,Treasury Floating Rate Notes (FRN),3.748,2026,2
+2026-02-28,Marketable,Federal Financing Bank,2.389,2026,2
+2026-02-28,Marketable,Total Marketable,3.355,2026,2
+2026-02-28,Non-marketable,Domestic Series,7.577,2026,2
+2026-02-28,Non-marketable,Special Purpose Vehicle,2.781,2026,2
+2026-02-28,Non-marketable,Foreign Series,0.0,2026,2
+2026-02-28,Non-marketable,State and Local Government Series,3.253,2026,2
+2026-02-28,Non-marketable,United States Savings Securities,3.252,2026,2
+2026-02-28,Non-marketable,United States Savings Inflation Securities,4.248,2026,2
+2026-02-28,Non-marketable,Government Account Series,3.153,2026,2
+2026-02-28,Non-marketable,Government Account Series Inflation Securities,1.347,2026,2
+2026-02-28,Non-marketable,Total Non-marketable,3.161,2026,2
+2026-02-28,Interest-bearing Debt,Total Interest-bearing Debt,3.32,2026,2
+2026-01-31,Marketable,Treasury Bills,3.76,2026,1
+2026-01-31,Marketable,Treasury Notes,3.169,2026,1
+2026-01-31,Marketable,Treasury Bonds,3.369,2026,1
+2026-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.983,2026,1
+2026-01-31,Marketable,Treasury Floating Rate Notes (FRN),3.744,2026,1
+2026-01-31,Marketable,Federal Financing Bank,2.389,2026,1
+2026-01-31,Marketable,Total Marketable,3.348,2026,1
+2026-01-31,Non-marketable,Domestic Series,7.577,2026,1
+2026-01-31,Non-marketable,Special Purpose Vehicle,2.771,2026,1
+2026-01-31,Non-marketable,Foreign Series,0.0,2026,1
+2026-01-31,Non-marketable,State and Local Government Series,3.304,2026,1
+2026-01-31,Non-marketable,United States Savings Securities,3.287,2026,1
+2026-01-31,Non-marketable,United States Savings Inflation Securities,4.213,2026,1
+2026-01-31,Non-marketable,Government Account Series,3.167,2026,1
+2026-01-31,Non-marketable,Government Account Series Inflation Securities,1.297,2026,1
+2026-01-31,Non-marketable,Total Non-marketable,3.175,2026,1
+2026-01-31,Interest-bearing Debt,Total Interest-bearing Debt,3.316,2026,1
+2025-12-31,Marketable,Treasury Bills,3.86,2025,12
+2025-12-31,Marketable,Treasury Notes,3.157,2025,12
+2025-12-31,Marketable,Treasury Bonds,3.36,2025,12
+2025-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.978,2025,12
+2025-12-31,Marketable,Treasury Floating Rate Notes (FRN),3.559,2025,12
+2025-12-31,Marketable,Federal Financing Bank,2.389,2025,12
+2025-12-31,Marketable,Total Marketable,3.362,2025,12
+2025-12-31,Non-marketable,Domestic Series,7.577,2025,12
+2025-12-31,Non-marketable,Special Purpose Vehicle,2.762,2025,12
+2025-12-31,Non-marketable,Foreign Series,0.0,2025,12
+2025-12-31,Non-marketable,State and Local Government Series,3.346,2025,12
+2025-12-31,Non-marketable,United States Savings Securities,3.328,2025,12
+2025-12-31,Non-marketable,United States Savings Inflation Securities,4.154,2025,12
+2025-12-31,Non-marketable,Government Account Series,3.15,2025,12
+2025-12-31,Non-marketable,Government Account Series Inflation Securities,1.311,2025,12
+2025-12-31,Non-marketable,Total Non-marketable,3.159,2025,12
+2025-12-31,Interest-bearing Debt,Total Interest-bearing Debt,3.324,2025,12
+2025-11-30,Marketable,Treasury Bills,3.983,2025,11
+2025-11-30,Marketable,Treasury Notes,3.133,2025,11
+2025-11-30,Marketable,Treasury Bonds,3.346,2025,11
+2025-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.972,2025,11
+2025-11-30,Marketable,Treasury Floating Rate Notes (FRN),3.965,2025,11
+2025-11-30,Marketable,Federal Financing Bank,2.389,2025,11
+2025-11-30,Marketable,Total Marketable,3.382,2025,11
+2025-11-30,Non-marketable,Domestic Series,7.577,2025,11
+2025-11-30,Non-marketable,Special Purpose Vehicle,2.907,2025,11
+2025-11-30,Non-marketable,Foreign Series,0.0,2025,11
+2025-11-30,Non-marketable,State and Local Government Series,3.415,2025,11
+2025-11-30,Non-marketable,United States Savings Securities,3.376,2025,11
+2025-11-30,Non-marketable,United States Savings Inflation Securities,4.113,2025,11
+2025-11-30,Non-marketable,Government Account Series,3.191,2025,11
+2025-11-30,Non-marketable,Government Account Series Inflation Securities,1.311,2025,11
+2025-11-30,Non-marketable,Total Non-marketable,3.201,2025,11
+2025-11-30,Interest-bearing Debt,Total Interest-bearing Debt,3.348,2025,11
+2025-10-31,Marketable,Treasury Bills,4.075,2025,10
+2025-10-31,Marketable,Treasury Notes,3.124,2025,10
+2025-10-31,Marketable,Treasury Bonds,3.338,2025,10
+2025-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.964,2025,10
+2025-10-31,Marketable,Treasury Floating Rate Notes (FRN),3.901,2025,10
+2025-10-31,Marketable,Federal Financing Bank,2.389,2025,10
+2025-10-31,Marketable,Total Marketable,3.393,2025,10
+2025-10-31,Non-marketable,Domestic Series,7.577,2025,10
+2025-10-31,Non-marketable,Special Purpose Vehicle,2.888,2025,10
+2025-10-31,Non-marketable,Foreign Series,0.0,2025,10
+2025-10-31,Non-marketable,State and Local Government Series,3.434,2025,10
+2025-10-31,Non-marketable,United States Savings Securities,3.415,2025,10
+2025-10-31,Non-marketable,United States Savings Inflation Securities,4.073,2025,10
+2025-10-31,Non-marketable,Government Account Series,3.175,2025,10
+2025-10-31,Non-marketable,Government Account Series Inflation Securities,1.311,2025,10
+2025-10-31,Non-marketable,Total Non-marketable,3.186,2025,10
+2025-10-31,Interest-bearing Debt,Total Interest-bearing Debt,3.355,2025,10
+2025-09-30,Marketable,Treasury Bills,4.187,2025,9
+2025-09-30,Marketable,Treasury Notes,3.112,2025,9
+2025-09-30,Marketable,Treasury Bonds,3.327,2025,9
+2025-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.909,2025,9
+2025-09-30,Marketable,Treasury Floating Rate Notes (FRN),4.034,2025,9
+2025-09-30,Marketable,Federal Financing Bank,2.389,2025,9
+2025-09-30,Marketable,Total Marketable,3.406,2025,9
+2025-09-30,Non-marketable,Domestic Series,7.577,2025,9
+2025-09-30,Non-marketable,Special Purpose Vehicle,2.995,2025,9
+2025-09-30,Non-marketable,Foreign Series,0.0,2025,9
+2025-09-30,Non-marketable,State and Local Government Series,3.461,2025,9
+2025-09-30,Non-marketable,United States Savings Securities,3.397,2025,9
+2025-09-30,Non-marketable,United States Savings Inflation Securities,3.822,2025,9
+2025-09-30,Non-marketable,Government Account Series,3.162,2025,9
+2025-09-30,Non-marketable,Government Account Series Inflation Securities,1.241,2025,9
+2025-09-30,Non-marketable,Total Non-marketable,3.173,2025,9
+2025-09-30,Interest-bearing Debt,Total Interest-bearing Debt,3.363,2025,9
+2025-08-31,Marketable,Treasury Bills,4.283,2025,8
+2025-08-31,Marketable,Treasury Notes,3.087,2025,8
+2025-08-31,Marketable,Treasury Bonds,3.311,2025,8
+2025-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.901,2025,8
+2025-08-31,Marketable,Treasury Floating Rate Notes (FRN),4.303,2025,8
+2025-08-31,Marketable,Federal Financing Bank,2.389,2025,8
+2025-08-31,Marketable,Total Marketable,3.415,2025,8
+2025-08-31,Non-marketable,Domestic Series,7.577,2025,8
+2025-08-31,Non-marketable,Special Purpose Vehicle,3.179,2025,8
+2025-08-31,Non-marketable,Foreign Series,0.0,2025,8
+2025-08-31,Non-marketable,State and Local Government Series,3.533,2025,8
+2025-08-31,Non-marketable,United States Savings Securities,3.381,2025,8
+2025-08-31,Non-marketable,United States Savings Inflation Securities,3.704,2025,8
+2025-08-31,Non-marketable,Government Account Series,3.173,2025,8
+2025-08-31,Non-marketable,Government Account Series Inflation Securities,1.241,2025,8
+2025-08-31,Non-marketable,Total Non-marketable,3.185,2025,8
+2025-08-31,Interest-bearing Debt,Total Interest-bearing Debt,3.372,2025,8
+2025-07-31,Marketable,Treasury Bills,4.314,2025,7
+2025-07-31,Marketable,Treasury Notes,3.073,2025,7
+2025-07-31,Marketable,Treasury Bonds,3.309,2025,7
+2025-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.894,2025,7
+2025-07-31,Marketable,Treasury Floating Rate Notes (FRN),4.407,2025,7
+2025-07-31,Marketable,Federal Financing Bank,2.389,2025,7
+2025-07-31,Marketable,Total Marketable,3.399,2025,7
+2025-07-31,Non-marketable,Domestic Series,7.577,2025,7
+2025-07-31,Non-marketable,Special Purpose Vehicle,3.286,2025,7
+2025-07-31,Non-marketable,Foreign Series,0.0,2025,7
+2025-07-31,Non-marketable,State and Local Government Series,3.536,2025,7
+2025-07-31,Non-marketable,United States Savings Securities,3.365,2025,7
+2025-07-31,Non-marketable,United States Savings Inflation Securities,3.579,2025,7
+2025-07-31,Non-marketable,Government Account Series,3.138,2025,7
+2025-07-31,Non-marketable,Government Account Series Inflation Securities,1.241,2025,7
+2025-07-31,Non-marketable,Total Non-marketable,3.151,2025,7
+2025-07-31,Interest-bearing Debt,Total Interest-bearing Debt,3.352,2025,7
+2025-06-30,Marketable,Treasury Bills,4.306,2025,6
+2025-06-30,Marketable,Treasury Notes,3.048,2025,6
+2025-06-30,Marketable,Treasury Bonds,3.297,2025,6
+2025-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.875,2025,6
+2025-06-30,Marketable,Treasury Floating Rate Notes (FRN),4.366,2025,6
+2025-06-30,Marketable,Federal Financing Bank,2.389,2025,6
+2025-06-30,Marketable,Total Marketable,3.375,2025,6
+2025-06-30,Non-marketable,Domestic Series,7.577,2025,6
+2025-06-30,Non-marketable,Special Purpose Vehicle,3.257,2025,6
+2025-06-30,Non-marketable,Foreign Series,0.0,2025,6
+2025-06-30,Non-marketable,State and Local Government Series,3.484,2025,6
+2025-06-30,Non-marketable,United States Savings Securities,3.346,2025,6
+2025-06-30,Non-marketable,United States Savings Inflation Securities,3.372,2025,6
+2025-06-30,Non-marketable,Government Account Series,2.967,2025,6
+2025-06-30,Non-marketable,Government Account Series Inflation Securities,1.241,2025,6
+2025-06-30,Non-marketable,Total Non-marketable,2.983,2025,6
+2025-06-30,Interest-bearing Debt,Total Interest-bearing Debt,3.304,2025,6
+2025-05-31,Marketable,Treasury Bills,4.316,2025,5
+2025-05-31,Marketable,Treasury Notes,3.008,2025,5
+2025-05-31,Marketable,Treasury Bonds,3.278,2025,5
+2025-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.865,2025,5
+2025-05-31,Marketable,Treasury Floating Rate Notes (FRN),4.427,2025,5
+2025-05-31,Marketable,Federal Financing Bank,2.434,2025,5
+2025-05-31,Marketable,Total Marketable,3.362,2025,5
+2025-05-31,Non-marketable,Domestic Series,7.577,2025,5
+2025-05-31,Non-marketable,Special Purpose Vehicle,3.305,2025,5
+2025-05-31,Non-marketable,Foreign Series,0.0,2025,5
+2025-05-31,Non-marketable,State and Local Government Series,3.519,2025,5
+2025-05-31,Non-marketable,United States Savings Securities,3.324,2025,5
+2025-05-31,Non-marketable,United States Savings Inflation Securities,3.225,2025,5
+2025-05-31,Non-marketable,Government Account Series,2.977,2025,5
+2025-05-31,Non-marketable,Government Account Series Inflation Securities,1.241,2025,5
+2025-05-31,Non-marketable,Total Non-marketable,2.993,2025,5
+2025-05-31,Interest-bearing Debt,Total Interest-bearing Debt,3.294,2025,5
+2025-04-30,Marketable,Treasury Bills,4.335,2025,4
+2025-04-30,Marketable,Treasury Notes,2.99,2025,4
+2025-04-30,Marketable,Treasury Bonds,3.267,2025,4
+2025-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.853,2025,4
+2025-04-30,Marketable,Treasury Floating Rate Notes (FRN),4.398,2025,4
+2025-04-30,Marketable,Federal Financing Bank,2.434,2025,4
+2025-04-30,Marketable,Total Marketable,3.354,2025,4
+2025-04-30,Non-marketable,Domestic Series,7.577,2025,4
+2025-04-30,Non-marketable,Special Purpose Vehicle,3.257,2025,4
+2025-04-30,Non-marketable,Foreign Series,0.0,2025,4
+2025-04-30,Non-marketable,State and Local Government Series,3.501,2025,4
+2025-04-30,Non-marketable,United States Savings Securities,3.306,2025,4
+2025-04-30,Non-marketable,United States Savings Inflation Securities,3.081,2025,4
+2025-04-30,Non-marketable,Government Account Series,2.983,2025,4
+2025-04-30,Non-marketable,Government Account Series Inflation Securities,1.241,2025,4
+2025-04-30,Non-marketable,Total Non-marketable,2.999,2025,4
+2025-04-30,Interest-bearing Debt,Total Interest-bearing Debt,3.289,2025,4
+2025-03-31,Marketable,Treasury Bills,4.359,2025,3
+2025-03-31,Marketable,Treasury Notes,2.963,2025,3
+2025-03-31,Marketable,Treasury Bonds,3.254,2025,3
+2025-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.812,2025,3
+2025-03-31,Marketable,Treasury Floating Rate Notes (FRN),4.362,2025,3
+2025-03-31,Marketable,Federal Financing Bank,2.434,2025,3
+2025-03-31,Marketable,Total Marketable,3.347,2025,3
+2025-03-31,Non-marketable,Domestic Series,7.577,2025,3
+2025-03-31,Non-marketable,Special Purpose Vehicle,3.257,2025,3
+2025-03-31,Non-marketable,Foreign Series,0.0,2025,3
+2025-03-31,Non-marketable,State and Local Government Series,3.467,2025,3
+2025-03-31,Non-marketable,United States Savings Securities,3.337,2025,3
+2025-03-31,Non-marketable,United States Savings Inflation Securities,3.345,2025,3
+2025-03-31,Non-marketable,Government Account Series,2.985,2025,3
+2025-03-31,Non-marketable,Government Account Series Inflation Securities,1.24,2025,3
+2025-03-31,Non-marketable,Total Non-marketable,3.0,2025,3
+2025-03-31,Interest-bearing Debt,Total Interest-bearing Debt,3.284,2025,3
+2025-02-28,Marketable,Treasury Bills,4.399,2025,2
+2025-02-28,Marketable,Treasury Notes,2.932,2025,2
+2025-02-28,Marketable,Treasury Bonds,3.243,2025,2
+2025-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.801,2025,2
+2025-02-28,Marketable,Treasury Floating Rate Notes (FRN),4.37,2025,2
+2025-02-28,Marketable,Federal Financing Bank,2.434,2025,2
+2025-02-28,Marketable,Total Marketable,3.346,2025,2
+2025-02-28,Non-marketable,Domestic Series,7.577,2025,2
+2025-02-28,Non-marketable,Special Purpose Vehicle,3.257,2025,2
+2025-02-28,Non-marketable,Foreign Series,0.0,2025,2
+2025-02-28,Non-marketable,State and Local Government Series,3.427,2025,2
+2025-02-28,Non-marketable,United States Savings Securities,3.365,2025,2
+2025-02-28,Non-marketable,United States Savings Inflation Securities,3.464,2025,2
+2025-02-28,Non-marketable,Government Account Series,2.98,2025,2
+2025-02-28,Non-marketable,Government Account Series Inflation Securities,1.24,2025,2
+2025-02-28,Non-marketable,Total Non-marketable,2.995,2025,2
+2025-02-28,Interest-bearing Debt,Total Interest-bearing Debt,3.282,2025,2
+2025-01-31,Marketable,Treasury Bills,4.455,2025,1
+2025-01-31,Marketable,Treasury Notes,2.891,2025,1
+2025-01-31,Marketable,Treasury Bonds,3.236,2025,1
+2025-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.793,2025,1
+2025-01-31,Marketable,Treasury Floating Rate Notes (FRN),4.374,2025,1
+2025-01-31,Marketable,Federal Financing Bank,2.434,2025,1
+2025-01-31,Marketable,Total Marketable,3.337,2025,1
+2025-01-31,Non-marketable,Domestic Series,7.577,2025,1
+2025-01-31,Non-marketable,Special Purpose Vehicle,3.257,2025,1
+2025-01-31,Non-marketable,Foreign Series,0.0,2025,1
+2025-01-31,Non-marketable,State and Local Government Series,3.399,2025,1
+2025-01-31,Non-marketable,United States Savings Securities,3.392,2025,1
+2025-01-31,Non-marketable,United States Savings Inflation Securities,3.586,2025,1
+2025-01-31,Non-marketable,Government Account Series,3.032,2025,1
+2025-01-31,Non-marketable,Government Account Series Inflation Securities,1.178,2025,1
+2025-01-31,Non-marketable,Total Non-marketable,3.045,2025,1
+2025-01-31,Interest-bearing Debt,Total Interest-bearing Debt,3.282,2025,1
+2024-12-31,Marketable,Treasury Bills,4.586,2024,12
+2024-12-31,Marketable,Treasury Notes,2.851,2024,12
+2024-12-31,Marketable,Treasury Bonds,3.222,2024,12
+2024-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.797,2024,12
+2024-12-31,Marketable,Treasury Floating Rate Notes (FRN),4.424,2024,12
+2024-12-31,Marketable,Federal Financing Bank,2.434,2024,12
+2024-12-31,Marketable,Total Marketable,3.336,2024,12
+2024-12-31,Non-marketable,Domestic Series,7.577,2024,12
+2024-12-31,Non-marketable,Special Purpose Vehicle,3.286,2024,12
+2024-12-31,Non-marketable,Foreign Series,0.0,2024,12
+2024-12-31,Non-marketable,State and Local Government Series,3.604,2024,12
+2024-12-31,Non-marketable,United States Savings Securities,3.424,2024,12
+2024-12-31,Non-marketable,United States Savings Inflation Securities,3.797,2024,12
+2024-12-31,Non-marketable,Government Account Series,3.029,2024,12
+2024-12-31,Non-marketable,Government Account Series Inflation Securities,1.191,2024,12
+2024-12-31,Non-marketable,Total Non-marketable,3.046,2024,12
+2024-12-31,Interest-bearing Debt,Total Interest-bearing Debt,3.28,2024,12
+2024-11-30,Marketable,Treasury Bills,4.741,2024,11
+2024-11-30,Marketable,Treasury Notes,2.793,2024,11
+2024-11-30,Marketable,Treasury Bonds,3.207,2024,11
+2024-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.783,2024,11
+2024-11-30,Marketable,Treasury Floating Rate Notes (FRN),4.601,2024,11
+2024-11-30,Marketable,Federal Financing Bank,2.434,2024,11
+2024-11-30,Marketable,Total Marketable,3.355,2024,11
+2024-11-30,Non-marketable,Domestic Series,7.577,2024,11
+2024-11-30,Non-marketable,Special Purpose Vehicle,3.489,2024,11
+2024-11-30,Non-marketable,Foreign Series,0.0,2024,11
+2024-11-30,Non-marketable,State and Local Government Series,3.759,2024,11
+2024-11-30,Non-marketable,United States Savings Securities,3.46,2024,11
+2024-11-30,Non-marketable,United States Savings Inflation Securities,3.948,2024,11
+2024-11-30,Non-marketable,Government Account Series,3.037,2024,11
+2024-11-30,Non-marketable,Government Account Series Inflation Securities,1.191,2024,11
+2024-11-30,Non-marketable,Total Non-marketable,3.057,2024,11
+2024-11-30,Interest-bearing Debt,Total Interest-bearing Debt,3.298,2024,11
+2024-10-31,Marketable,Treasury Bills,4.901,2024,10
+2024-10-31,Marketable,Treasury Notes,2.766,2024,10
+2024-10-31,Marketable,Treasury Bonds,3.205,2024,10
+2024-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.773,2024,10
+2024-10-31,Marketable,Treasury Floating Rate Notes (FRN),4.677,2024,10
+2024-10-31,Marketable,Federal Financing Bank,2.434,2024,10
+2024-10-31,Marketable,Total Marketable,3.363,2024,10
+2024-10-31,Non-marketable,Domestic Series,7.577,2024,10
+2024-10-31,Non-marketable,Special Purpose Vehicle,3.489,2024,10
+2024-10-31,Non-marketable,Foreign Series,0.0,2024,10
+2024-10-31,Non-marketable,State and Local Government Series,3.808,2024,10
+2024-10-31,Non-marketable,United States Savings Securities,3.489,2024,10
+2024-10-31,Non-marketable,United States Savings Inflation Securities,4.095,2024,10
+2024-10-31,Non-marketable,Government Account Series,3.028,2024,10
+2024-10-31,Non-marketable,Government Account Series Inflation Securities,1.191,2024,10
+2024-10-31,Non-marketable,Total Non-marketable,3.051,2024,10
+2024-10-31,Interest-bearing Debt,Total Interest-bearing Debt,3.302,2024,10
+2024-09-30,Marketable,Treasury Bills,5.154,2024,9
+2024-09-30,Marketable,Treasury Notes,2.73,2024,9
+2024-09-30,Marketable,Treasury Bonds,3.196,2024,9
+2024-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.747,2024,9
+2024-09-30,Marketable,Treasury Floating Rate Notes (FRN),4.728,2024,9
+2024-09-30,Marketable,Federal Financing Bank,2.434,2024,9
+2024-09-30,Marketable,Total Marketable,3.392,2024,9
+2024-09-30,Non-marketable,Domestic Series,7.577,2024,9
+2024-09-30,Non-marketable,Special Purpose Vehicle,3.527,2024,9
+2024-09-30,Non-marketable,Foreign Series,0.0,2024,9
+2024-09-30,Non-marketable,State and Local Government Series,3.717,2024,9
+2024-09-30,Non-marketable,United States Savings Securities,3.491,2024,9
+2024-09-30,Non-marketable,United States Savings Inflation Securities,4.339,2024,9
+2024-09-30,Non-marketable,Government Account Series,3.021,2024,9
+2024-09-30,Non-marketable,Government Account Series Inflation Securities,1.13,2024,9
+2024-09-30,Non-marketable,Total Non-marketable,3.042,2024,9
+2024-09-30,Interest-bearing Debt,Total Interest-bearing Debt,3.324,2024,9
+2024-08-31,Marketable,Treasury Bills,5.288,2024,8
+2024-08-31,Marketable,Treasury Notes,2.688,2024,8
+2024-08-31,Marketable,Treasury Bonds,3.186,2024,8
+2024-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.74,2024,8
+2024-08-31,Marketable,Treasury Floating Rate Notes (FRN),5.164,2024,8
+2024-08-31,Marketable,Federal Financing Bank,2.434,2024,8
+2024-08-31,Marketable,Total Marketable,3.415,2024,8
+2024-08-31,Non-marketable,Domestic Series,7.577,2024,8
+2024-08-31,Non-marketable,Special Purpose Vehicle,3.874,2024,8
+2024-08-31,Non-marketable,Foreign Series,0.0,2024,8
+2024-08-31,Non-marketable,State and Local Government Series,3.832,2024,8
+2024-08-31,Non-marketable,United States Savings Securities,3.494,2024,8
+2024-08-31,Non-marketable,United States Savings Inflation Securities,4.448,2024,8
+2024-08-31,Non-marketable,Government Account Series,3.05,2024,8
+2024-08-31,Non-marketable,Government Account Series Inflation Securities,1.13,2024,8
+2024-08-31,Non-marketable,Total Non-marketable,3.072,2024,8
+2024-08-31,Interest-bearing Debt,Total Interest-bearing Debt,3.348,2024,8
+2024-07-31,Marketable,Treasury Bills,5.345,2024,7
+2024-07-31,Marketable,Treasury Notes,2.66,2024,7
+2024-07-31,Marketable,Treasury Bonds,3.178,2024,7
+2024-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.734,2024,7
+2024-07-31,Marketable,Treasury Floating Rate Notes (FRN),5.371,2024,7
+2024-07-31,Marketable,Federal Financing Bank,2.434,2024,7
+2024-07-31,Marketable,Total Marketable,3.391,2024,7
+2024-07-31,Non-marketable,Domestic Series,7.577,2024,7
+2024-07-31,Non-marketable,Special Purpose Vehicle,4.009,2024,7
+2024-07-31,Non-marketable,Foreign Series,0.0,2024,7
+2024-07-31,Non-marketable,State and Local Government Series,3.85,2024,7
+2024-07-31,Non-marketable,United States Savings Securities,3.482,2024,7
+2024-07-31,Non-marketable,United States Savings Inflation Securities,4.562,2024,7
+2024-07-31,Non-marketable,Government Account Series,3.065,2024,7
+2024-07-31,Non-marketable,Government Account Series Inflation Securities,1.13,2024,7
+2024-07-31,Non-marketable,Total Non-marketable,3.087,2024,7
+2024-07-31,Interest-bearing Debt,Total Interest-bearing Debt,3.331,2024,7
+2024-06-30,Marketable,Treasury Bills,5.351,2024,6
+2024-06-30,Marketable,Treasury Notes,2.587,2024,6
+2024-06-30,Marketable,Treasury Bonds,3.162,2024,6
+2024-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.716,2024,6
+2024-06-30,Marketable,Treasury Floating Rate Notes (FRN),5.418,2024,6
+2024-06-30,Marketable,Federal Financing Bank,2.434,2024,6
+2024-06-30,Marketable,Total Marketable,3.344,2024,6
+2024-06-30,Non-marketable,Domestic Series,7.577,2024,6
+2024-06-30,Non-marketable,Special Purpose Vehicle,4.076,2024,6
+2024-06-30,Non-marketable,Foreign Series,0.0,2024,6
+2024-06-30,Non-marketable,State and Local Government Series,3.726,2024,6
+2024-06-30,Non-marketable,United States Savings Securities,3.478,2024,6
+2024-06-30,Non-marketable,United States Savings Inflation Securities,4.762,2024,6
+2024-06-30,Non-marketable,Government Account Series,3.009,2024,6
+2024-06-30,Non-marketable,Government Account Series Inflation Securities,1.14,2024,6
+2024-06-30,Non-marketable,Total Non-marketable,3.029,2024,6
+2024-06-30,Interest-bearing Debt,Total Interest-bearing Debt,3.281,2024,6
+2024-05-31,Marketable,Treasury Bills,5.352,2024,5
+2024-05-31,Marketable,Treasury Notes,2.56,2024,5
+2024-05-31,Marketable,Treasury Bonds,3.156,2024,5
+2024-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.702,2024,5
+2024-05-31,Marketable,Treasury Floating Rate Notes (FRN),5.439,2024,5
+2024-05-31,Marketable,Federal Financing Bank,2.513,2024,5
+2024-05-31,Marketable,Total Marketable,3.334,2024,5
+2024-05-31,Non-marketable,Domestic Series,7.577,2024,5
+2024-05-31,Non-marketable,Special Purpose Vehicle,4.095,2024,5
+2024-05-31,Non-marketable,Foreign Series,0.0,2024,5
+2024-05-31,Non-marketable,State and Local Government Series,3.676,2024,5
+2024-05-31,Non-marketable,United States Savings Securities,3.477,2024,5
+2024-05-31,Non-marketable,United States Savings Inflation Securities,4.902,2024,5
+2024-05-31,Non-marketable,Government Account Series,2.969,2024,5
+2024-05-31,Non-marketable,Government Account Series Inflation Securities,1.138,2024,5
+2024-05-31,Non-marketable,Total Non-marketable,2.99,2024,5
+2024-05-31,Interest-bearing Debt,Total Interest-bearing Debt,3.266,2024,5
+2024-04-30,Marketable,Treasury Bills,5.357,2024,4
+2024-04-30,Marketable,Treasury Notes,2.497,2024,4
+2024-04-30,Marketable,Treasury Bonds,3.141,2024,4
+2024-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.689,2024,4
+2024-04-30,Marketable,Treasury Floating Rate Notes (FRN),5.442,2024,4
+2024-04-30,Marketable,Federal Financing Bank,2.513,2024,4
+2024-04-30,Marketable,Total Marketable,3.297,2024,4
+2024-04-30,Non-marketable,Domestic Series,7.577,2024,4
+2024-04-30,Non-marketable,Special Purpose Vehicle,4.086,2024,4
+2024-04-30,Non-marketable,Foreign Series,0.0,2024,4
+2024-04-30,Non-marketable,State and Local Government Series,3.584,2024,4
+2024-04-30,Non-marketable,United States Savings Securities,3.476,2024,4
+2024-04-30,Non-marketable,United States Savings Inflation Securities,5.039,2024,4
+2024-04-30,Non-marketable,Government Account Series,2.96,2024,4
+2024-04-30,Non-marketable,Government Account Series Inflation Securities,1.138,2024,4
+2024-04-30,Non-marketable,Total Non-marketable,2.979,2024,4
+2024-04-30,Interest-bearing Debt,Total Interest-bearing Debt,3.234,2024,4
+2024-03-31,Marketable,Treasury Bills,5.369,2024,3
+2024-03-31,Marketable,Treasury Notes,2.417,2024,3
+2024-03-31,Marketable,Treasury Bonds,3.125,2024,3
+2024-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.665,2024,3
+2024-03-31,Marketable,Treasury Floating Rate Notes (FRN),5.536,2024,3
+2024-03-31,Marketable,Federal Financing Bank,2.513,2024,3
+2024-03-31,Marketable,Total Marketable,3.277,2024,3
+2024-03-31,Non-marketable,Domestic Series,7.577,2024,3
+2024-03-31,Non-marketable,Special Purpose Vehicle,4.076,2024,3
+2024-03-31,Non-marketable,Foreign Series,0.0,2024,3
+2024-03-31,Non-marketable,State and Local Government Series,3.52,2024,3
+2024-03-31,Non-marketable,United States Savings Securities,3.442,2024,3
+2024-03-31,Non-marketable,United States Savings Inflation Securities,4.887,2024,3
+2024-03-31,Non-marketable,Government Account Series,2.95,2024,3
+2024-03-31,Non-marketable,Government Account Series Inflation Securities,1.137,2024,3
+2024-03-31,Non-marketable,Total Non-marketable,2.968,2024,3
+2024-03-31,Interest-bearing Debt,Total Interest-bearing Debt,3.216,2024,3
+2024-02-29,Marketable,Treasury Bills,5.384,2024,2
+2024-02-29,Marketable,Treasury Notes,2.394,2024,2
+2024-02-29,Marketable,Treasury Bonds,3.119,2024,2
+2024-02-29,Marketable,Treasury Inflation-Protected Securities (TIPS),0.655,2024,2
+2024-02-29,Marketable,Treasury Floating Rate Notes (FRN),5.417,2024,2
+2024-02-29,Marketable,Federal Financing Bank,2.513,2024,2
+2024-02-29,Marketable,Total Marketable,3.259,2024,2
+2024-02-29,Non-marketable,Domestic Series,7.577,2024,2
+2024-02-29,Non-marketable,Special Purpose Vehicle,4.106,2024,2
+2024-02-29,Non-marketable,Foreign Series,0.0,2024,2
+2024-02-29,Non-marketable,State and Local Government Series,3.397,2024,2
+2024-02-29,Non-marketable,United States Savings Securities,3.412,2024,2
+2024-02-29,Non-marketable,United States Savings Inflation Securities,4.812,2024,2
+2024-02-29,Non-marketable,Government Account Series,2.924,2024,2
+2024-02-29,Non-marketable,Government Account Series Inflation Securities,1.137,2024,2
+2024-02-29,Non-marketable,Total Non-marketable,2.941,2024,2
+2024-02-29,Interest-bearing Debt,Total Interest-bearing Debt,3.195,2024,2
+2024-01-31,Marketable,Treasury Bills,5.411,2024,1
+2024-01-31,Marketable,Treasury Notes,2.34,2024,1
+2024-01-31,Marketable,Treasury Bonds,3.106,2024,1
+2024-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.648,2024,1
+2024-01-31,Marketable,Treasury Floating Rate Notes (FRN),5.543,2024,1
+2024-01-31,Marketable,Federal Financing Bank,2.513,2024,1
+2024-01-31,Marketable,Total Marketable,3.211,2024,1
+2024-01-31,Non-marketable,Domestic Series,7.577,2024,1
+2024-01-31,Non-marketable,Special Purpose Vehicle,4.066,2024,1
+2024-01-31,Non-marketable,Foreign Series,0.0,2024,1
+2024-01-31,Non-marketable,State and Local Government Series,3.38,2024,1
+2024-01-31,Non-marketable,United States Savings Securities,3.383,2024,1
+2024-01-31,Non-marketable,United States Savings Inflation Securities,4.732,2024,1
+2024-01-31,Non-marketable,Government Account Series,2.904,2024,1
+2024-01-31,Non-marketable,Government Account Series Inflation Securities,1.137,2024,1
+2024-01-31,Non-marketable,Total Non-marketable,2.921,2024,1
+2024-01-31,Interest-bearing Debt,Total Interest-bearing Debt,3.153,2024,1
+2023-12-31,Marketable,Treasury Bills,5.437,2023,12
+2023-12-31,Marketable,Treasury Notes,2.272,2023,12
+2023-12-31,Marketable,Treasury Bonds,3.092,2023,12
+2023-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.635,2023,12
+2023-12-31,Marketable,Treasury Floating Rate Notes (FRN),5.39,2023,12
+2023-12-31,Marketable,Federal Financing Bank,2.513,2023,12
+2023-12-31,Marketable,Total Marketable,3.174,2023,12
+2023-12-31,Non-marketable,Domestic Series,7.577,2023,12
+2023-12-31,Non-marketable,Special Purpose Vehicle,4.105,2023,12
+2023-12-31,Non-marketable,Foreign Series,0.0,2023,12
+2023-12-31,Non-marketable,State and Local Government Series,3.368,2023,12
+2023-12-31,Non-marketable,United States Savings Securities,3.354,2023,12
+2023-12-31,Non-marketable,United States Savings Inflation Securities,4.583,2023,12
+2023-12-31,Non-marketable,Government Account Series,2.858,2023,12
+2023-12-31,Non-marketable,Government Account Series Inflation Securities,1.138,2023,12
+2023-12-31,Non-marketable,Total Non-marketable,2.875,2023,12
+2023-12-31,Interest-bearing Debt,Total Interest-bearing Debt,3.113,2023,12
+2023-11-30,Marketable,Treasury Bills,5.451,2023,11
+2023-11-30,Marketable,Treasury Notes,2.244,2023,11
+2023-11-30,Marketable,Treasury Bonds,3.086,2023,11
+2023-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.624,2023,11
+2023-11-30,Marketable,Treasury Floating Rate Notes (FRN),5.144,2023,11
+2023-11-30,Marketable,Federal Financing Bank,2.513,2023,11
+2023-11-30,Marketable,Total Marketable,3.155,2023,11
+2023-11-30,Non-marketable,Domestic Series,7.577,2023,11
+2023-11-30,Non-marketable,Special Purpose Vehicle,4.124,2023,11
+2023-11-30,Non-marketable,Foreign Series,0.0,2023,11
+2023-11-30,Non-marketable,State and Local Government Series,3.352,2023,11
+2023-11-30,Non-marketable,United States Savings Securities,3.317,2023,11
+2023-11-30,Non-marketable,United States Savings Inflation Securities,4.49,2023,11
+2023-11-30,Non-marketable,Government Account Series,2.876,2023,11
+2023-11-30,Non-marketable,Government Account Series Inflation Securities,1.138,2023,11
+2023-11-30,Non-marketable,Total Non-marketable,2.894,2023,11
+2023-11-30,Interest-bearing Debt,Total Interest-bearing Debt,3.103,2023,11
+2023-10-31,Marketable,Treasury Bills,5.437,2023,10
+2023-10-31,Marketable,Treasury Notes,2.19,2023,10
+2023-10-31,Marketable,Treasury Bonds,3.07,2023,10
+2023-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.613,2023,10
+2023-10-31,Marketable,Treasury Floating Rate Notes (FRN),5.43,2023,10
+2023-10-31,Marketable,Federal Financing Bank,2.513,2023,10
+2023-10-31,Marketable,Total Marketable,3.096,2023,10
+2023-10-31,Non-marketable,Domestic Series,7.577,2023,10
+2023-10-31,Non-marketable,Special Purpose Vehicle,4.162,2023,10
+2023-10-31,Non-marketable,Foreign Series,0.0,2023,10
+2023-10-31,Non-marketable,State and Local Government Series,3.233,2023,10
+2023-10-31,Non-marketable,United States Savings Securities,3.285,2023,10
+2023-10-31,Non-marketable,United States Savings Inflation Securities,4.395,2023,10
+2023-10-31,Non-marketable,Government Account Series,2.868,2023,10
+2023-10-31,Non-marketable,Government Account Series Inflation Securities,1.137,2023,10
+2023-10-31,Non-marketable,Total Non-marketable,2.884,2023,10
+2023-10-31,Interest-bearing Debt,Total Interest-bearing Debt,3.052,2023,10
+2023-09-30,Marketable,Treasury Bills,5.38,2023,9
+2023-09-30,Marketable,Treasury Notes,2.106,2023,9
+2023-09-30,Marketable,Treasury Bonds,3.051,2023,9
+2023-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.592,2023,9
+2023-09-30,Marketable,Treasury Floating Rate Notes (FRN),4.979,2023,9
+2023-09-30,Marketable,Federal Financing Bank,2.513,2023,9
+2023-09-30,Marketable,Total Marketable,3.016,2023,9
+2023-09-30,Non-marketable,Domestic Series,7.577,2023,9
+2023-09-30,Non-marketable,Special Purpose Vehicle,4.162,2023,9
+2023-09-30,Non-marketable,Foreign Series,0.0,2023,9
+2023-09-30,Non-marketable,State and Local Government Series,3.089,2023,9
+2023-09-30,Non-marketable,United States Savings Securities,3.253,2023,9
+2023-09-30,Non-marketable,United States Savings Inflation Securities,5.194,2023,9
+2023-09-30,Non-marketable,Government Account Series,2.771,2023,9
+2023-09-30,Non-marketable,Government Account Series Inflation Securities,1.055,2023,9
+2023-09-30,Non-marketable,Total Non-marketable,2.787,2023,9
+2023-09-30,Interest-bearing Debt,Total Interest-bearing Debt,2.97,2023,9
+2023-08-31,Marketable,Treasury Bills,5.319,2023,8
+2023-08-31,Marketable,Treasury Notes,2.077,2023,8
+2023-08-31,Marketable,Treasury Bonds,3.045,2023,8
+2023-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.581,2023,8
+2023-08-31,Marketable,Treasury Floating Rate Notes (FRN),5.205,2023,8
+2023-08-31,Marketable,Federal Financing Bank,2.513,2023,8
+2023-08-31,Marketable,Total Marketable,2.962,2023,8
+2023-08-31,Non-marketable,Domestic Series,7.577,2023,8
+2023-08-31,Non-marketable,Special Purpose Vehicle,4.172,2023,8
+2023-08-31,Non-marketable,Foreign Series,0.0,2023,8
+2023-08-31,Non-marketable,State and Local Government Series,2.809,2023,8
+2023-08-31,Non-marketable,United States Savings Securities,3.224,2023,8
+2023-08-31,Non-marketable,United States Savings Inflation Securities,5.539,2023,8
+2023-08-31,Non-marketable,Government Account Series,2.753,2023,8
+2023-08-31,Non-marketable,Government Account Series Inflation Securities,1.055,2023,8
+2023-08-31,Non-marketable,Total Non-marketable,2.765,2023,8
+2023-08-31,Interest-bearing Debt,Total Interest-bearing Debt,2.921,2023,8
+2023-07-31,Marketable,Treasury Bills,5.219,2023,7
+2023-07-31,Marketable,Treasury Notes,2.018,2023,7
+2023-07-31,Marketable,Treasury Bonds,3.049,2023,7
+2023-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.575,2023,7
+2023-07-31,Marketable,Treasury Floating Rate Notes (FRN),5.369,2023,7
+2023-07-31,Marketable,Federal Financing Bank,2.513,2023,7
+2023-07-31,Marketable,Total Marketable,2.873,2023,7
+2023-07-31,Non-marketable,Domestic Series,7.577,2023,7
+2023-07-31,Non-marketable,Special Purpose Vehicle,4.114,2023,7
+2023-07-31,Non-marketable,Foreign Series,0.0,2023,7
+2023-07-31,Non-marketable,State and Local Government Series,2.599,2023,7
+2023-07-31,Non-marketable,United States Savings Securities,3.196,2023,7
+2023-07-31,Non-marketable,United States Savings Inflation Securities,5.893,2023,7
+2023-07-31,Non-marketable,Government Account Series,2.707,2023,7
+2023-07-31,Non-marketable,Government Account Series Inflation Securities,1.055,2023,7
+2023-07-31,Non-marketable,Total Non-marketable,2.717,2023,7
+2023-07-31,Interest-bearing Debt,Total Interest-bearing Debt,2.841,2023,7
+2023-06-30,Marketable,Treasury Bills,5.116,2023,6
+2023-06-30,Marketable,Treasury Notes,1.972,2023,6
+2023-06-30,Marketable,Treasury Bonds,3.042,2023,6
+2023-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.564,2023,6
+2023-06-30,Marketable,Treasury Floating Rate Notes (FRN),5.268,2023,6
+2023-06-30,Marketable,Federal Financing Bank,2.513,2023,6
+2023-06-30,Marketable,Total Marketable,2.792,2023,6
+2023-06-30,Non-marketable,Domestic Series,7.577,2023,6
+2023-06-30,Non-marketable,Special Purpose Vehicle,4.047,2023,6
+2023-06-30,Non-marketable,Foreign Series,0.0,2023,6
+2023-06-30,Non-marketable,State and Local Government Series,2.5,2023,6
+2023-06-30,Non-marketable,United States Savings Securities,3.164,2023,6
+2023-06-30,Non-marketable,United States Savings Inflation Securities,6.527,2023,6
+2023-06-30,Non-marketable,Government Account Series,2.635,2023,6
+2023-06-30,Non-marketable,Government Account Series Inflation Securities,1.055,2023,6
+2023-06-30,Non-marketable,Total Non-marketable,2.645,2023,6
+2023-06-30,Interest-bearing Debt,Total Interest-bearing Debt,2.761,2023,6
+2023-05-31,Marketable,Treasury Bills,4.991,2023,5
+2023-05-31,Marketable,Treasury Notes,1.928,2023,5
+2023-05-31,Marketable,Treasury Bonds,3.036,2023,5
+2023-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.552,2023,5
+2023-05-31,Marketable,Treasury Floating Rate Notes (FRN),5.336,2023,5
+2023-05-31,Marketable,Federal Financing Bank,2.579,2023,5
+2023-05-31,Marketable,Total Marketable,2.691,2023,5
+2023-05-31,Non-marketable,Domestic Series,7.577,2023,5
+2023-05-31,Non-marketable,Special Purpose Vehicle,4.143,2023,5
+2023-05-31,Non-marketable,Foreign Series,0.0,2023,5
+2023-05-31,Non-marketable,State and Local Government Series,2.534,2023,5
+2023-05-31,Non-marketable,United States Savings Securities,3.125,2023,5
+2023-05-31,Non-marketable,United States Savings Inflation Securities,6.996,2023,5
+2023-05-31,Non-marketable,Government Account Series,2.564,2023,5
+2023-05-31,Non-marketable,Government Account Series Inflation Securities,1.055,2023,5
+2023-05-31,Non-marketable,Total Non-marketable,2.576,2023,5
+2023-05-31,Interest-bearing Debt,Total Interest-bearing Debt,2.667,2023,5
+2023-04-30,Marketable,Treasury Bills,4.739,2023,4
+2023-04-30,Marketable,Treasury Notes,1.865,2023,4
+2023-04-30,Marketable,Treasury Bonds,3.025,2023,4
+2023-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.544,2023,4
+2023-04-30,Marketable,Treasury Floating Rate Notes (FRN),5.143,2023,4
+2023-04-30,Marketable,Federal Financing Bank,2.529,2023,4
+2023-04-30,Marketable,Total Marketable,2.6,2023,4
+2023-04-30,Non-marketable,Domestic Series,7.577,2023,4
+2023-04-30,Non-marketable,Special Purpose Vehicle,3.951,2023,4
+2023-04-30,Non-marketable,Foreign Series,0.0,2023,4
+2023-04-30,Non-marketable,State and Local Government Series,2.478,2023,4
+2023-04-30,Non-marketable,United States Savings Securities,3.094,2023,4
+2023-04-30,Non-marketable,United States Savings Inflation Securities,7.467,2023,4
+2023-04-30,Non-marketable,Government Account Series,2.514,2023,4
+2023-04-30,Non-marketable,Government Account Series Inflation Securities,1.055,2023,4
+2023-04-30,Non-marketable,Total Non-marketable,2.526,2023,4
+2023-04-30,Interest-bearing Debt,Total Interest-bearing Debt,2.585,2023,4
+2023-03-31,Marketable,Treasury Bills,4.634,2023,3
+2023-03-31,Marketable,Treasury Notes,1.844,2023,3
+2023-03-31,Marketable,Treasury Bonds,3.022,2023,3
+2023-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.543,2023,3
+2023-03-31,Marketable,Treasury Floating Rate Notes (FRN),4.747,2023,3
+2023-03-31,Marketable,Federal Financing Bank,2.529,2023,3
+2023-03-31,Marketable,Total Marketable,2.576,2023,3
+2023-03-31,Non-marketable,Domestic Series,7.577,2023,3
+2023-03-31,Non-marketable,Special Purpose Vehicle,3.643,2023,3
+2023-03-31,Non-marketable,Foreign Series,0.0,2023,3
+2023-03-31,Non-marketable,State and Local Government Series,2.285,2023,3
+2023-03-31,Non-marketable,United States Savings Securities,2.986,2023,3
+2023-03-31,Non-marketable,United States Savings Inflation Securities,8.248,2023,3
+2023-03-31,Non-marketable,Government Account Series,2.52,2023,3
+2023-03-31,Non-marketable,Government Account Series Inflation Securities,1.054,2023,3
+2023-03-31,Non-marketable,Total Non-marketable,2.528,2023,3
+2023-03-31,Interest-bearing Debt,Total Interest-bearing Debt,2.566,2023,3
+2023-02-28,Marketable,Treasury Bills,4.475,2023,2
+2023-02-28,Marketable,Treasury Notes,1.803,2023,2
+2023-02-28,Marketable,Treasury Bonds,3.015,2023,2
+2023-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.538,2023,2
+2023-02-28,Marketable,Treasury Floating Rate Notes (FRN),4.602,2023,2
+2023-02-28,Marketable,Federal Financing Bank,2.529,2023,2
+2023-02-28,Marketable,Total Marketable,2.519,2023,2
+2023-02-28,Non-marketable,Domestic Series,7.577,2023,2
+2023-02-28,Non-marketable,Special Purpose Vehicle,3.691,2023,2
+2023-02-28,Non-marketable,Foreign Series,7.312,2023,2
+2023-02-28,Non-marketable,State and Local Government Series,2.218,2023,2
+2023-02-28,Non-marketable,United States Savings Securities,2.891,2023,2
+2023-02-28,Non-marketable,United States Savings Inflation Securities,8.593,2023,2
+2023-02-28,Non-marketable,Government Account Series,2.505,2023,2
+2023-02-28,Non-marketable,Government Account Series Inflation Securities,1.054,2023,2
+2023-02-28,Non-marketable,Total Non-marketable,2.511,2023,2
+2023-02-28,Interest-bearing Debt,Total Interest-bearing Debt,2.517,2023,2
+2023-01-31,Marketable,Treasury Bills,4.242,2023,1
+2023-01-31,Marketable,Treasury Notes,1.753,2023,1
+2023-01-31,Marketable,Treasury Bonds,3.022,2023,1
+2023-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.532,2023,1
+2023-01-31,Marketable,Treasury Floating Rate Notes (FRN),4.639,2023,1
+2023-01-31,Marketable,Federal Financing Bank,2.529,2023,1
+2023-01-31,Marketable,Total Marketable,2.434,2023,1
+2023-01-31,Non-marketable,Domestic Series,7.577,2023,1
+2023-01-31,Non-marketable,Special Purpose Vehicle,3.576,2023,1
+2023-01-31,Non-marketable,Foreign Series,7.312,2023,1
+2023-01-31,Non-marketable,State and Local Government Series,2.036,2023,1
+2023-01-31,Non-marketable,United States Savings Securities,2.834,2023,1
+2023-01-31,Non-marketable,United States Savings Inflation Securities,8.961,2023,1
+2023-01-31,Non-marketable,Government Account Series,2.53,2023,1
+2023-01-31,Non-marketable,Government Account Series Inflation Securities,1.053,2023,1
+2023-01-31,Non-marketable,Total Non-marketable,2.532,2023,1
+2023-01-31,Interest-bearing Debt,Total Interest-bearing Debt,2.455,2023,1
+2022-12-31,Marketable,Treasury Bills,3.891,2022,12
+2022-12-31,Marketable,Treasury Notes,1.697,2022,12
+2022-12-31,Marketable,Treasury Bonds,3.014,2022,12
+2022-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.497,2022,12
+2022-12-31,Marketable,Treasury Floating Rate Notes (FRN),4.405,2022,12
+2022-12-31,Marketable,Federal Financing Bank,2.529,2022,12
+2022-12-31,Marketable,Total Marketable,2.32,2022,12
+2022-12-31,Non-marketable,Domestic Series,7.577,2022,12
+2022-12-31,Non-marketable,Special Purpose Vehicle,3.382,2022,12
+2022-12-31,Non-marketable,Foreign Series,7.312,2022,12
+2022-12-31,Non-marketable,State and Local Government Series,1.923,2022,12
+2022-12-31,Non-marketable,United States Savings Securities,2.786,2022,12
+2022-12-31,Non-marketable,United States Savings Inflation Securities,9.621,2022,12
+2022-12-31,Non-marketable,Government Account Series,2.508,2022,12
+2022-12-31,Non-marketable,Government Account Series Inflation Securities,1.051,2022,12
+2022-12-31,Non-marketable,Total Non-marketable,2.508,2022,12
+2022-12-31,Interest-bearing Debt,Total Interest-bearing Debt,2.362,2022,12
+2022-11-30,Marketable,Treasury Bills,3.456,2022,11
+2022-11-30,Marketable,Treasury Notes,1.68,2022,11
+2022-11-30,Marketable,Treasury Bonds,3.012,2022,11
+2022-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.487,2022,11
+2022-11-30,Marketable,Treasury Floating Rate Notes (FRN),4.104,2022,11
+2022-11-30,Marketable,Federal Financing Bank,2.529,2022,11
+2022-11-30,Marketable,Total Marketable,2.237,2022,11
+2022-11-30,Non-marketable,Domestic Series,7.577,2022,11
+2022-11-30,Non-marketable,Special Purpose Vehicle,3.324,2022,11
+2022-11-30,Non-marketable,Foreign Series,7.312,2022,11
+2022-11-30,Non-marketable,State and Local Government Series,1.806,2022,11
+2022-11-30,Non-marketable,United States Savings Securities,2.694,2022,11
+2022-11-30,Non-marketable,United States Savings Inflation Securities,10.148,2022,11
+2022-11-30,Non-marketable,Government Account Series,2.127,2022,11
+2022-11-30,Non-marketable,Government Account Series Inflation Securities,0.988,2022,11
+2022-11-30,Non-marketable,Total Non-marketable,2.135,2022,11
+2022-11-30,Interest-bearing Debt,Total Interest-bearing Debt,2.217,2022,11
+2022-10-31,Marketable,Treasury Bills,2.924,2022,10
+2022-10-31,Marketable,Treasury Notes,1.631,2022,10
+2022-10-31,Marketable,Treasury Bonds,3.009,2022,10
+2022-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.478,2022,10
+2022-10-31,Marketable,Treasury Floating Rate Notes (FRN),4.041,2022,10
+2022-10-31,Marketable,Federal Financing Bank,2.529,2022,10
+2022-10-31,Marketable,Total Marketable,2.104,2022,10
+2022-10-31,Non-marketable,Domestic Series,7.577,2022,10
+2022-10-31,Non-marketable,Special Purpose Vehicle,3.102,2022,10
+2022-10-31,Non-marketable,Foreign Series,7.312,2022,10
+2022-10-31,Non-marketable,State and Local Government Series,1.652,2022,10
+2022-10-31,Non-marketable,United States Savings Securities,2.621,2022,10
+2022-10-31,Non-marketable,United States Savings Inflation Securities,7.688,2022,10
+2022-10-31,Non-marketable,Government Account Series,2.48,2022,10
+2022-10-31,Non-marketable,Government Account Series Inflation Securities,1.051,2022,10
+2022-10-31,Non-marketable,Total Non-marketable,2.474,2022,10
+2022-10-31,Interest-bearing Debt,Total Interest-bearing Debt,2.186,2022,10
+2022-09-30,Marketable,Treasury Bills,2.453,2022,9
+2022-09-30,Marketable,Treasury Notes,1.59,2022,9
+2022-09-30,Marketable,Treasury Bonds,3.001,2022,9
+2022-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.464,2022,9
+2022-09-30,Marketable,Treasury Floating Rate Notes (FRN),3.309,2022,9
+2022-09-30,Marketable,Federal Financing Bank,2.529,2022,9
+2022-09-30,Marketable,Total Marketable,1.994,2022,9
+2022-09-30,Non-marketable,Domestic Series,7.577,2022,9
+2022-09-30,Non-marketable,Special Purpose Vehicle,2.528,2022,9
+2022-09-30,Non-marketable,Foreign Series,7.312,2022,9
+2022-09-30,Non-marketable,State and Local Government Series,1.508,2022,9
+2022-09-30,Non-marketable,United States Savings Securities,2.637,2022,9
+2022-09-30,Non-marketable,United States Savings Inflation Securities,10.251,2022,9
+2022-09-30,Non-marketable,Government Account Series,2.349,2022,9
+2022-09-30,Non-marketable,Government Account Series Inflation Securities,1.006,2022,9
+2022-09-30,Non-marketable,Total Non-marketable,2.342,2022,9
+2022-09-30,Interest-bearing Debt,Total Interest-bearing Debt,2.07,2022,9
+2022-08-31,Marketable,Treasury Bills,1.971,2022,8
+2022-08-31,Marketable,Treasury Notes,1.552,2022,8
+2022-08-31,Marketable,Treasury Bonds,2.997,2022,8
+2022-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.458,2022,8
+2022-08-31,Marketable,Treasury Floating Rate Notes (FRN),2.917,2022,8
+2022-08-31,Marketable,Federal Financing Bank,2.529,2022,8
+2022-08-31,Marketable,Total Marketable,1.886,2022,8
+2022-08-31,Non-marketable,Domestic Series,7.577,2022,8
+2022-08-31,Non-marketable,Special Purpose Vehicle,2.225,2022,8
+2022-08-31,Non-marketable,Foreign Series,7.312,2022,8
+2022-08-31,Non-marketable,State and Local Government Series,1.282,2022,8
+2022-08-31,Non-marketable,United States Savings Securities,2.629,2022,8
+2022-08-31,Non-marketable,United States Savings Inflation Securities,10.028,2022,8
+2022-08-31,Non-marketable,Government Account Series,2.282,2022,8
+2022-08-31,Non-marketable,Government Account Series Inflation Securities,1.006,2022,8
+2022-08-31,Non-marketable,Total Non-marketable,2.274,2022,8
+2022-08-31,Interest-bearing Debt,Total Interest-bearing Debt,1.971,2022,8
+2022-07-31,Marketable,Treasury Bills,1.511,2022,7
+2022-07-31,Marketable,Treasury Notes,1.504,2022,7
+2022-07-31,Marketable,Treasury Bonds,3.004,2022,7
+2022-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.456,2022,7
+2022-07-31,Marketable,Treasury Floating Rate Notes (FRN),2.539,2022,7
+2022-07-31,Marketable,Federal Financing Bank,2.529,2022,7
+2022-07-31,Marketable,Total Marketable,1.777,2022,7
+2022-07-31,Non-marketable,Domestic Series,7.577,2022,7
+2022-07-31,Non-marketable,Special Purpose Vehicle,1.941,2022,7
+2022-07-31,Non-marketable,Foreign Series,7.312,2022,7
+2022-07-31,Non-marketable,State and Local Government Series,1.139,2022,7
+2022-07-31,Non-marketable,United States Savings Securities,2.612,2022,7
+2022-07-31,Non-marketable,United States Savings Inflation Securities,9.774,2022,7
+2022-07-31,Non-marketable,Government Account Series,2.27,2022,7
+2022-07-31,Non-marketable,Government Account Series Inflation Securities,1.006,2022,7
+2022-07-31,Non-marketable,Total Non-marketable,2.258,2022,7
+2022-07-31,Interest-bearing Debt,Total Interest-bearing Debt,1.884,2022,7
+2022-06-30,Marketable,Treasury Bills,1.073,2022,6
+2022-06-30,Marketable,Treasury Notes,1.492,2022,6
+2022-06-30,Marketable,Treasury Bonds,3.003,2022,6
+2022-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.419,2022,6
+2022-06-30,Marketable,Treasury Floating Rate Notes (FRN),1.774,2022,6
+2022-06-30,Marketable,Federal Financing Bank,2.529,2022,6
+2022-06-30,Marketable,Total Marketable,1.693,2022,6
+2022-06-30,Non-marketable,Domestic Series,7.577,2022,6
+2022-06-30,Non-marketable,Special Purpose Vehicle,1.341,2022,6
+2022-06-30,Non-marketable,Foreign Series,7.312,2022,6
+2022-06-30,Non-marketable,State and Local Government Series,0.999,2022,6
+2022-06-30,Non-marketable,United States Savings Securities,2.579,2022,6
+2022-06-30,Non-marketable,United States Savings Inflation Securities,9.315,2022,6
+2022-06-30,Non-marketable,Government Account Series,2.188,2022,6
+2022-06-30,Non-marketable,Government Account Series Inflation Securities,0.989,2022,6
+2022-06-30,Non-marketable,Total Non-marketable,2.173,2022,6
+2022-06-30,Interest-bearing Debt,Total Interest-bearing Debt,1.8,2022,6
+2022-05-31,Marketable,Treasury Bills,0.728,2022,5
+2022-05-31,Marketable,Treasury Notes,1.463,2022,5
+2022-05-31,Marketable,Treasury Bonds,3.0,2022,5
+2022-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.42,2022,5
+2022-05-31,Marketable,Treasury Floating Rate Notes (FRN),1.084,2022,5
+2022-05-31,Marketable,Federal Financing Bank,2.598,2022,5
+2022-05-31,Marketable,Total Marketable,1.607,2022,5
+2022-05-31,Non-marketable,Domestic Series,7.577,2022,5
+2022-05-31,Non-marketable,Special Purpose Vehicle,0.807,2022,5
+2022-05-31,Non-marketable,Foreign Series,7.312,2022,5
+2022-05-31,Non-marketable,State and Local Government Series,0.863,2022,5
+2022-05-31,Non-marketable,United States Savings Securities,2.53,2022,5
+2022-05-31,Non-marketable,United States Savings Inflation Securities,8.911,2022,5
+2022-05-31,Non-marketable,Government Account Series,2.202,2022,5
+2022-05-31,Non-marketable,Government Account Series Inflation Securities,0.989,2022,5
+2022-05-31,Non-marketable,Total Non-marketable,2.181,2022,5
+2022-05-31,Interest-bearing Debt,Total Interest-bearing Debt,1.734,2022,5
+2022-04-30,Marketable,Treasury Bills,0.505,2022,4
+2022-04-30,Marketable,Treasury Notes,1.42,2022,4
+2022-04-30,Marketable,Treasury Bonds,2.998,2022,4
+2022-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.421,2022,4
+2022-04-30,Marketable,Treasury Floating Rate Notes (FRN),0.92,2022,4
+2022-04-30,Marketable,Federal Financing Bank,2.598,2022,4
+2022-04-30,Marketable,Total Marketable,1.528,2022,4
+2022-04-30,Non-marketable,Domestic Series,7.577,2022,4
+2022-04-30,Non-marketable,Special Purpose Vehicle,0.678,2022,4
+2022-04-30,Non-marketable,Foreign Series,7.312,2022,4
+2022-04-30,Non-marketable,State and Local Government Series,0.793,2022,4
+2022-04-30,Non-marketable,United States Savings Securities,2.492,2022,4
+2022-04-30,Non-marketable,United States Savings Inflation Securities,8.522,2022,4
+2022-04-30,Non-marketable,Government Account Series,2.146,2022,4
+2022-04-30,Non-marketable,Government Account Series Inflation Securities,0.989,2022,4
+2022-04-30,Non-marketable,Total Non-marketable,2.123,2022,4
+2022-04-30,Interest-bearing Debt,Total Interest-bearing Debt,1.659,2022,4
+2022-03-31,Marketable,Treasury Bills,0.329,2022,3
+2022-03-31,Marketable,Treasury Notes,1.411,2022,3
+2022-03-31,Marketable,Treasury Bonds,2.999,2022,3
+2022-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.421,2022,3
+2022-03-31,Marketable,Treasury Floating Rate Notes (FRN),0.642,2022,3
+2022-03-31,Marketable,Federal Financing Bank,2.598,2022,3
+2022-03-31,Marketable,Total Marketable,1.482,2022,3
+2022-03-31,Non-marketable,Domestic Series,7.577,2022,3
+2022-03-31,Non-marketable,Special Purpose Vehicle,0.459,2022,3
+2022-03-31,Non-marketable,Foreign Series,7.312,2022,3
+2022-03-31,Non-marketable,State and Local Government Series,0.759,2022,3
+2022-03-31,Non-marketable,United States Savings Securities,2.498,2022,3
+2022-03-31,Non-marketable,United States Savings Inflation Securities,7.859,2022,3
+2022-03-31,Non-marketable,Government Account Series,2.075,2022,3
+2022-03-31,Non-marketable,Government Account Series Inflation Securities,0.992,2022,3
+2022-03-31,Non-marketable,Total Non-marketable,2.053,2022,3
+2022-03-31,Interest-bearing Debt,Total Interest-bearing Debt,1.608,2022,3
+2022-02-28,Marketable,Treasury Bills,0.185,2022,2
+2022-02-28,Marketable,Treasury Notes,1.396,2022,2
+2022-02-28,Marketable,Treasury Bonds,3.005,2022,2
+2022-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.431,2022,2
+2022-02-28,Marketable,Treasury Floating Rate Notes (FRN),0.421,2022,2
+2022-02-28,Marketable,Federal Financing Bank,2.598,2022,2
+2022-02-28,Marketable,Total Marketable,1.436,2022,2
+2022-02-28,Non-marketable,Domestic Series,7.577,2022,2
+2022-02-28,Non-marketable,Special Purpose Vehicle,0.28,2022,2
+2022-02-28,Non-marketable,Foreign Series,7.312,2022,2
+2022-02-28,Non-marketable,State and Local Government Series,0.751,2022,2
+2022-02-28,Non-marketable,United States Savings Securities,2.504,2022,2
+2022-02-28,Non-marketable,United States Savings Inflation Securities,7.479,2022,2
+2022-02-28,Non-marketable,Government Account Series,2.058,2022,2
+2022-02-28,Non-marketable,Government Account Series Inflation Securities,0.991,2022,2
+2022-02-28,Non-marketable,Total Non-marketable,2.038,2022,2
+2022-02-28,Interest-bearing Debt,Total Interest-bearing Debt,1.568,2022,2
+2022-01-31,Marketable,Treasury Bills,0.103,2022,1
+2022-01-31,Marketable,Treasury Notes,1.396,2022,1
+2022-01-31,Marketable,Treasury Bonds,3.016,2022,1
+2022-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.433,2022,1
+2022-01-31,Marketable,Treasury Floating Rate Notes (FRN),0.234,2022,1
+2022-01-31,Marketable,Federal Financing Bank,2.598,2022,1
+2022-01-31,Marketable,Total Marketable,1.424,2022,1
+2022-01-31,Non-marketable,Domestic Series,7.577,2022,1
+2022-01-31,Non-marketable,Special Purpose Vehicle,0.14,2022,1
+2022-01-31,Non-marketable,Foreign Series,7.312,2022,1
+2022-01-31,Non-marketable,State and Local Government Series,0.755,2022,1
+2022-01-31,Non-marketable,United States Savings Securities,2.512,2022,1
+2022-01-31,Non-marketable,United States Savings Inflation Securities,7.054,2022,1
+2022-01-31,Non-marketable,Government Account Series,2.04,2022,1
+2022-01-31,Non-marketable,Government Account Series Inflation Securities,0.991,2022,1
+2022-01-31,Non-marketable,Total Non-marketable,2.021,2022,1
+2022-01-31,Interest-bearing Debt,Total Interest-bearing Debt,1.556,2022,1
+2021-12-31,Marketable,Treasury Bills,0.071,2021,12
+2021-12-31,Marketable,Treasury Notes,1.401,2021,12
+2021-12-31,Marketable,Treasury Bonds,3.028,2021,12
+2021-12-31,Marketable,Treasury Floating Rate Notes (FRN),0.145,2021,12
+2021-12-31,Marketable,Federal Financing Bank,2.598,2021,12
+2021-12-31,Marketable,Total Marketable,1.432,2021,12
+2021-12-31,Non-marketable,Domestic Series,7.577,2021,12
+2021-12-31,Non-marketable,Special Purpose Vehicle,0.06,2021,12
+2021-12-31,Non-marketable,Foreign Series,7.312,2021,12
+2021-12-31,Non-marketable,State and Local Government Series,0.759,2021,12
+2021-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.426,2021,12
+2021-12-31,Non-marketable,United States Savings Securities,2.525,2021,12
+2021-12-31,Non-marketable,United States Savings Inflation Securities,6.4,2021,12
+2021-12-31,Non-marketable,Government Account Series,2.046,2021,12
+2021-12-31,Non-marketable,Government Account Series Inflation Securities,0.988,2021,12
+2021-12-31,Non-marketable,Total Non-marketable,2.026,2021,12
+2021-12-31,Interest-bearing Debt,Total Interest-bearing Debt,1.565,2021,12
+2021-11-30,Marketable,Treasury Bills,0.061,2021,11
+2021-11-30,Marketable,Treasury Notes,1.415,2021,11
+2021-11-30,Marketable,Treasury Bonds,3.043,2021,11
+2021-11-30,Marketable,Treasury Floating Rate Notes (FRN),0.111,2021,11
+2021-11-30,Marketable,Federal Financing Bank,2.598,2021,11
+2021-11-30,Marketable,Total Marketable,1.437,2021,11
+2021-11-30,Non-marketable,Domestic Series,7.577,2021,11
+2021-11-30,Non-marketable,Special Purpose Vehicle,0.03,2021,11
+2021-11-30,Non-marketable,Foreign Series,7.312,2021,11
+2021-11-30,Non-marketable,State and Local Government Series,0.757,2021,11
+2021-11-30,Non-marketable,United States Savings Securities,2.525,2021,11
+2021-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.449,2021,11
+2021-11-30,Non-marketable,United States Savings Inflation Securities,5.818,2021,11
+2021-11-30,Non-marketable,Government Account Series,2.127,2021,11
+2021-11-30,Non-marketable,Government Account Series Inflation Securities,0.988,2021,11
+2021-11-30,Non-marketable,Total Non-marketable,2.102,2021,11
+2021-11-30,Interest-bearing Debt,Total Interest-bearing Debt,1.577,2021,11
+2021-10-31,Marketable,Treasury Bills,0.056,2021,10
+2021-10-31,Marketable,Treasury Notes,1.441,2021,10
+2021-10-31,Marketable,Treasury Bonds,3.116,2021,10
+2021-10-31,Non-marketable,United States Savings Securities,2.522,2021,10
+2021-10-31,Non-marketable,United States Savings Inflation Securities,5.272,2021,10
+2021-10-31,Non-marketable,Government Account Series,2.104,2021,10
+2021-10-31,Non-marketable,Government Account Series Inflation Securities,0.988,2021,10
+2021-10-31,Non-marketable,Total Non-marketable,2.077,2021,10
+2021-10-31,Interest-bearing Debt,Total Interest-bearing Debt,1.592,2021,10
+2021-10-31,Marketable,Federal Financing Bank,2.598,2021,10
+2021-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.465,2021,10
+2021-10-31,Marketable,Treasury Floating Rate Notes (FRN),0.119,2021,10
+2021-10-31,Marketable,Total Marketable,1.455,2021,10
+2021-10-31,Non-marketable,Domestic Series,7.577,2021,10
+2021-10-31,Non-marketable,Special Purpose Vehicle,0.03,2021,10
+2021-10-31,Non-marketable,Foreign Series,7.312,2021,10
+2021-10-31,Non-marketable,State and Local Government Series,0.748,2021,10
+2021-09-30,Marketable,Treasury Bills,0.053,2021,9
+2021-09-30,Marketable,Treasury Notes,1.45,2021,9
+2021-09-30,Marketable,Treasury Bonds,3.124,2021,9
+2021-09-30,Marketable,Treasury Floating Rate Notes (FRN),0.435,2021,9
+2021-09-30,Marketable,Federal Financing Bank,2.598,2021,9
+2021-09-30,Marketable,Total Marketable,1.47,2021,9
+2021-09-30,Non-marketable,Domestic Series,7.577,2021,9
+2021-09-30,Non-marketable,Special Purpose Vehicle,0.02,2021,9
+2021-09-30,Non-marketable,Foreign Series,7.312,2021,9
+2021-09-30,Non-marketable,State and Local Government Series,0.734,2021,9
+2021-09-30,Non-marketable,United States Savings Securities,2.518,2021,9
+2021-09-30,Non-marketable,United States Savings Inflation Securities,4.822,2021,9
+2021-09-30,Non-marketable,Government Account Series,2.123,2021,9
+2021-09-30,Non-marketable,Government Account Series Inflation Securities,1.106,2021,9
+2021-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.492,2021,9
+2021-09-30,Non-marketable,Total Non-marketable,2.092,2021,9
+2021-09-30,Interest-bearing Debt,Total Interest-bearing Debt,1.605,2021,9
+2021-08-31,Marketable,Treasury Bills,0.051,2021,8
+2021-08-31,Marketable,Treasury Notes,1.47,2021,8
+2021-08-31,Marketable,Treasury Bonds,3.145,2021,8
+2021-08-31,Marketable,Treasury Floating Rate Notes (FRN),0.142,2021,8
+2021-08-31,Marketable,Federal Financing Bank,2.598,2021,8
+2021-08-31,Marketable,Total Marketable,1.458,2021,8
+2021-08-31,Non-marketable,Domestic Series,7.577,2021,8
+2021-08-31,Non-marketable,Special Purpose Vehicle,0.02,2021,8
+2021-08-31,Non-marketable,Foreign Series,7.312,2021,8
+2021-08-31,Non-marketable,State and Local Government Series,0.727,2021,8
+2021-08-31,Non-marketable,United States Savings Securities,2.514,2021,8
+2021-08-31,Non-marketable,United States Savings Inflation Securities,4.587,2021,8
+2021-08-31,Non-marketable,Government Account Series,2.13,2021,8
+2021-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.507,2021,8
+2021-08-31,Non-marketable,Government Account Series Inflation Securities,1.106,2021,8
+2021-08-31,Non-marketable,Total Non-marketable,2.094,2021,8
+2021-08-31,Interest-bearing Debt,Total Interest-bearing Debt,1.595,2021,8
+2021-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.512,2021,7
+2021-07-31,Non-marketable,Total Non-marketable,2.081,2021,7
+2021-07-31,Marketable,Treasury Bills,0.047,2021,7
+2021-07-31,Marketable,Treasury Notes,1.512,2021,7
+2021-07-31,Marketable,Treasury Bonds,3.196,2021,7
+2021-07-31,Marketable,Treasury Floating Rate Notes (FRN),0.145,2021,7
+2021-07-31,Marketable,Federal Financing Bank,2.598,2021,7
+2021-07-31,Marketable,Total Marketable,1.476,2021,7
+2021-07-31,Non-marketable,Domestic Series,7.577,2021,7
+2021-07-31,Non-marketable,Special Purpose Vehicle,0.03,2021,7
+2021-07-31,Non-marketable,Foreign Series,7.312,2021,7
+2021-07-31,Non-marketable,State and Local Government Series,0.724,2021,7
+2021-07-31,Non-marketable,United States Savings Securities,2.51,2021,7
+2021-07-31,Non-marketable,United States Savings Inflation Securities,4.334,2021,7
+2021-07-31,Non-marketable,Government Account Series,2.116,2021,7
+2021-07-31,Non-marketable,Government Account Series Inflation Securities,1.106,2021,7
+2021-07-31,Interest-bearing Debt,Total Interest-bearing Debt,1.613,2021,7
+2021-06-30,Marketable,Treasury Bills,0.045,2021,6
+2021-06-30,Marketable,Treasury Notes,1.524,2021,6
+2021-06-30,Marketable,Treasury Bonds,3.208,2021,6
+2021-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.522,2021,6
+2021-06-30,Marketable,Federal Financing Bank,2.598,2021,6
+2021-06-30,Marketable,Total Marketable,1.472,2021,6
+2021-06-30,Non-marketable,Domestic Series,7.577,2021,6
+2021-06-30,Non-marketable,Special Purpose Vehicle,0.03,2021,6
+2021-06-30,Non-marketable,Foreign Series,7.312,2021,6
+2021-06-30,Non-marketable,State and Local Government Series,0.809,2021,6
+2021-06-30,Non-marketable,United States Savings Securities,2.504,2021,6
+2021-06-30,Non-marketable,United States Savings Inflation Securities,3.973,2021,6
+2021-06-30,Non-marketable,Government Account Series,2.105,2021,6
+2021-06-30,Non-marketable,Government Account Series Inflation Securities,1.106,2021,6
+2021-06-30,Non-marketable,Total Non-marketable,2.075,2021,6
+2021-06-30,Interest-bearing Debt,Total Interest-bearing Debt,1.609,2021,6
+2021-06-30,Marketable,Treasury Floating Rate Notes (FRN),0.155,2021,6
+2021-05-31,Marketable,Treasury Bills,0.049,2021,5
+2021-05-31,Marketable,Treasury Notes,1.562,2021,5
+2021-05-31,Marketable,Treasury Bonds,3.236,2021,5
+2021-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.546,2021,5
+2021-05-31,Marketable,Federal Financing Bank,2.644,2021,5
+2021-05-31,Marketable,Treasury Floating Rate Notes (FRN),0.129,2021,5
+2021-05-31,Marketable,Total Marketable,1.485,2021,5
+2021-05-31,Non-marketable,Domestic Series,7.577,2021,5
+2021-05-31,Non-marketable,Special Purpose Vehicle,0.0,2021,5
+2021-05-31,Non-marketable,Foreign Series,7.312,2021,5
+2021-05-31,Non-marketable,State and Local Government Series,0.817,2021,5
+2021-05-31,Non-marketable,United States Savings Securities,2.497,2021,5
+2021-05-31,Non-marketable,United States Savings Inflation Securities,3.694,2021,5
+2021-05-31,Non-marketable,Government Account Series,2.23,2021,5
+2021-05-31,Non-marketable,Government Account Series Inflation Securities,1.106,2021,5
+2021-05-31,Non-marketable,Total Non-marketable,2.191,2021,5
+2021-05-31,Interest-bearing Debt,Total Interest-bearing Debt,1.647,2021,5
+2021-04-30,Marketable,Treasury Notes,1.585,2021,4
+2021-04-30,Marketable,Treasury Bonds,3.264,2021,4
+2021-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.558,2021,4
+2021-04-30,Marketable,Federal Financing Bank,2.644,2021,4
+2021-04-30,Marketable,Total Marketable,1.491,2021,4
+2021-04-30,Non-marketable,Domestic Series,7.577,2021,4
+2021-04-30,Non-marketable,Special Purpose Vehicle,0.01,2021,4
+2021-04-30,Non-marketable,Foreign Series,7.312,2021,4
+2021-04-30,Non-marketable,State and Local Government Series,0.839,2021,4
+2021-04-30,Non-marketable,United States Savings Securities,2.493,2021,4
+2021-04-30,Non-marketable,United States Savings Inflation Securities,3.425,2021,4
+2021-04-30,Non-marketable,Government Account Series,2.246,2021,4
+2021-04-30,Marketable,Treasury Floating Rate Notes (FRN),0.138,2021,4
+2021-04-30,Non-marketable,Government Account Series Inflation Securities,1.106,2021,4
+2021-04-30,Non-marketable,Total Non-marketable,2.207,2021,4
+2021-04-30,Interest-bearing Debt,Total Interest-bearing Debt,1.653,2021,4
+2021-04-30,Marketable,Treasury Bills,0.06,2021,4
+2021-03-31,Marketable,Treasury Notes,1.613,2021,3
+2021-03-31,Marketable,Treasury Bonds,3.282,2021,3
+2021-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.569,2021,3
+2021-03-31,Marketable,Federal Financing Bank,2.644,2021,3
+2021-03-31,Marketable,Total Marketable,1.499,2021,3
+2021-03-31,Non-marketable,Domestic Series,7.577,2021,3
+2021-03-31,Non-marketable,Special Purpose Vehicle,0.01,2021,3
+2021-03-31,Non-marketable,Foreign Series,7.312,2021,3
+2021-03-31,Non-marketable,State and Local Government Series,0.871,2021,3
+2021-03-31,Non-marketable,United States Savings Securities,2.548,2021,3
+2021-03-31,Non-marketable,United States Savings Inflation Securities,3.269,2021,3
+2021-03-31,Non-marketable,Government Account Series,2.221,2021,3
+2021-03-31,Non-marketable,Government Account Series Inflation Securities,1.105,2021,3
+2021-03-31,Non-marketable,Total Non-marketable,2.185,2021,3
+2021-03-31,Marketable,Treasury Floating Rate Notes (FRN),0.141,2021,3
+2021-03-31,Interest-bearing Debt,Total Interest-bearing Debt,1.656,2021,3
+2021-03-31,Marketable,Treasury Bills,0.076,2021,3
+2021-02-28,Marketable,Treasury Bills,0.09,2021,2
+2021-02-28,Marketable,Treasury Notes,1.661,2021,2
+2021-02-28,Marketable,Treasury Bonds,3.315,2021,2
+2021-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.581,2021,2
+2021-02-28,Marketable,Federal Financing Bank,2.644,2021,2
+2021-02-28,Marketable,Total Marketable,1.512,2021,2
+2021-02-28,Non-marketable,Domestic Series,7.577,2021,2
+2021-02-28,Non-marketable,Special Purpose Vehicle,0.01,2021,2
+2021-02-28,Non-marketable,Foreign Series,7.312,2021,2
+2021-02-28,Non-marketable,State and Local Government Series,0.915,2021,2
+2021-02-28,Non-marketable,United States Savings Securities,2.598,2021,2
+2021-02-28,Non-marketable,United States Savings Inflation Securities,3.19,2021,2
+2021-02-28,Non-marketable,Government Account Series,2.204,2021,2
+2021-02-28,Non-marketable,Government Account Series Inflation Securities,1.105,2021,2
+2021-02-28,Non-marketable,Total Non-marketable,2.171,2021,2
+2021-02-28,Interest-bearing Debt,Total Interest-bearing Debt,1.664,2021,2
+2021-02-28,Marketable,Treasury Floating Rate Notes (FRN),0.173,2021,2
+2021-01-31,Marketable,Treasury Bills,0.109,2021,1
+2021-01-31,Marketable,Treasury Notes,1.713,2021,1
+2021-01-31,Marketable,Treasury Bonds,3.364,2021,1
+2021-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.585,2021,1
+2021-01-31,Marketable,Federal Financing Bank,2.644,2021,1
+2021-01-31,Marketable,Total Marketable,1.541,2021,1
+2021-01-31,Non-marketable,Domestic Series,7.577,2021,1
+2021-01-31,Non-marketable,Special Purpose Vehicle,0.05,2021,1
+2021-01-31,Non-marketable,Foreign Series,7.312,2021,1
+2021-01-31,Non-marketable,State and Local Government Series,0.95,2021,1
+2021-01-31,Non-marketable,United States Savings Securities,2.646,2021,1
+2021-01-31,Non-marketable,United States Savings Inflation Securities,3.105,2021,1
+2021-01-31,Non-marketable,Government Account Series,2.201,2021,1
+2021-01-31,Non-marketable,Government Account Series Inflation Securities,1.105,2021,1
+2021-01-31,Non-marketable,Total Non-marketable,2.17,2021,1
+2021-01-31,Interest-bearing Debt,Total Interest-bearing Debt,1.687,2021,1
+2021-01-31,Marketable,Treasury Floating Rate Notes (FRN),0.229,2021,1
+2020-12-31,Marketable,Treasury Bills,0.121,2020,12
+2020-12-31,Marketable,Treasury Notes,1.728,2020,12
+2020-12-31,Marketable,Treasury Bonds,3.377,2020,12
+2020-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.613,2020,12
+2020-12-31,Marketable,Federal Financing Bank,2.644,2020,12
+2020-12-31,Marketable,Total Marketable,1.552,2020,12
+2020-12-31,Non-marketable,Domestic Series,7.848,2020,12
+2020-12-31,Non-marketable,Special Purpose Vehicle,0.06,2020,12
+2020-12-31,Non-marketable,Foreign Series,7.312,2020,12
+2020-12-31,Non-marketable,State and Local Government Series,0.965,2020,12
+2020-12-31,Non-marketable,United States Savings Securities,2.703,2020,12
+2020-12-31,Non-marketable,United States Savings Inflation Securities,2.985,2020,12
+2020-12-31,Non-marketable,Government Account Series,2.21,2020,12
+2020-12-31,Non-marketable,Government Account Series Inflation Securities,1.105,2020,12
+2020-12-31,Non-marketable,Total Non-marketable,2.165,2020,12
+2020-12-31,Interest-bearing Debt,Total Interest-bearing Debt,1.695,2020,12
+2020-12-31,Marketable,Treasury Floating Rate Notes (FRN),0.22,2020,12
+2020-11-30,Marketable,Treasury Bills,0.146,2020,11
+2020-11-30,Marketable,Treasury Notes,1.769,2020,11
+2020-11-30,Marketable,Treasury Bonds,3.411,2020,11
+2020-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.639,2020,11
+2020-11-30,Marketable,Federal Financing Bank,2.644,2020,11
+2020-11-30,Marketable,Total Marketable,1.583,2020,11
+2020-11-30,Non-marketable,Domestic Series,7.848,2020,11
+2020-11-30,Non-marketable,Special Purpose Vehicle,0.06,2020,11
+2020-11-30,Non-marketable,Foreign Series,7.312,2020,11
+2020-11-30,Non-marketable,State and Local Government Series,0.988,2020,11
+2020-11-30,Non-marketable,United States Savings Securities,2.765,2020,11
+2020-11-30,Non-marketable,United States Savings Inflation Securities,2.892,2020,11
+2020-11-30,Non-marketable,Government Account Series,2.224,2020,11
+2020-11-30,Non-marketable,Government Account Series Inflation Securities,1.105,2020,11
+2020-11-30,Non-marketable,Total Non-marketable,2.179,2020,11
+2020-11-30,Interest-bearing Debt,Total Interest-bearing Debt,1.723,2020,11
+2020-11-30,Marketable,Treasury Floating Rate Notes (FRN),0.239,2020,11
+2020-10-31,Marketable,Treasury Notes,1.844,2020,10
+2020-10-31,Marketable,Treasury Bonds,3.474,2020,10
+2020-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.653,2020,10
+2020-10-31,Marketable,Federal Financing Bank,2.644,2020,10
+2020-10-31,Marketable,Total Marketable,1.625,2020,10
+2020-10-31,Non-marketable,Domestic Series,7.848,2020,10
+2020-10-31,Non-marketable,Special Purpose Vehicle,0.07,2020,10
+2020-10-31,Non-marketable,Foreign Series,7.312,2020,10
+2020-10-31,Non-marketable,State and Local Government Series,1.028,2020,10
+2020-10-31,Non-marketable,United States Savings Securities,2.816,2020,10
+2020-10-31,Non-marketable,United States Savings Inflation Securities,2.803,2020,10
+2020-10-31,Non-marketable,Government Account Series,2.243,2020,10
+2020-10-31,Non-marketable,Government Account Series Inflation Securities,1.105,2020,10
+2020-10-31,Non-marketable,Total Non-marketable,2.199,2020,10
+2020-10-31,Interest-bearing Debt,Total Interest-bearing Debt,1.761,2020,10
+2020-10-31,Marketable,Treasury Floating Rate Notes (FRN),0.261,2020,10
+2020-10-31,Marketable,Treasury Bills,0.161,2020,10
+2020-09-30,Marketable,Treasury Bills,0.179,2020,9
+2020-09-30,Marketable,Treasury Notes,1.858,2020,9
+2020-09-30,Marketable,Treasury Bonds,3.49,2020,9
+2020-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.677,2020,9
+2020-09-30,Marketable,Federal Financing Bank,2.644,2020,9
+2020-09-30,Marketable,Total Marketable,1.635,2020,9
+2020-09-30,Non-marketable,Domestic Series,8.044,2020,9
+2020-09-30,Non-marketable,Special Purpose Vehicle,0.07,2020,9
+2020-09-30,Non-marketable,Foreign Series,7.312,2020,9
+2020-09-30,Non-marketable,State and Local Government Series,1.151,2020,9
+2020-09-30,Non-marketable,United States Savings Securities,2.847,2020,9
+2020-09-30,Non-marketable,United States Savings Inflation Securities,3.041,2020,9
+2020-09-30,Non-marketable,Government Account Series,2.256,2020,9
+2020-09-30,Non-marketable,Government Account Series Inflation Securities,1.257,2020,9
+2020-09-30,Non-marketable,Total Non-marketable,2.221,2020,9
+2020-09-30,Interest-bearing Debt,Total Interest-bearing Debt,1.772,2020,9
+2020-09-30,Marketable,Treasury Floating Rate Notes (FRN),0.261,2020,9
+2020-08-31,Marketable,Treasury Bills,0.207,2020,8
+2020-08-31,Marketable,Treasury Notes,1.898,2020,8
+2020-08-31,Marketable,Treasury Bonds,3.529,2020,8
+2020-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.693,2020,8
+2020-08-31,Marketable,Federal Financing Bank,2.644,2020,8
+2020-08-31,Marketable,Total Marketable,1.661,2020,8
+2020-08-31,Non-marketable,Domestic Series,8.044,2020,8
+2020-08-31,Non-marketable,Special Purpose Vehicle,0.07,2020,8
+2020-08-31,Non-marketable,Foreign Series,7.312,2020,8
+2020-08-31,Non-marketable,State and Local Government Series,1.29,2020,8
+2020-08-31,Non-marketable,United States Savings Securities,2.875,2020,8
+2020-08-31,Non-marketable,United States Savings Inflation Securities,3.163,2020,8
+2020-08-31,Non-marketable,Government Account Series,2.261,2020,8
+2020-08-31,Non-marketable,Government Account Series Inflation Securities,1.257,2020,8
+2020-08-31,Non-marketable,Total Non-marketable,2.231,2020,8
+2020-08-31,Interest-bearing Debt,Total Interest-bearing Debt,1.795,2020,8
+2020-08-31,Marketable,Treasury Floating Rate Notes (FRN),0.261,2020,8
+2020-07-31,Marketable,Treasury Bills,0.266,2020,7
+2020-07-31,Marketable,Treasury Notes,1.948,2020,7
+2020-07-31,Marketable,Treasury Bonds,3.622,2020,7
+2020-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.699,2020,7
+2020-07-31,Marketable,Federal Financing Bank,2.644,2020,7
+2020-07-31,Marketable,Total Marketable,1.714,2020,7
+2020-07-31,Non-marketable,Domestic Series,8.044,2020,7
+2020-07-31,Non-marketable,Special Purpose Vehicle,0.07,2020,7
+2020-07-31,Non-marketable,Foreign Series,7.312,2020,7
+2020-07-31,Non-marketable,State and Local Government Series,1.388,2020,7
+2020-07-31,Non-marketable,United States Savings Securities,2.901,2020,7
+2020-07-31,Non-marketable,United States Savings Inflation Securities,3.295,2020,7
+2020-07-31,Non-marketable,Government Account Series,2.288,2020,7
+2020-07-31,Non-marketable,Government Account Series Inflation Securities,1.257,2020,7
+2020-07-31,Non-marketable,Total Non-marketable,2.259,2020,7
+2020-07-31,Interest-bearing Debt,Total Interest-bearing Debt,1.842,2020,7
+2020-07-31,Marketable,Treasury Floating Rate Notes (FRN),0.266,2020,7
+2020-06-30,Marketable,Treasury Bills,0.328,2020,6
+2020-06-30,Marketable,Treasury Notes,1.987,2020,6
+2020-06-30,Marketable,Treasury Bonds,3.66,2020,6
+2020-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.723,2020,6
+2020-06-30,Marketable,Federal Financing Bank,2.644,2020,6
+2020-06-30,Marketable,Total Marketable,1.753,2020,6
+2020-06-30,Non-marketable,Domestic Series,8.043,2020,6
+2020-06-30,Non-marketable,Special Purpose Vehicle,0.11,2020,6
+2020-06-30,Non-marketable,Foreign Series,7.312,2020,6
+2020-06-30,Non-marketable,State and Local Government Series,1.51,2020,6
+2020-06-30,Non-marketable,United States Savings Securities,2.932,2020,6
+2020-06-30,Non-marketable,United States Savings Inflation Securities,3.482,2020,6
+2020-06-30,Non-marketable,Government Account Series,2.284,2020,6
+2020-06-30,Non-marketable,Government Account Series Inflation Securities,1.257,2020,6
+2020-06-30,Non-marketable,Total Non-marketable,2.264,2020,6
+2020-06-30,Interest-bearing Debt,Total Interest-bearing Debt,1.875,2020,6
+2020-06-30,Marketable,Treasury Floating Rate Notes (FRN),0.304,2020,6
+2020-05-31,Non-marketable,United States Savings Securities,2.967,2020,5
+2020-05-31,Marketable,Treasury Bills,0.403,2020,5
+2020-05-31,Marketable,Treasury Notes,2.045,2020,5
+2020-05-31,Marketable,Treasury Bonds,3.716,2020,5
+2020-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.741,2020,5
+2020-05-31,Marketable,Federal Financing Bank,2.685,2020,5
+2020-05-31,Marketable,Total Marketable,1.843,2020,5
+2020-05-31,Non-marketable,Domestic Series,8.043,2020,5
+2020-05-31,Non-marketable,Special Purpose Vehicle,0.09,2020,5
+2020-05-31,Non-marketable,Foreign Series,7.312,2020,5
+2020-05-31,Non-marketable,State and Local Government Series,1.63,2020,5
+2020-05-31,Marketable,Treasury Floating Rate Notes (FRN),0.287,2020,5
+2020-05-31,Non-marketable,United States Savings Inflation Securities,3.626,2020,5
+2020-05-31,Non-marketable,Government Account Series,2.421,2020,5
+2020-05-31,Non-marketable,Government Account Series Inflation Securities,1.257,2020,5
+2020-05-31,Non-marketable,Total Non-marketable,2.413,2020,5
+2020-05-31,Interest-bearing Debt,Total Interest-bearing Debt,1.983,2020,5
+2020-04-30,Interest-bearing Debt,Total Interest-bearing Debt,2.087,2020,4
+2020-04-30,Marketable,Treasury Bills,0.596,2020,4
+2020-04-30,Marketable,Treasury Notes,2.069,2020,4
+2020-04-30,Marketable,Treasury Bonds,3.764,2020,4
+2020-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.751,2020,4
+2020-04-30,Marketable,Total Marketable,1.964,2020,4
+2020-04-30,Non-marketable,Domestic Series,8.043,2020,4
+2020-04-30,Non-marketable,Foreign Series,7.312,2020,4
+2020-04-30,Non-marketable,State and Local Government Series,1.722,2020,4
+2020-04-30,Non-marketable,United States Savings Securities,3.0,2020,4
+2020-04-30,Marketable,Treasury Floating Rate Notes (FRN),0.285,2020,4
+2020-04-30,Non-marketable,United States Savings Inflation Securities,3.764,2020,4
+2020-04-30,Non-marketable,Government Account Series,2.439,2020,4
+2020-04-30,Non-marketable,Government Account Series Inflation Securities,1.292,2020,4
+2020-04-30,Non-marketable,Total Non-marketable,2.456,2020,4
+2020-04-30,Marketable,Federal Financing Bank,2.685,2020,4
+2020-03-31,Marketable,Treasury Bills,1.216,2020,3
+2020-03-31,Marketable,Treasury Notes,2.097,2020,3
+2020-03-31,Marketable,Treasury Bonds,3.784,2020,3
+2020-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.741,2020,3
+2020-03-31,Marketable,Federal Financing Bank,2.685,2020,3
+2020-03-31,Marketable,Total Marketable,2.213,2020,3
+2020-03-31,Non-marketable,Domestic Series,8.043,2020,3
+2020-03-31,Non-marketable,Foreign Series,7.312,2020,3
+2020-03-31,Non-marketable,State and Local Government Series,1.803,2020,3
+2020-03-31,Non-marketable,United States Savings Securities,3.042,2020,3
+2020-03-31,Non-marketable,United States Savings Inflation Securities,3.611,2020,3
+2020-03-31,Non-marketable,Government Account Series,2.484,2020,3
+2020-03-31,Non-marketable,Government Account Series Inflation Securities,1.298,2020,3
+2020-03-31,Non-marketable,Total Non-marketable,2.501,2020,3
+2020-03-31,Interest-bearing Debt,Total Interest-bearing Debt,2.291,2020,3
+2020-03-31,Marketable,Treasury Floating Rate Notes (FRN),0.148,2020,3
+2020-02-29,Interest-bearing Debt,Total Interest-bearing Debt,2.394,2020,2
+2020-02-29,Marketable,Treasury Bills,1.643,2020,2
+2020-02-29,Marketable,Treasury Notes,2.133,2020,2
+2020-02-29,Marketable,Treasury Bonds,3.803,2020,2
+2020-02-29,Marketable,Treasury Inflation-Protected Securities (TIPS),0.742,2020,2
+2020-02-29,Marketable,Federal Financing Bank,2.685,2020,2
+2020-02-29,Marketable,Total Marketable,2.32,2020,2
+2020-02-29,Non-marketable,Domestic Series,8.043,2020,2
+2020-02-29,Non-marketable,Foreign Series,7.312,2020,2
+2020-02-29,Non-marketable,State and Local Government Series,1.89,2020,2
+2020-02-29,Non-marketable,United States Savings Securities,3.081,2020,2
+2020-02-29,Non-marketable,United States Savings Inflation Securities,3.532,2020,2
+2020-02-29,Marketable,Treasury Floating Rate Notes (FRN),1.65,2020,2
+2020-02-29,Non-marketable,Government Account Series,2.576,2020,2
+2020-02-29,Non-marketable,Government Account Series Inflation Securities,1.298,2020,2
+2020-02-29,Non-marketable,Total Non-marketable,2.593,2020,2
+2020-01-31,Marketable,Treasury Bills,1.683,2020,1
+2020-01-31,Marketable,Treasury Notes,2.144,2020,1
+2020-01-31,Marketable,Treasury Bonds,3.841,2020,1
+2020-01-31,Marketable,Federal Financing Bank,2.685,2020,1
+2020-01-31,Marketable,Total Marketable,2.344,2020,1
+2020-01-31,Non-marketable,Domestic Series,8.043,2020,1
+2020-01-31,Non-marketable,Foreign Series,7.312,2020,1
+2020-01-31,Non-marketable,State and Local Government Series,1.92,2020,1
+2020-01-31,Non-marketable,United States Savings Securities,3.118,2020,1
+2020-01-31,Marketable,Treasury Floating Rate Notes (FRN),1.674,2020,1
+2020-01-31,Non-marketable,United States Savings Inflation Securities,3.446,2020,1
+2020-01-31,Non-marketable,Government Account Series,2.597,2020,1
+2020-01-31,Non-marketable,Government Account Series Inflation Securities,1.298,2020,1
+2020-01-31,Non-marketable,Total Non-marketable,2.614,2020,1
+2020-01-31,Interest-bearing Debt,Total Interest-bearing Debt,2.418,2020,1
+2020-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.744,2020,1
+2019-12-31,Interest-bearing Debt,Total Interest-bearing Debt,2.429,2019,12
+2019-12-31,Marketable,Treasury Bills,1.761,2019,12
+2019-12-31,Marketable,Treasury Notes,2.148,2019,12
+2019-12-31,Marketable,Treasury Bonds,3.852,2019,12
+2019-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.764,2019,12
+2019-12-31,Marketable,Federal Financing Bank,2.685,2019,12
+2019-12-31,Marketable,Total Marketable,2.36,2019,12
+2019-12-31,Non-marketable,Domestic Series,8.042,2019,12
+2019-12-31,Non-marketable,Foreign Series,7.312,2019,12
+2019-12-31,Marketable,Treasury Floating Rate Notes (FRN),1.67,2019,12
+2019-12-31,Non-marketable,State and Local Government Series,1.908,2019,12
+2019-12-31,Non-marketable,United States Savings Securities,3.163,2019,12
+2019-12-31,Non-marketable,United States Savings Inflation Securities,3.324,2019,12
+2019-12-31,Non-marketable,Government Account Series,2.594,2019,12
+2019-12-31,Non-marketable,Government Account Series Inflation Securities,1.274,2019,12
+2019-12-31,Non-marketable,Total Non-marketable,2.611,2019,12
+2019-11-30,Interest-bearing Debt,Total Interest-bearing Debt,2.444,2019,11
+2019-11-30,Marketable,Treasury Bills,1.84,2019,11
+2019-11-30,Marketable,Treasury Notes,2.156,2019,11
+2019-11-30,Marketable,Treasury Bonds,3.863,2019,11
+2019-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.772,2019,11
+2019-11-30,Marketable,Federal Financing Bank,2.685,2019,11
+2019-11-30,Marketable,Total Marketable,2.378,2019,11
+2019-11-30,Non-marketable,Domestic Series,8.042,2019,11
+2019-11-30,Non-marketable,Foreign Series,7.312,2019,11
+2019-11-30,Non-marketable,State and Local Government Series,1.964,2019,11
+2019-11-30,Non-marketable,United States Savings Securities,3.213,2019,11
+2019-11-30,Non-marketable,United States Savings Inflation Securities,3.23,2019,11
+2019-11-30,Non-marketable,Government Account Series,2.6,2019,11
+2019-11-30,Non-marketable,Government Account Series Inflation Securities,1.275,2019,11
+2019-11-30,Non-marketable,Total Non-marketable,2.62,2019,11
+2019-11-30,Marketable,Treasury Floating Rate Notes (FRN),1.684,2019,11
+2019-10-31,Non-marketable,State and Local Government Series,2.014,2019,10
+2019-10-31,Non-marketable,United States Savings Inflation Securities,3.139,2019,10
+2019-10-31,Non-marketable,Government Account Series,2.598,2019,10
+2019-10-31,Non-marketable,Government Account Series Inflation Securities,1.276,2019,10
+2019-10-31,Non-marketable,Total Non-marketable,2.62,2019,10
+2019-10-31,Interest-bearing Debt,Total Interest-bearing Debt,2.464,2019,10
+2019-10-31,Marketable,Treasury Bills,1.975,2019,10
+2019-10-31,Marketable,Treasury Notes,2.161,2019,10
+2019-10-31,Marketable,Treasury Bonds,3.88,2019,10
+2019-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.777,2019,10
+2019-10-31,Marketable,Federal Financing Bank,2.685,2019,10
+2019-10-31,Marketable,Total Marketable,2.404,2019,10
+2019-10-31,Non-marketable,Domestic Series,8.042,2019,10
+2019-10-31,Non-marketable,Foreign Series,7.312,2019,10
+2019-10-31,Marketable,Treasury Floating Rate Notes (FRN),1.75,2019,10
+2019-10-31,Non-marketable,United States Savings Securities,3.254,2019,10
+2019-09-30,Interest-bearing Debt,Total Interest-bearing Debt,2.492,2019,9
+2019-09-30,Marketable,Treasury Bills,2.136,2019,9
+2019-09-30,Marketable,Treasury Notes,2.163,2019,9
+2019-09-30,Marketable,Treasury Bonds,3.892,2019,9
+2019-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.786,2019,9
+2019-09-30,Marketable,Federal Financing Bank,2.685,2019,9
+2019-09-30,Marketable,Total Marketable,2.436,2019,9
+2019-09-30,Non-marketable,Domestic Series,7.954,2019,9
+2019-09-30,Non-marketable,Foreign Series,7.312,2019,9
+2019-09-30,Non-marketable,State and Local Government Series,2.087,2019,9
+2019-09-30,Non-marketable,United States Savings Securities,3.27,2019,9
+2019-09-30,Non-marketable,United States Savings Inflation Securities,3.366,2019,9
+2019-09-30,Non-marketable,Government Account Series,2.611,2019,9
+2019-09-30,Non-marketable,Government Account Series Inflation Securities,1.336,2019,9
+2019-09-30,Non-marketable,Total Non-marketable,2.639,2019,9
+2019-09-30,Marketable,Treasury Floating Rate Notes (FRN),2.008,2019,9
+2019-08-31,Marketable,Treasury Bills,2.226,2019,8
+2019-08-31,Marketable,Treasury Notes,2.173,2019,8
+2019-08-31,Marketable,Treasury Bonds,3.903,2019,8
+2019-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.792,2019,8
+2019-08-31,Marketable,Federal Financing Bank,2.685,2019,8
+2019-08-31,Marketable,Total Marketable,2.463,2019,8
+2019-08-31,Non-marketable,Domestic Series,7.954,2019,8
+2019-08-31,Non-marketable,Foreign Series,7.312,2019,8
+2019-08-31,Non-marketable,State and Local Government Series,2.143,2019,8
+2019-08-31,Non-marketable,United States Savings Securities,3.283,2019,8
+2019-08-31,Non-marketable,United States Savings Inflation Securities,3.482,2019,8
+2019-08-31,Non-marketable,Government Account Series,2.66,2019,8
+2019-08-31,Non-marketable,Government Account Series Inflation Securities,1.338,2019,8
+2019-08-31,Non-marketable,Total Non-marketable,2.688,2019,8
+2019-08-31,Interest-bearing Debt,Total Interest-bearing Debt,2.525,2019,8
+2019-08-31,Marketable,Treasury Floating Rate Notes (FRN),2.044,2019,8
+2019-07-31,Marketable,Treasury Bills,2.341,2019,7
+2019-07-31,Marketable,Treasury Notes,2.178,2019,7
+2019-07-31,Marketable,Treasury Bonds,3.959,2019,7
+2019-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.794,2019,7
+2019-07-31,Marketable,Federal Financing Bank,2.685,2019,7
+2019-07-31,Marketable,Total Marketable,2.492,2019,7
+2019-07-31,Non-marketable,Domestic Series,7.954,2019,7
+2019-07-31,Non-marketable,Foreign Series,7.312,2019,7
+2019-07-31,Non-marketable,State and Local Government Series,2.11,2019,7
+2019-07-31,Non-marketable,United States Savings Securities,3.297,2019,7
+2019-07-31,Non-marketable,United States Savings Inflation Securities,3.608,2019,7
+2019-07-31,Non-marketable,Government Account Series,2.695,2019,7
+2019-07-31,Non-marketable,Government Account Series Inflation Securities,1.34,2019,7
+2019-07-31,Interest-bearing Debt,Total Interest-bearing Debt,2.554,2019,7
+2019-07-31,Marketable,Treasury Floating Rate Notes (FRN),2.128,2019,7
+2019-07-31,Non-marketable,Total Non-marketable,2.724,2019,7
+2019-06-30,Interest-bearing Debt,Total Interest-bearing Debt,2.567,2019,6
+2019-06-30,Marketable,Treasury Bills,2.417,2019,6
+2019-06-30,Marketable,Treasury Notes,2.177,2019,6
+2019-06-30,Marketable,Treasury Bonds,3.969,2019,6
+2019-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.811,2019,6
+2019-06-30,Marketable,Federal Financing Bank,2.685,2019,6
+2019-06-30,Marketable,Total Marketable,2.507,2019,6
+2019-06-30,Marketable,Treasury Floating Rate Notes (FRN),2.136,2019,6
+2019-06-30,Non-marketable,Domestic Series,7.954,2019,6
+2019-06-30,Non-marketable,Foreign Series,7.312,2019,6
+2019-06-30,Non-marketable,State and Local Government Series,2.069,2019,6
+2019-06-30,Non-marketable,United States Savings Securities,3.313,2019,6
+2019-06-30,Non-marketable,United States Savings Inflation Securities,3.787,2019,6
+2019-06-30,Non-marketable,Government Account Series,2.703,2019,6
+2019-06-30,Non-marketable,Government Account Series Inflation Securities,1.341,2019,6
+2019-06-30,Non-marketable,Total Non-marketable,2.73,2019,6
+2019-05-31,Interest-bearing Debt,Total Interest-bearing Debt,2.593,2019,5
+2019-05-31,Marketable,Treasury Notes,2.167,2019,5
+2019-05-31,Marketable,Treasury Bonds,3.979,2019,5
+2019-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.818,2019,5
+2019-05-31,Marketable,Federal Financing Bank,2.86,2019,5
+2019-05-31,Marketable,Total Marketable,2.508,2019,5
+2019-05-31,Non-marketable,Domestic Series,7.954,2019,5
+2019-05-31,Non-marketable,Foreign Series,7.312,2019,5
+2019-05-31,Non-marketable,State and Local Government Series,2.025,2019,5
+2019-05-31,Non-marketable,United States Savings Securities,3.33,2019,5
+2019-05-31,Non-marketable,United States Savings Inflation Securities,3.925,2019,5
+2019-05-31,Non-marketable,Government Account Series,2.801,2019,5
+2019-05-31,Non-marketable,Government Account Series Inflation Securities,1.347,2019,5
+2019-05-31,Non-marketable,Total Non-marketable,2.824,2019,5
+2019-05-31,Marketable,Treasury Floating Rate Notes (FRN),2.407,2019,5
+2019-05-31,Marketable,Treasury Bills,2.474,2019,5
+2019-04-30,Interest-bearing Debt,Total Interest-bearing Debt,2.594,2019,4
+2019-04-30,Marketable,Treasury Bills,2.488,2019,4
+2019-04-30,Marketable,Treasury Notes,2.163,2019,4
+2019-04-30,Marketable,Treasury Bonds,3.991,2019,4
+2019-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.82,2019,4
+2019-04-30,Marketable,Federal Financing Bank,2.86,2019,4
+2019-04-30,Marketable,Total Marketable,2.507,2019,4
+2019-04-30,Non-marketable,Domestic Series,7.954,2019,4
+2019-04-30,Non-marketable,Foreign Series,7.312,2019,4
+2019-04-30,Non-marketable,State and Local Government Series,1.998,2019,4
+2019-04-30,Non-marketable,United States Savings Securities,3.346,2019,4
+2019-04-30,Non-marketable,United States Savings Inflation Securities,4.058,2019,4
+2019-04-30,Non-marketable,Government Account Series,2.803,2019,4
+2019-04-30,Non-marketable,Government Account Series Inflation Securities,1.349,2019,4
+2019-04-30,Non-marketable,Total Non-marketable,2.825,2019,4
+2019-04-30,Marketable,Treasury Floating Rate Notes (FRN),2.468,2019,4
+2019-03-31,Non-marketable,State and Local Government Series,1.986,2019,3
+2019-03-31,Non-marketable,United States Savings Securities,3.331,2019,3
+2019-03-31,Non-marketable,United States Savings Inflation Securities,4.034,2019,3
+2019-03-31,Non-marketable,Government Account Series,2.81,2019,3
+2019-03-31,Non-marketable,Government Account Series Inflation Securities,1.35,2019,3
+2019-03-31,Non-marketable,Total Non-marketable,2.831,2019,3
+2019-03-31,Interest-bearing Debt,Total Interest-bearing Debt,2.59,2019,3
+2019-03-31,Marketable,Treasury Bills,2.49,2019,3
+2019-03-31,Marketable,Treasury Notes,2.148,2019,3
+2019-03-31,Marketable,Treasury Bonds,3.999,2019,3
+2019-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.791,2019,3
+2019-03-31,Marketable,Federal Financing Bank,2.86,2019,3
+2019-03-31,Marketable,Total Marketable,2.501,2019,3
+2019-03-31,Non-marketable,Domestic Series,7.953,2019,3
+2019-03-31,Non-marketable,Foreign Series,7.312,2019,3
+2019-03-31,Marketable,Treasury Floating Rate Notes (FRN),2.474,2019,3
+2019-02-28,Marketable,Treasury Bills,2.467,2019,2
+2019-02-28,Marketable,Treasury Notes,2.137,2019,2
+2019-02-28,Marketable,Treasury Bonds,4.006,2019,2
+2019-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.792,2019,2
+2019-02-28,Marketable,Federal Financing Bank,2.86,2019,2
+2019-02-28,Marketable,Total Marketable,2.488,2019,2
+2019-02-28,Non-marketable,Domestic Series,7.953,2019,2
+2019-02-28,Marketable,Treasury Floating Rate Notes (FRN),2.454,2019,2
+2019-02-28,Non-marketable,Foreign Series,7.312,2019,2
+2019-02-28,Non-marketable,State and Local Government Series,1.948,2019,2
+2019-02-28,Non-marketable,United States Savings Securities,3.319,2019,2
+2019-02-28,Non-marketable,United States Savings Inflation Securities,4.021,2019,2
+2019-02-28,Non-marketable,Government Account Series,2.801,2019,2
+2019-02-28,Non-marketable,Government Account Series Inflation Securities,1.35,2019,2
+2019-02-28,Non-marketable,Total Non-marketable,2.82,2019,2
+2019-02-28,Interest-bearing Debt,Total Interest-bearing Debt,2.581,2019,2
+2019-01-31,Marketable,Treasury Bonds,4.047,2019,1
+2019-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.791,2019,1
+2019-01-31,Marketable,Federal Financing Bank,2.86,2019,1
+2019-01-31,Marketable,Total Marketable,2.479,2019,1
+2019-01-31,Non-marketable,Domestic Series,7.953,2019,1
+2019-01-31,Non-marketable,Foreign Series,7.312,2019,1
+2019-01-31,Non-marketable,State and Local Government Series,1.897,2019,1
+2019-01-31,Non-marketable,United States Savings Securities,3.305,2019,1
+2019-01-31,Non-marketable,United States Savings Inflation Securities,4.005,2019,1
+2019-01-31,Non-marketable,Government Account Series,2.795,2019,1
+2019-01-31,Non-marketable,Government Account Series Inflation Securities,1.349,2019,1
+2019-01-31,Non-marketable,Total Non-marketable,2.814,2019,1
+2019-01-31,Interest-bearing Debt,Total Interest-bearing Debt,2.574,2019,1
+2019-01-31,Marketable,Treasury Floating Rate Notes (FRN),2.444,2019,1
+2019-01-31,Marketable,Treasury Bills,2.437,2019,1
+2019-01-31,Marketable,Treasury Notes,2.122,2019,1
+2018-12-31,Interest-bearing Debt,Total Interest-bearing Debt,2.56,2018,12
+2018-12-31,Marketable,Treasury Notes,2.103,2018,12
+2018-12-31,Marketable,Treasury Bonds,4.055,2018,12
+2018-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.804,2018,12
+2018-12-31,Marketable,Federal Financing Bank,2.86,2018,12
+2018-12-31,Marketable,Total Marketable,2.455,2018,12
+2018-12-31,Non-marketable,Domestic Series,7.953,2018,12
+2018-12-31,Non-marketable,Foreign Series,7.312,2018,12
+2018-12-31,Non-marketable,State and Local Government Series,1.879,2018,12
+2018-12-31,Non-marketable,United States Savings Securities,3.291,2018,12
+2018-12-31,Non-marketable,United States Savings Inflation Securities,3.986,2018,12
+2018-12-31,Non-marketable,Government Account Series,2.81,2018,12
+2018-12-31,Non-marketable,Government Account Series Inflation Securities,1.314,2018,12
+2018-12-31,Non-marketable,Total Non-marketable,2.827,2018,12
+2018-12-31,Marketable,Treasury Floating Rate Notes (FRN),2.474,2018,12
+2018-12-31,Marketable,Treasury Bills,2.368,2018,12
+2018-11-30,Interest-bearing Debt,Total Interest-bearing Debt,2.542,2018,11
+2018-11-30,Marketable,Treasury Bills,2.293,2018,11
+2018-11-30,Marketable,Treasury Notes,2.083,2018,11
+2018-11-30,Marketable,Treasury Bonds,4.061,2018,11
+2018-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.801,2018,11
+2018-11-30,Marketable,Federal Financing Bank,2.86,2018,11
+2018-11-30,Marketable,Total Marketable,2.429,2018,11
+2018-11-30,Non-marketable,Domestic Series,7.953,2018,11
+2018-11-30,Non-marketable,Foreign Series,7.312,2018,11
+2018-11-30,Non-marketable,State and Local Government Series,1.837,2018,11
+2018-11-30,Non-marketable,United States Savings Securities,3.274,2018,11
+2018-11-30,Non-marketable,United States Savings Inflation Securities,3.97,2018,11
+2018-11-30,Non-marketable,Government Account Series,2.816,2018,11
+2018-11-30,Non-marketable,Government Account Series Inflation Securities,1.317,2018,11
+2018-11-30,Non-marketable,Total Non-marketable,2.832,2018,11
+2018-11-30,Marketable,Treasury Floating Rate Notes (FRN),2.424,2018,11
+2018-10-31,Interest-bearing Debt,Total Interest-bearing Debt,2.522,2018,10
+2018-10-31,Marketable,Treasury Bills,2.203,2018,10
+2018-10-31,Marketable,Treasury Notes,2.06,2018,10
+2018-10-31,Marketable,Treasury Bonds,4.085,2018,10
+2018-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.798,2018,10
+2018-10-31,Marketable,Federal Financing Bank,2.86,2018,10
+2018-10-31,Marketable,Total Marketable,2.402,2018,10
+2018-10-31,Non-marketable,Domestic Series,7.953,2018,10
+2018-10-31,Non-marketable,Foreign Series,7.312,2018,10
+2018-10-31,Non-marketable,State and Local Government Series,1.803,2018,10
+2018-10-31,Non-marketable,United States Savings Securities,3.239,2018,10
+2018-10-31,Non-marketable,United States Savings Inflation Securities,4.019,2018,10
+2018-10-31,Non-marketable,Government Account Series,2.807,2018,10
+2018-10-31,Non-marketable,Government Account Series Inflation Securities,1.315,2018,10
+2018-10-31,Non-marketable,Total Non-marketable,2.821,2018,10
+2018-10-31,Marketable,Treasury Floating Rate Notes (FRN),2.355,2018,10
+2018-09-30,Marketable,Treasury Bills,2.118,2018,9
+2018-09-30,Marketable,Treasury Notes,2.021,2018,9
+2018-09-30,Marketable,Treasury Bonds,4.09,2018,9
+2018-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.797,2018,9
+2018-09-30,Marketable,Federal Financing Bank,2.86,2018,9
+2018-09-30,Marketable,Total Marketable,2.365,2018,9
+2018-09-30,Non-marketable,Domestic Series,7.953,2018,9
+2018-09-30,Non-marketable,Foreign Series,7.312,2018,9
+2018-09-30,Non-marketable,State and Local Government Series,1.745,2018,9
+2018-09-30,Non-marketable,United States Savings Securities,3.239,2018,9
+2018-09-30,Non-marketable,United States Savings Inflation Securities,4.019,2018,9
+2018-09-30,Non-marketable,Government Account Series,2.798,2018,9
+2018-09-30,Non-marketable,Government Account Series Inflation Securities,1.317,2018,9
+2018-09-30,Non-marketable,Total Non-marketable,2.811,2018,9
+2018-09-30,Interest-bearing Debt,Total Interest-bearing Debt,2.494,2018,9
+2018-09-30,Marketable,Treasury Floating Rate Notes (FRN),2.248,2018,9
+2018-08-31,Non-marketable,Total Non-marketable,2.812,2018,8
+2018-08-31,Interest-bearing Debt,Total Interest-bearing Debt,2.472,2018,8
+2018-08-31,Marketable,Treasury Bills,2.042,2018,8
+2018-08-31,Marketable,Treasury Notes,2.005,2018,8
+2018-08-31,Marketable,Treasury Bonds,4.097,2018,8
+2018-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.796,2018,8
+2018-08-31,Marketable,Federal Financing Bank,2.86,2018,8
+2018-08-31,Marketable,Total Marketable,2.337,2018,8
+2018-08-31,Non-marketable,Domestic Series,7.953,2018,8
+2018-08-31,Non-marketable,Foreign Series,7.312,2018,8
+2018-08-31,Non-marketable,State and Local Government Series,1.717,2018,8
+2018-08-31,Non-marketable,United States Savings Securities,3.219,2018,8
+2018-08-31,Non-marketable,United States Savings Inflation Securities,4.051,2018,8
+2018-08-31,Non-marketable,Government Account Series,2.799,2018,8
+2018-08-31,Non-marketable,Government Account Series Inflation Securities,1.317,2018,8
+2018-08-31,Marketable,Treasury Floating Rate Notes (FRN),2.039,2018,8
+2018-07-31,Interest-bearing Debt,Total Interest-bearing Debt,2.457,2018,7
+2018-07-31,Marketable,Treasury Bills,1.969,2018,7
+2018-07-31,Marketable,Treasury Notes,1.988,2018,7
+2018-07-31,Marketable,Treasury Bonds,4.107,2018,7
+2018-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.797,2018,7
+2018-07-31,Marketable,Federal Financing Bank,2.86,2018,7
+2018-07-31,Marketable,Total Marketable,2.316,2018,7
+2018-07-31,Non-marketable,Domestic Series,7.953,2018,7
+2018-07-31,Non-marketable,State and Local Government Series,1.664,2018,7
+2018-07-31,Non-marketable,United States Savings Securities,3.2,2018,7
+2018-07-31,Non-marketable,United States Savings Inflation Securities,4.085,2018,7
+2018-07-31,Non-marketable,Government Account Series,2.793,2018,7
+2018-07-31,Non-marketable,Government Account Series Inflation Securities,1.317,2018,7
+2018-07-31,Non-marketable,Total Non-marketable,2.804,2018,7
+2018-07-31,Marketable,Treasury Floating Rate Notes (FRN),2.04,2018,7
+2018-07-31,Non-marketable,Foreign Series,7.312,2018,7
+2018-06-30,Interest-bearing Debt,Total Interest-bearing Debt,2.433,2018,6
+2018-06-30,Marketable,Treasury Bills,1.891,2018,6
+2018-06-30,Marketable,Treasury Notes,1.957,2018,6
+2018-06-30,Marketable,Treasury Bonds,4.115,2018,6
+2018-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.813,2018,6
+2018-06-30,Marketable,Federal Financing Bank,2.86,2018,6
+2018-06-30,Marketable,Total Marketable,2.287,2018,6
+2018-06-30,Non-marketable,Domestic Series,7.953,2018,6
+2018-06-30,Non-marketable,Foreign Series,7.312,2018,6
+2018-06-30,Non-marketable,State and Local Government Series,1.616,2018,6
+2018-06-30,Non-marketable,United States Savings Securities,3.178,2018,6
+2018-06-30,Non-marketable,United States Savings Inflation Securities,4.135,2018,6
+2018-06-30,Non-marketable,Government Account Series,2.779,2018,6
+2018-06-30,Non-marketable,Government Account Series Inflation Securities,1.317,2018,6
+2018-06-30,Non-marketable,Total Non-marketable,2.789,2018,6
+2018-06-30,Marketable,Treasury Floating Rate Notes (FRN),1.984,2018,6
+2018-05-31,Marketable,Treasury Bills,1.808,2018,5
+2018-05-31,Marketable,Treasury Notes,1.946,2018,5
+2018-05-31,Marketable,Treasury Bonds,4.122,2018,5
+2018-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.812,2018,5
+2018-05-31,Marketable,Federal Financing Bank,2.966,2018,5
+2018-05-31,Marketable,Total Marketable,2.262,2018,5
+2018-05-31,Non-marketable,Domestic Series,7.953,2018,5
+2018-05-31,Non-marketable,Foreign Series,7.312,2018,5
+2018-05-31,Non-marketable,State and Local Government Series,1.568,2018,5
+2018-05-31,Non-marketable,United States Savings Securities,3.152,2018,5
+2018-05-31,Non-marketable,United States Savings Inflation Securities,4.173,2018,5
+2018-05-31,Non-marketable,Government Account Series,2.804,2018,5
+2018-05-31,Non-marketable,Government Account Series Inflation Securities,1.317,2018,5
+2018-05-31,Non-marketable,Total Non-marketable,2.811,2018,5
+2018-05-31,Interest-bearing Debt,Total Interest-bearing Debt,2.421,2018,5
+2018-05-31,Marketable,Treasury Floating Rate Notes (FRN),1.981,2018,5
+2018-04-30,Interest-bearing Debt,Total Interest-bearing Debt,2.397,2018,4
+2018-04-30,Marketable,Treasury Bills,1.694,2018,4
+2018-04-30,Marketable,Treasury Notes,1.928,2018,4
+2018-04-30,Marketable,Treasury Bonds,4.149,2018,4
+2018-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.811,2018,4
+2018-04-30,Marketable,Federal Financing Bank,2.966,2018,4
+2018-04-30,Marketable,Total Marketable,2.235,2018,4
+2018-04-30,Non-marketable,Domestic Series,7.953,2018,4
+2018-04-30,Non-marketable,Foreign Series,7.312,2018,4
+2018-04-30,Non-marketable,State and Local Government Series,1.545,2018,4
+2018-04-30,Non-marketable,United States Savings Securities,3.131,2018,4
+2018-04-30,Marketable,Treasury Floating Rate Notes (FRN),1.919,2018,4
+2018-04-30,Non-marketable,Government Account Series Inflation Securities,1.317,2018,4
+2018-04-30,Non-marketable,Total Non-marketable,2.794,2018,4
+2018-04-30,Non-marketable,United States Savings Inflation Securities,4.211,2018,4
+2018-04-30,Non-marketable,Government Account Series,2.787,2018,4
+2018-03-31,Marketable,Treasury Bills,1.6,2018,3
+2018-03-31,Marketable,Treasury Notes,1.897,2018,3
+2018-03-31,Marketable,Treasury Bonds,4.156,2018,3
+2018-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.754,2018,3
+2018-03-31,Marketable,Treasury Floating Rate Notes (FRN),1.868,2018,3
+2018-03-31,Marketable,Federal Financing Bank,2.966,2018,3
+2018-03-31,Marketable,Total Marketable,2.195,2018,3
+2018-03-31,Non-marketable,Domestic Series,7.952,2018,3
+2018-03-31,Non-marketable,Foreign Series,7.312,2018,3
+2018-03-31,Non-marketable,State and Local Government Series,1.513,2018,3
+2018-03-31,Non-marketable,United States Savings Securities,3.136,2018,3
+2018-03-31,Non-marketable,United States Savings Inflation Securities,4.083,2018,3
+2018-03-31,Non-marketable,Government Account Series,2.788,2018,3
+2018-03-31,Non-marketable,Government Account Series Inflation Securities,1.308,2018,3
+2018-03-31,Non-marketable,Total Non-marketable,2.793,2018,3
+2018-03-31,Interest-bearing Debt,Total Interest-bearing Debt,2.368,2018,3
+2018-02-28,Marketable,Treasury Bills,1.442,2018,2
+2018-02-28,Marketable,Treasury Notes,1.886,2018,2
+2018-02-28,Marketable,Treasury Bonds,4.162,2018,2
+2018-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.754,2018,2
+2018-02-28,Marketable,Federal Financing Bank,2.966,2018,2
+2018-02-28,Marketable,Total Marketable,2.17,2018,2
+2018-02-28,Non-marketable,Domestic Series,7.952,2018,2
+2018-02-28,Non-marketable,Foreign Series,7.312,2018,2
+2018-02-28,Non-marketable,State and Local Government Series,1.487,2018,2
+2018-02-28,Non-marketable,United States Savings Securities,3.14,2018,2
+2018-02-28,Marketable,Treasury Floating Rate Notes (FRN),1.757,2018,2
+2018-02-28,Non-marketable,United States Savings Inflation Securities,4.016,2018,2
+2018-02-28,Non-marketable,Government Account Series,2.771,2018,2
+2018-02-28,Non-marketable,Government Account Series Inflation Securities,1.308,2018,2
+2018-02-28,Non-marketable,Total Non-marketable,2.777,2018,2
+2018-02-28,Interest-bearing Debt,Total Interest-bearing Debt,2.347,2018,2
+2018-01-31,Marketable,Treasury Bills,1.338,2018,1
+2018-01-31,Marketable,Treasury Notes,1.873,2018,1
+2018-01-31,Marketable,Treasury Bonds,4.172,2018,1
+2018-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.752,2018,1
+2018-01-31,Marketable,Federal Financing Bank,2.966,2018,1
+2018-01-31,Marketable,Total Marketable,2.149,2018,1
+2018-01-31,Non-marketable,Domestic Series,7.952,2018,1
+2018-01-31,Non-marketable,Foreign Series,7.312,2018,1
+2018-01-31,Non-marketable,State and Local Government Series,1.464,2018,1
+2018-01-31,Non-marketable,United States Savings Securities,3.144,2018,1
+2018-01-31,Non-marketable,United States Savings Inflation Securities,3.941,2018,1
+2018-01-31,Non-marketable,Government Account Series,2.76,2018,1
+2018-01-31,Non-marketable,Government Account Series Inflation Securities,1.307,2018,1
+2018-01-31,Non-marketable,Total Non-marketable,2.766,2018,1
+2018-01-31,Interest-bearing Debt,Total Interest-bearing Debt,2.326,2018,1
+2018-01-31,Marketable,Treasury Floating Rate Notes (FRN),1.537,2018,1
+2017-12-31,Interest-bearing Debt,Total Interest-bearing Debt,2.309,2017,12
+2017-12-31,Marketable,Treasury Bills,1.248,2017,12
+2017-12-31,Marketable,Treasury Notes,1.854,2017,12
+2017-12-31,Marketable,Treasury Bonds,4.18,2017,12
+2017-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.765,2017,12
+2017-12-31,Marketable,Federal Financing Bank,2.966,2017,12
+2017-12-31,Marketable,Total Marketable,2.126,2017,12
+2017-12-31,Non-marketable,Domestic Series,7.952,2017,12
+2017-12-31,Non-marketable,Foreign Series,7.312,2017,12
+2017-12-31,Non-marketable,State and Local Government Series,1.425,2017,12
+2017-12-31,Non-marketable,United States Savings Securities,3.148,2017,12
+2017-12-31,Non-marketable,United States Savings Inflation Securities,3.839,2017,12
+2017-12-31,Non-marketable,Government Account Series,2.752,2017,12
+2017-12-31,Non-marketable,Total Non-marketable,2.756,2017,12
+2017-12-31,Marketable,Treasury Floating Rate Notes (FRN),1.579,2017,12
+2017-12-31,Non-marketable,Government Account Series Inflation Securities,1.265,2017,12
+2017-11-30,Interest-bearing Debt,Total Interest-bearing Debt,2.293,2017,11
+2017-11-30,Marketable,Treasury Bills,1.165,2017,11
+2017-11-30,Marketable,Treasury Notes,1.847,2017,11
+2017-11-30,Marketable,Treasury Bonds,4.188,2017,11
+2017-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.769,2017,11
+2017-11-30,Marketable,Federal Financing Bank,2.966,2017,11
+2017-11-30,Marketable,Total Marketable,2.105,2017,11
+2017-11-30,Non-marketable,Domestic Series,7.952,2017,11
+2017-11-30,Non-marketable,Foreign Series,7.312,2017,11
+2017-11-30,Non-marketable,State and Local Government Series,1.34,2017,11
+2017-11-30,Non-marketable,United States Savings Securities,3.153,2017,11
+2017-11-30,Non-marketable,United States Savings Inflation Securities,3.759,2017,11
+2017-11-30,Non-marketable,Government Account Series,2.74,2017,11
+2017-11-30,Non-marketable,Government Account Series Inflation Securities,1.266,2017,11
+2017-11-30,Non-marketable,Total Non-marketable,2.745,2017,11
+2017-11-30,Marketable,Treasury Floating Rate Notes (FRN),1.423,2017,11
+2017-10-31,Marketable,Federal Financing Bank,2.966,2017,10
+2017-10-31,Marketable,Total Marketable,2.1,2017,10
+2017-10-31,Non-marketable,Domestic Series,7.952,2017,10
+2017-10-31,Non-marketable,Foreign Series,7.312,2017,10
+2017-10-31,Non-marketable,State and Local Government Series,1.304,2017,10
+2017-10-31,Non-marketable,United States Savings Securities,3.157,2017,10
+2017-10-31,Non-marketable,United States Savings Inflation Securities,3.683,2017,10
+2017-10-31,Non-marketable,Government Account Series,2.727,2017,10
+2017-10-31,Non-marketable,Government Account Series Inflation Securities,1.266,2017,10
+2017-10-31,Non-marketable,Total Non-marketable,2.733,2017,10
+2017-10-31,Interest-bearing Debt,Total Interest-bearing Debt,2.229,2017,10
+2017-10-31,Marketable,Treasury Bills,1.099,2017,10
+2017-10-31,Marketable,Treasury Notes,1.844,2017,10
+2017-10-31,Marketable,Treasury Bonds,4.2,2017,10
+2017-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.772,2017,10
+2017-10-31,Marketable,Treasury Floating Rate Notes (FRN),1.247,2017,10
+2017-09-30,Non-marketable,Government Account Series,2.726,2017,9
+2017-09-30,Non-marketable,Government Account Series Inflation Securities,1.308,2017,9
+2017-09-30,Non-marketable,Total Non-marketable,2.731,2017,9
+2017-09-30,Interest-bearing Debt,Total Interest-bearing Debt,2.284,2017,9
+2017-09-30,Marketable,Treasury Bills,1.071,2017,9
+2017-09-30,Marketable,Treasury Notes,1.832,2017,9
+2017-09-30,Marketable,Treasury Bonds,4.208,2017,9
+2017-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.771,2017,9
+2017-09-30,Marketable,Federal Financing Bank,2.966,2017,9
+2017-09-30,Marketable,Total Marketable,2.094,2017,9
+2017-09-30,Non-marketable,Domestic Series,7.952,2017,9
+2017-09-30,Non-marketable,Foreign Series,7.312,2017,9
+2017-09-30,Non-marketable,State and Local Government Series,1.295,2017,9
+2017-09-30,Non-marketable,United States Savings Securities,3.133,2017,9
+2017-09-30,Non-marketable,United States Savings Inflation Securities,3.872,2017,9
+2017-09-30,Marketable,Treasury Floating Rate Notes (FRN),1.208,2017,9
+2017-08-31,Interest-bearing Debt,Total Interest-bearing Debt,2.282,2017,8
+2017-08-31,Marketable,Treasury Bills,1.035,2017,8
+2017-08-31,Marketable,Treasury Notes,1.822,2017,8
+2017-08-31,Marketable,Treasury Bonds,4.217,2017,8
+2017-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.774,2017,8
+2017-08-31,Marketable,Federal Financing Bank,2.966,2017,8
+2017-08-31,Marketable,Total Marketable,2.084,2017,8
+2017-08-31,Non-marketable,Domestic Series,7.952,2017,8
+2017-08-31,Non-marketable,Foreign Series,7.312,2017,8
+2017-08-31,Non-marketable,State and Local Government Series,1.282,2017,8
+2017-08-31,Non-marketable,United States Savings Securities,3.111,2017,8
+2017-08-31,Non-marketable,United States Savings Inflation Securities,3.971,2017,8
+2017-08-31,Non-marketable,Government Account Series,2.774,2017,8
+2017-08-31,Non-marketable,Government Account Series Inflation Securities,1.308,2017,8
+2017-08-31,Non-marketable,Total Non-marketable,2.776,2017,8
+2017-08-31,Marketable,Treasury Floating Rate Notes (FRN),1.182,2017,8
+2017-07-31,Interest-bearing Debt,Total Interest-bearing Debt,2.279,2017,7
+2017-07-31,Marketable,Treasury Bills,0.972,2017,7
+2017-07-31,Marketable,Treasury Notes,1.822,2017,7
+2017-07-31,Marketable,Treasury Bonds,4.257,2017,7
+2017-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.781,2017,7
+2017-07-31,Marketable,Federal Financing Bank,2.966,2017,7
+2017-07-31,Marketable,Total Marketable,2.08,2017,7
+2017-07-31,Non-marketable,Domestic Series,7.952,2017,7
+2017-07-31,Non-marketable,Foreign Series,7.312,2017,7
+2017-07-31,Non-marketable,State and Local Government Series,1.258,2017,7
+2017-07-31,Non-marketable,United States Savings Securities,3.089,2017,7
+2017-07-31,Non-marketable,United States Savings Inflation Securities,4.074,2017,7
+2017-07-31,Non-marketable,Government Account Series,2.771,2017,7
+2017-07-31,Non-marketable,Government Account Series Inflation Securities,1.308,2017,7
+2017-07-31,Non-marketable,Total Non-marketable,2.772,2017,7
+2017-07-31,Marketable,Treasury Floating Rate Notes (FRN),1.346,2017,7
+2017-06-30,Marketable,Treasury Bills,0.895,2017,6
+2017-06-30,Marketable,Treasury Notes,1.813,2017,6
+2017-06-30,Marketable,Treasury Bonds,4.266,2017,6
+2017-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.808,2017,6
+2017-06-30,Marketable,Federal Financing Bank,2.966,2017,6
+2017-06-30,Marketable,Total Marketable,2.066,2017,6
+2017-06-30,Non-marketable,Domestic Series,7.952,2017,6
+2017-06-30,Non-marketable,Foreign Series,7.312,2017,6
+2017-06-30,Non-marketable,State and Local Government Series,1.219,2017,6
+2017-06-30,Non-marketable,United States Savings Securities,3.063,2017,6
+2017-06-30,Non-marketable,United States Savings Inflation Securities,4.232,2017,6
+2017-06-30,Non-marketable,Government Account Series,2.766,2017,6
+2017-06-30,Non-marketable,Government Account Series Inflation Securities,1.256,2017,6
+2017-06-30,Non-marketable,Total Non-marketable,2.763,2017,6
+2017-06-30,Interest-bearing Debt,Total Interest-bearing Debt,2.268,2017,6
+2017-06-30,Marketable,Treasury Floating Rate Notes (FRN),1.162,2017,6
+2017-05-31,Marketable,Treasury Bills,0.798,2017,5
+2017-05-31,Marketable,Treasury Notes,1.806,2017,5
+2017-05-31,Marketable,Treasury Bonds,4.275,2017,5
+2017-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.807,2017,5
+2017-05-31,Marketable,Federal Financing Bank,3.08,2017,5
+2017-05-31,Marketable,Total Marketable,2.044,2017,5
+2017-05-31,Non-marketable,Domestic Series,7.952,2017,5
+2017-05-31,Non-marketable,Foreign Series,7.312,2017,5
+2017-05-31,Non-marketable,State and Local Government Series,1.173,2017,5
+2017-05-31,Non-marketable,United States Savings Securities,3.052,2017,5
+2017-05-31,Non-marketable,United States Savings Inflation Securities,4.338,2017,5
+2017-05-31,Non-marketable,Government Account Series,2.849,2017,5
+2017-05-31,Non-marketable,Government Account Series Inflation Securities,1.256,2017,5
+2017-05-31,Non-marketable,Total Non-marketable,2.84,2017,5
+2017-05-31,Interest-bearing Debt,Total Interest-bearing Debt,2.276,2017,5
+2017-05-31,Marketable,Treasury Floating Rate Notes (FRN),1.126,2017,5
+2017-04-30,Marketable,Treasury Bills,0.731,2017,4
+2017-04-30,Marketable,Treasury Notes,1.807,2017,4
+2017-04-30,Marketable,Treasury Bonds,4.324,2017,4
+2017-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.811,2017,4
+2017-04-30,Marketable,Federal Financing Bank,3.08,2017,4
+2017-04-30,Marketable,Total Marketable,2.045,2017,4
+2017-04-30,Non-marketable,Domestic Series,7.951,2017,4
+2017-04-30,Non-marketable,Foreign Series,7.312,2017,4
+2017-04-30,Non-marketable,State and Local Government Series,1.154,2017,4
+2017-04-30,Non-marketable,United States Savings Securities,3.024,2017,4
+2017-04-30,Non-marketable,United States Savings Inflation Securities,4.465,2017,4
+2017-04-30,Marketable,Treasury Floating Rate Notes (FRN),0.997,2017,4
+2017-04-30,Non-marketable,Government Account Series,2.844,2017,4
+2017-04-30,Non-marketable,Government Account Series Inflation Securities,1.256,2017,4
+2017-04-30,Non-marketable,Total Non-marketable,2.832,2017,4
+2017-04-30,Interest-bearing Debt,Total Interest-bearing Debt,2.277,2017,4
+2017-03-31,Marketable,Treasury Bills,0.664,2017,3
+2017-03-31,Marketable,Treasury Notes,1.801,2017,3
+2017-03-31,Marketable,Treasury Bonds,4.333,2017,3
+2017-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.74,2017,3
+2017-03-31,Marketable,Federal Financing Bank,3.08,2017,3
+2017-03-31,Marketable,Total Marketable,2.027,2017,3
+2017-03-31,Non-marketable,Domestic Series,7.951,2017,3
+2017-03-31,Non-marketable,Foreign Series,7.312,2017,3
+2017-03-31,Non-marketable,State and Local Government Series,1.137,2017,3
+2017-03-31,Non-marketable,United States Savings Securities,3.033,2017,3
+2017-03-31,Non-marketable,United States Savings Inflation Securities,4.004,2017,3
+2017-03-31,Non-marketable,Government Account Series,2.849,2017,3
+2017-03-31,Non-marketable,Government Account Series Inflation Securities,1.256,2017,3
+2017-03-31,Marketable,Treasury Floating Rate Notes (FRN),0.944,2017,3
+2017-03-31,Non-marketable,Hope Bonds,0.0,2017,3
+2017-03-31,Non-marketable,Total Non-marketable,2.836,2017,3
+2017-03-31,Interest-bearing Debt,Total Interest-bearing Debt,2.264,2017,3
+2017-02-28,Marketable,Treasury Bills,0.571,2017,2
+2017-02-28,Marketable,Treasury Notes,1.795,2017,2
+2017-02-28,Marketable,Treasury Bonds,4.34,2017,2
+2017-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.742,2017,2
+2017-02-28,Marketable,Federal Financing Bank,3.08,2017,2
+2017-02-28,Marketable,Total Marketable,2.009,2017,2
+2017-02-28,Non-marketable,Domestic Series,7.951,2017,2
+2017-02-28,Non-marketable,Foreign Series,7.312,2017,2
+2017-02-28,Non-marketable,State and Local Government Series,1.133,2017,2
+2017-02-28,Non-marketable,United States Savings Securities,3.043,2017,2
+2017-02-28,Non-marketable,United States Savings Inflation Securities,3.576,2017,2
+2017-02-28,Non-marketable,Government Account Series,2.815,2017,2
+2017-02-28,Non-marketable,Government Account Series Inflation Securities,1.256,2017,2
+2017-02-28,Non-marketable,Hope Bonds,0.0,2017,2
+2017-02-28,Non-marketable,Total Non-marketable,2.804,2017,2
+2017-02-28,Marketable,Treasury Floating Rate Notes (FRN),0.682,2017,2
+2017-02-28,Interest-bearing Debt,Total Interest-bearing Debt,2.249,2017,2
+2017-01-31,Marketable,Treasury Bills,0.543,2017,1
+2017-01-31,Marketable,Treasury Notes,1.796,2017,1
+2017-01-31,Marketable,Treasury Bonds,4.352,2017,1
+2017-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.741,2017,1
+2017-01-31,Marketable,Federal Financing Bank,3.08,2017,1
+2017-01-31,Marketable,Total Marketable,2.004,2017,1
+2017-01-31,Non-marketable,Domestic Series,7.951,2017,1
+2017-01-31,Non-marketable,Foreign Series,7.312,2017,1
+2017-01-31,Non-marketable,State and Local Government Series,1.109,2017,1
+2017-01-31,Non-marketable,United States Savings Securities,3.052,2017,1
+2017-01-31,Non-marketable,United States Savings Inflation Securities,3.147,2017,1
+2017-01-31,Non-marketable,Government Account Series,2.812,2017,1
+2017-01-31,Non-marketable,Government Account Series Inflation Securities,1.256,2017,1
+2017-01-31,Non-marketable,Hope Bonds,0.0,2017,1
+2017-01-31,Non-marketable,Total Non-marketable,2.801,2017,1
+2017-01-31,Interest-bearing Debt,Total Interest-bearing Debt,2.244,2017,1
+2017-01-31,Marketable,Treasury Floating Rate Notes (FRN),0.673,2017,1
+2016-12-31,Interest-bearing Debt,Total Interest-bearing Debt,2.232,2016,12
+2016-12-31,Marketable,Treasury Bills,0.504,2016,12
+2016-12-31,Marketable,Treasury Notes,1.788,2016,12
+2016-12-31,Marketable,Treasury Bonds,4.362,2016,12
+2016-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.771,2016,12
+2016-12-31,Marketable,Federal Financing Bank,3.08,2016,12
+2016-12-31,Marketable,Total Marketable,1.986,2016,12
+2016-12-31,Non-marketable,Domestic Series,7.951,2016,12
+2016-12-31,Non-marketable,Foreign Series,7.312,2016,12
+2016-12-31,Non-marketable,State and Local Government Series,1.084,2016,12
+2016-12-31,Non-marketable,United States Savings Securities,3.061,2016,12
+2016-12-31,Non-marketable,United States Savings Inflation Securities,2.678,2016,12
+2016-12-31,Non-marketable,Government Account Series,2.811,2016,12
+2016-12-31,Non-marketable,Government Account Series Inflation Securities,1.255,2016,12
+2016-12-31,Non-marketable,Hope Bonds,0.0,2016,12
+2016-12-31,Non-marketable,Total Non-marketable,2.798,2016,12
+2016-12-31,Marketable,Treasury Floating Rate Notes (FRN),0.652,2016,12
+2016-11-30,Marketable,Treasury Bills,0.442,2016,11
+2016-11-30,Marketable,Treasury Notes,1.782,2016,11
+2016-11-30,Marketable,Treasury Bonds,4.37,2016,11
+2016-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.779,2016,11
+2016-11-30,Marketable,Federal Financing Bank,3.08,2016,11
+2016-11-30,Marketable,Total Marketable,1.964,2016,11
+2016-11-30,Non-marketable,Domestic Series,7.951,2016,11
+2016-11-30,Non-marketable,Foreign Series,7.312,2016,11
+2016-11-30,Non-marketable,State and Local Government Series,1.044,2016,11
+2016-11-30,Non-marketable,United States Savings Securities,3.075,2016,11
+2016-11-30,Non-marketable,United States Savings Inflation Securities,2.26,2016,11
+2016-11-30,Non-marketable,Government Account Series,2.782,2016,11
+2016-11-30,Non-marketable,Government Account Series Inflation Securities,1.255,2016,11
+2016-11-30,Non-marketable,Hope Bonds,0.0,2016,11
+2016-11-30,Non-marketable,Total Non-marketable,2.768,2016,11
+2016-11-30,Marketable,Treasury Floating Rate Notes (FRN),0.607,2016,11
+2016-11-30,Interest-bearing Debt,Total Interest-bearing Debt,2.204,2016,11
+2016-10-31,Marketable,Treasury Bonds,4.417,2016,10
+2016-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.783,2016,10
+2016-10-31,Marketable,Federal Financing Bank,3.08,2016,10
+2016-10-31,Marketable,Total Marketable,1.984,2016,10
+2016-10-31,Non-marketable,Domestic Series,7.951,2016,10
+2016-10-31,Non-marketable,Foreign Series,7.312,2016,10
+2016-10-31,Non-marketable,State and Local Government Series,1.048,2016,10
+2016-10-31,Non-marketable,United States Savings Securities,3.086,2016,10
+2016-10-31,Non-marketable,United States Savings Inflation Securities,1.839,2016,10
+2016-10-31,Non-marketable,Government Account Series,2.765,2016,10
+2016-10-31,Non-marketable,Government Account Series Inflation Securities,1.254,2016,10
+2016-10-31,Non-marketable,Hope Bonds,0.0,2016,10
+2016-10-31,Non-marketable,Total Non-marketable,2.752,2016,10
+2016-10-31,Interest-bearing Debt,Total Interest-bearing Debt,2.216,2016,10
+2016-10-31,Marketable,Treasury Floating Rate Notes (FRN),0.498,2016,10
+2016-10-31,Marketable,Treasury Bills,0.416,2016,10
+2016-10-31,Marketable,Treasury Notes,1.784,2016,10
+2016-09-30,Interest-bearing Debt,Total Interest-bearing Debt,2.232,2016,9
+2016-09-30,Marketable,Treasury Bills,0.4,2016,9
+2016-09-30,Marketable,Treasury Notes,1.785,2016,9
+2016-09-30,Marketable,Treasury Bonds,4.429,2016,9
+2016-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.783,2016,9
+2016-09-30,Marketable,Federal Financing Bank,3.08,2016,9
+2016-09-30,Marketable,Total Marketable,1.996,2016,9
+2016-09-30,Non-marketable,Domestic Series,7.951,2016,9
+2016-09-30,Non-marketable,Foreign Series,7.312,2016,9
+2016-09-30,Non-marketable,State and Local Government Series,1.061,2016,9
+2016-09-30,Non-marketable,United States Savings Securities,3.153,2016,9
+2016-09-30,Non-marketable,United States Savings Inflation Securities,2.081,2016,9
+2016-09-30,Non-marketable,Government Account Series,2.794,2016,9
+2016-09-30,Non-marketable,Government Account Series Inflation Securities,1.286,2016,9
+2016-09-30,Non-marketable,Hope Bonds,0.0,2016,9
+2016-09-30,Non-marketable,Total Non-marketable,2.784,2016,9
+2016-09-30,Marketable,Treasury Floating Rate Notes (FRN),0.398,2016,9
+2016-08-31,Interest-bearing Debt,Total Interest-bearing Debt,2.237,2016,8
+2016-08-31,Marketable,Treasury Bills,0.394,2016,8
+2016-08-31,Marketable,Treasury Notes,1.789,2016,8
+2016-08-31,Marketable,Treasury Bonds,4.441,2016,8
+2016-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.791,2016,8
+2016-08-31,Marketable,Federal Financing Bank,3.08,2016,8
+2016-08-31,Marketable,Total Marketable,1.999,2016,8
+2016-08-31,Non-marketable,Domestic Series,7.951,2016,8
+2016-08-31,Non-marketable,Foreign Series,7.312,2016,8
+2016-08-31,Non-marketable,State and Local Government Series,1.09,2016,8
+2016-08-31,Non-marketable,United States Savings Securities,3.157,2016,8
+2016-08-31,Non-marketable,United States Savings Inflation Securities,2.309,2016,8
+2016-08-31,Non-marketable,Government Account Series,2.796,2016,8
+2016-08-31,Non-marketable,Government Account Series Inflation Securities,1.287,2016,8
+2016-08-31,Non-marketable,Hope Bonds,0.0,2016,8
+2016-08-31,Non-marketable,Total Non-marketable,2.788,2016,8
+2016-08-31,Marketable,Treasury Floating Rate Notes (FRN),0.446,2016,8
+2016-07-31,Interest-bearing Debt,Total Interest-bearing Debt,2.259,2016,7
+2016-07-31,Marketable,Treasury Bills,0.396,2016,7
+2016-07-31,Marketable,Treasury Notes,1.809,2016,7
+2016-07-31,Marketable,Treasury Bonds,4.461,2016,7
+2016-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.803,2016,7
+2016-07-31,Marketable,Federal Financing Bank,3.08,2016,7
+2016-07-31,Marketable,Total Marketable,2.026,2016,7
+2016-07-31,Non-marketable,Domestic Series,7.951,2016,7
+2016-07-31,Non-marketable,Foreign Series,7.312,2016,7
+2016-07-31,Non-marketable,State and Local Government Series,1.084,2016,7
+2016-07-31,Non-marketable,United States Savings Securities,3.16,2016,7
+2016-07-31,Non-marketable,United States Savings Inflation Securities,2.535,2016,7
+2016-07-31,Non-marketable,Government Account Series,2.797,2016,7
+2016-07-31,Non-marketable,Government Account Series Inflation Securities,1.286,2016,7
+2016-07-31,Non-marketable,Hope Bonds,0.0,2016,7
+2016-07-31,Non-marketable,Total Non-marketable,2.789,2016,7
+2016-07-31,Marketable,Treasury Floating Rate Notes (FRN),0.464,2016,7
+2016-06-30,Marketable,Treasury Bills,0.386,2016,6
+2016-06-30,Marketable,Treasury Notes,1.808,2016,6
+2016-06-30,Marketable,Treasury Bonds,4.479,2016,6
+2016-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.845,2016,6
+2016-06-30,Marketable,Federal Financing Bank,3.08,2016,6
+2016-06-30,Marketable,Total Marketable,2.029,2016,6
+2016-06-30,Non-marketable,Domestic Series,7.951,2016,6
+2016-06-30,Non-marketable,Foreign Series,7.312,2016,6
+2016-06-30,Non-marketable,State and Local Government Series,1.114,2016,6
+2016-06-30,Non-marketable,United States Savings Securities,3.164,2016,6
+2016-06-30,Non-marketable,United States Savings Inflation Securities,2.783,2016,6
+2016-06-30,Non-marketable,Government Account Series,2.815,2016,6
+2016-06-30,Non-marketable,Government Account Series Inflation Securities,1.287,2016,6
+2016-06-30,Non-marketable,Hope Bonds,0.0,2016,6
+2016-06-30,Non-marketable,Total Non-marketable,2.807,2016,6
+2016-06-30,Interest-bearing Debt,Total Interest-bearing Debt,2.267,2016,6
+2016-06-30,Marketable,Treasury Floating Rate Notes (FRN),0.403,2016,6
+2016-05-31,Marketable,Total Marketable,2.032,2016,5
+2016-05-31,Non-marketable,Domestic Series,7.95,2016,5
+2016-05-31,Non-marketable,Foreign Series,7.312,2016,5
+2016-05-31,Non-marketable,State and Local Government Series,1.14,2016,5
+2016-05-31,Non-marketable,United States Savings Securities,3.167,2016,5
+2016-05-31,Non-marketable,United States Savings Inflation Securities,3.004,2016,5
+2016-05-31,Non-marketable,Government Account Series,2.941,2016,5
+2016-05-31,Non-marketable,Government Account Series Inflation Securities,1.287,2016,5
+2016-05-31,Non-marketable,Hope Bonds,0.0,2016,5
+2016-05-31,Non-marketable,Total Non-marketable,2.93,2016,5
+2016-05-31,Interest-bearing Debt,Total Interest-bearing Debt,2.304,2016,5
+2016-05-31,Marketable,Treasury Bills,0.395,2016,5
+2016-05-31,Marketable,Treasury Notes,1.814,2016,5
+2016-05-31,Marketable,Treasury Bonds,4.493,2016,5
+2016-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.845,2016,5
+2016-05-31,Marketable,Federal Financing Bank,3.219,2016,5
+2016-05-31,Marketable,Treasury Floating Rate Notes (FRN),0.406,2016,5
+2016-04-30,Non-marketable,United States Savings Inflation Securities,3.226,2016,4
+2016-04-30,Non-marketable,Government Account Series,2.946,2016,4
+2016-04-30,Non-marketable,Government Account Series Inflation Securities,1.286,2016,4
+2016-04-30,Non-marketable,Hope Bonds,0.0,2016,4
+2016-04-30,Non-marketable,Total Non-marketable,2.937,2016,4
+2016-04-30,Interest-bearing Debt,Total Interest-bearing Debt,2.322,2016,4
+2016-04-30,Marketable,Treasury Bills,0.385,2016,4
+2016-04-30,Marketable,Treasury Notes,1.833,2016,4
+2016-04-30,Marketable,Treasury Bonds,4.543,2016,4
+2016-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.851,2016,4
+2016-04-30,Marketable,Federal Financing Bank,3.219,2016,4
+2016-04-30,Marketable,Total Marketable,2.054,2016,4
+2016-04-30,Non-marketable,Domestic Series,7.95,2016,4
+2016-04-30,Non-marketable,Foreign Series,7.312,2016,4
+2016-04-30,Non-marketable,State and Local Government Series,1.17,2016,4
+2016-04-30,Non-marketable,United States Savings Securities,3.171,2016,4
+2016-04-30,Marketable,Treasury Floating Rate Notes (FRN),0.374,2016,4
+2016-03-31,Marketable,Treasury Bills,0.366,2016,3
+2016-03-31,Marketable,Treasury Notes,1.829,2016,3
+2016-03-31,Marketable,Treasury Bonds,4.556,2016,3
+2016-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.814,2016,3
+2016-03-31,Marketable,Federal Financing Bank,3.219,2016,3
+2016-03-31,Marketable,Total Marketable,2.034,2016,3
+2016-03-31,Non-marketable,Domestic Series,7.95,2016,3
+2016-03-31,Non-marketable,Foreign Series,7.312,2016,3
+2016-03-31,Non-marketable,State and Local Government Series,1.215,2016,3
+2016-03-31,Non-marketable,United States Savings Securities,3.169,2016,3
+2016-03-31,Non-marketable,United States Savings Inflation Securities,2.744,2016,3
+2016-03-31,Non-marketable,Government Account Series,2.946,2016,3
+2016-03-31,Non-marketable,Government Account Series Inflation Securities,1.285,2016,3
+2016-03-31,Non-marketable,Hope Bonds,0.256,2016,3
+2016-03-31,Non-marketable,Total Non-marketable,2.94,2016,3
+2016-03-31,Interest-bearing Debt,Total Interest-bearing Debt,2.306,2016,3
+2016-03-31,Marketable,Treasury Floating Rate Notes (FRN),0.417,2016,3
+2016-02-29,Interest-bearing Debt,Total Interest-bearing Debt,2.315,2016,2
+2016-02-29,Marketable,Treasury Bills,0.331,2016,2
+2016-02-29,Marketable,Treasury Notes,1.831,2016,2
+2016-02-29,Marketable,Treasury Bonds,4.568,2016,2
+2016-02-29,Marketable,Treasury Inflation-Protected Securities (TIPS),0.819,2016,2
+2016-02-29,Marketable,Federal Financing Bank,3.219,2016,2
+2016-02-29,Marketable,Total Marketable,2.04,2016,2
+2016-02-29,Non-marketable,Domestic Series,7.95,2016,2
+2016-02-29,Non-marketable,Foreign Series,7.312,2016,2
+2016-02-29,Non-marketable,State and Local Government Series,1.263,2016,2
+2016-02-29,Non-marketable,United States Savings Securities,3.168,2016,2
+2016-02-29,Non-marketable,United States Savings Inflation Securities,2.287,2016,2
+2016-02-29,Non-marketable,Government Account Series,2.956,2016,2
+2016-02-29,Non-marketable,Government Account Series Inflation Securities,1.286,2016,2
+2016-02-29,Non-marketable,Hope Bonds,0.256,2016,2
+2016-02-29,Non-marketable,Total Non-marketable,2.953,2016,2
+2016-02-29,Marketable,Treasury Floating Rate Notes (FRN),0.432,2016,2
+2016-01-31,Interest-bearing Debt,Total Interest-bearing Debt,2.341,2016,1
+2016-01-31,Marketable,Treasury Bills,0.292,2016,1
+2016-01-31,Marketable,Treasury Notes,1.849,2016,1
+2016-01-31,Marketable,Treasury Bonds,4.602,2016,1
+2016-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.817,2016,1
+2016-01-31,Marketable,Federal Financing Bank,3.219,2016,1
+2016-01-31,Marketable,Total Marketable,2.063,2016,1
+2016-01-31,Non-marketable,Domestic Series,7.95,2016,1
+2016-01-31,Non-marketable,Foreign Series,7.312,2016,1
+2016-01-31,Non-marketable,State and Local Government Series,1.275,2016,1
+2016-01-31,Non-marketable,United States Savings Securities,3.165,2016,1
+2016-01-31,Non-marketable,United States Savings Inflation Securities,1.833,2016,1
+2016-01-31,Non-marketable,Government Account Series,2.976,2016,1
+2016-01-31,Non-marketable,Government Account Series Inflation Securities,1.286,2016,1
+2016-01-31,Non-marketable,Hope Bonds,0.256,2016,1
+2016-01-31,Non-marketable,Total Non-marketable,2.973,2016,1
+2016-01-31,Marketable,Treasury Floating Rate Notes (FRN),0.37,2016,1
+2015-12-31,Marketable,Treasury Bills,0.235,2015,12
+2015-12-31,Marketable,Treasury Notes,1.84,2015,12
+2015-12-31,Marketable,Treasury Bonds,4.615,2015,12
+2015-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.842,2015,12
+2015-12-31,Marketable,Federal Financing Bank,3.219,2015,12
+2015-12-31,Marketable,Total Marketable,2.041,2015,12
+2015-12-31,Non-marketable,Domestic Series,7.95,2015,12
+2015-12-31,Non-marketable,Foreign Series,7.312,2015,12
+2015-12-31,Non-marketable,State and Local Government Series,1.252,2015,12
+2015-12-31,Non-marketable,United States Savings Securities,3.164,2015,12
+2015-12-31,Non-marketable,Hope Bonds,0.0,2015,12
+2015-12-31,Marketable,Treasury Floating Rate Notes (FRN),0.353,2015,12
+2015-12-31,Non-marketable,United States Savings Inflation Securities,1.345,2015,12
+2015-12-31,Non-marketable,Government Account Series,3.014,2015,12
+2015-12-31,Non-marketable,Government Account Series Inflation Securities,1.278,2015,12
+2015-12-31,Non-marketable,Total Non-marketable,3.008,2015,12
+2015-12-31,Interest-bearing Debt,Total Interest-bearing Debt,2.331,2015,12
+2015-11-30,Non-marketable,Foreign Series,7.312,2015,11
+2015-11-30,Non-marketable,State and Local Government Series,1.263,2015,11
+2015-11-30,Non-marketable,United States Savings Securities,3.183,2015,11
+2015-11-30,Marketable,Treasury Bills,0.161,2015,11
+2015-11-30,Marketable,Treasury Notes,1.832,2015,11
+2015-11-30,Marketable,Treasury Bonds,4.628,2015,11
+2015-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.847,2015,11
+2015-11-30,Marketable,Federal Financing Bank,3.219,2015,11
+2015-11-30,Non-marketable,United States Savings Inflation Securities,0.911,2015,11
+2015-11-30,Marketable,Treasury Floating Rate Notes (FRN),0.298,2015,11
+2015-11-30,Marketable,Total Marketable,2.027,2015,11
+2015-11-30,Non-marketable,Domestic Series,7.95,2015,11
+2015-11-30,Non-marketable,Government Account Series,3.024,2015,11
+2015-11-30,Non-marketable,Government Account Series Inflation Securities,1.278,2015,11
+2015-11-30,Non-marketable,Hope Bonds,0.0,2015,11
+2015-11-30,Non-marketable,Total Non-marketable,3.018,2015,11
+2015-11-30,Interest-bearing Debt,Total Interest-bearing Debt,2.324,2015,11
+2015-10-31,Marketable,Treasury Bills,0.144,2015,10
+2015-10-31,Marketable,Treasury Notes,1.834,2015,10
+2015-10-31,Marketable,Treasury Bonds,4.66,2015,10
+2015-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.849,2015,10
+2015-10-31,Marketable,Federal Financing Bank,3.219,2015,10
+2015-10-31,Marketable,Total Marketable,2.069,2015,10
+2015-10-31,Non-marketable,Domestic Series,7.95,2015,10
+2015-10-31,Non-marketable,Foreign Series,7.312,2015,10
+2015-10-31,Non-marketable,State and Local Government Series,1.272,2015,10
+2015-10-31,Non-marketable,United States Savings Securities,3.182,2015,10
+2015-10-31,Non-marketable,United States Savings Inflation Securities,0.473,2015,10
+2015-10-31,Non-marketable,Government Account Series,3.106,2015,10
+2015-10-31,Non-marketable,Government Account Series Inflation Securities,1.279,2015,10
+2015-10-31,Non-marketable,Hope Bonds,0.0,2015,10
+2015-10-31,Non-marketable,Total Non-marketable,3.096,2015,10
+2015-10-31,Interest-bearing Debt,Total Interest-bearing Debt,2.368,2015,10
+2015-10-31,Marketable,Treasury Floating Rate Notes (FRN),0.093,2015,10
+2015-09-30,Marketable,Treasury Bills,0.136,2015,9
+2015-09-30,Marketable,Treasury Notes,1.822,2015,9
+2015-09-30,Marketable,Treasury Bonds,4.673,2015,9
+2015-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.847,2015,9
+2015-09-30,Marketable,Federal Financing Bank,3.43,2015,9
+2015-09-30,Marketable,Total Marketable,2.043,2015,9
+2015-09-30,Non-marketable,Domestic Series,7.95,2015,9
+2015-09-30,Non-marketable,Foreign Series,7.312,2015,9
+2015-09-30,Non-marketable,State and Local Government Series,1.249,2015,9
+2015-09-30,Non-marketable,United States Savings Securities,3.187,2015,9
+2015-09-30,Non-marketable,United States Savings Inflation Securities,0.945,2015,9
+2015-09-30,Non-marketable,Government Account Series,3.122,2015,9
+2015-09-30,Non-marketable,Government Account Series Inflation Securities,1.28,2015,9
+2015-09-30,Non-marketable,Hope Bonds,0.01,2015,9
+2015-09-30,Non-marketable,Total Non-marketable,3.109,2015,9
+2015-09-30,Marketable,Treasury Floating Rate Notes (FRN),0.088,2015,9
+2015-09-30,Interest-bearing Debt,Total Interest-bearing Debt,2.35,2015,9
+2015-08-31,Marketable,Treasury Bills,0.121,2015,8
+2015-08-31,Marketable,Treasury Notes,1.815,2015,8
+2015-08-31,Marketable,Treasury Bonds,4.686,2015,8
+2015-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.85,2015,8
+2015-08-31,Marketable,Federal Financing Bank,3.43,2015,8
+2015-08-31,Marketable,Total Marketable,2.024,2015,8
+2015-08-31,Non-marketable,Domestic Series,7.95,2015,8
+2015-08-31,Non-marketable,Foreign Series,7.312,2015,8
+2015-08-31,Non-marketable,State and Local Government Series,1.224,2015,8
+2015-08-31,Non-marketable,United States Savings Securities,3.191,2015,8
+2015-08-31,Non-marketable,United States Savings Inflation Securities,1.392,2015,8
+2015-08-31,Non-marketable,Government Account Series,3.128,2015,8
+2015-08-31,Non-marketable,Government Account Series Inflation Securities,1.281,2015,8
+2015-08-31,Non-marketable,Total Non-marketable,3.113,2015,8
+2015-08-31,Marketable,Treasury Floating Rate Notes (FRN),0.12,2015,8
+2015-08-31,Interest-bearing Debt,Total Interest-bearing Debt,2.337,2015,8
+2015-08-31,Non-marketable,Hope Bonds,0.01,2015,8
+2015-07-31,Interest-bearing Debt,Total Interest-bearing Debt,2.337,2015,7
+2015-07-31,Marketable,Treasury Bills,0.099,2015,7
+2015-07-31,Marketable,Treasury Notes,1.816,2015,7
+2015-07-31,Marketable,Treasury Bonds,4.719,2015,7
+2015-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.858,2015,7
+2015-07-31,Marketable,Federal Financing Bank,3.43,2015,7
+2015-07-31,Marketable,Total Marketable,2.022,2015,7
+2015-07-31,Non-marketable,Domestic Series,7.95,2015,7
+2015-07-31,Non-marketable,Foreign Series,7.312,2015,7
+2015-07-31,Non-marketable,State and Local Government Series,1.15,2015,7
+2015-07-31,Non-marketable,United States Savings Securities,3.195,2015,7
+2015-07-31,Non-marketable,United States Savings Inflation Securities,1.835,2015,7
+2015-07-31,Non-marketable,Government Account Series,3.132,2015,7
+2015-07-31,Non-marketable,Government Account Series Inflation Securities,1.28,2015,7
+2015-07-31,Non-marketable,Hope Bonds,0.01,2015,7
+2015-07-31,Non-marketable,Total Non-marketable,3.113,2015,7
+2015-07-31,Marketable,Treasury Floating Rate Notes (FRN),0.12,2015,7
+2015-06-30,Marketable,Treasury Notes,1.809,2015,6
+2015-06-30,Marketable,Treasury Bonds,4.731,2015,6
+2015-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.883,2015,6
+2015-06-30,Marketable,Federal Financing Bank,3.43,2015,6
+2015-06-30,Marketable,Total Marketable,2.023,2015,6
+2015-06-30,Non-marketable,Domestic Series,7.949,2015,6
+2015-06-30,Non-marketable,Foreign Series,7.312,2015,6
+2015-06-30,Non-marketable,State and Local Government Series,1.111,2015,6
+2015-06-30,Non-marketable,United States Savings Securities,3.199,2015,6
+2015-06-30,Non-marketable,United States Savings Inflation Securities,2.308,2015,6
+2015-06-30,Non-marketable,Government Account Series,3.106,2015,6
+2015-06-30,Non-marketable,Government Account Series Inflation Securities,1.28,2015,6
+2015-06-30,Non-marketable,Hope Bonds,0.02,2015,6
+2015-06-30,Non-marketable,Total Non-marketable,3.083,2015,6
+2015-06-30,Interest-bearing Debt,Total Interest-bearing Debt,2.336,2015,6
+2015-06-30,Marketable,Treasury Bills,0.093,2015,6
+2015-06-30,Marketable,Treasury Floating Rate Notes (FRN),0.084,2015,6
+2015-05-31,Interest-bearing Debt,Total Interest-bearing Debt,2.368,2015,5
+2015-05-31,Marketable,Treasury Bills,0.09,2015,5
+2015-05-31,Marketable,Treasury Notes,1.806,2015,5
+2015-05-31,Marketable,Treasury Bonds,4.744,2015,5
+2015-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.881,2015,5
+2015-05-31,Marketable,Federal Financing Bank,3.516,2015,5
+2015-05-31,Marketable,Total Marketable,2.013,2015,5
+2015-05-31,Non-marketable,Domestic Series,7.949,2015,5
+2015-05-31,Non-marketable,Foreign Series,7.312,2015,5
+2015-05-31,Non-marketable,State and Local Government Series,1.038,2015,5
+2015-05-31,Non-marketable,United States Savings Securities,3.204,2015,5
+2015-05-31,Non-marketable,United States Savings Inflation Securities,2.732,2015,5
+2015-05-31,Non-marketable,Government Account Series,3.244,2015,5
+2015-05-31,Non-marketable,Government Account Series Inflation Securities,1.281,2015,5
+2015-05-31,Non-marketable,Hope Bonds,0.02,2015,5
+2015-05-31,Non-marketable,Total Non-marketable,3.208,2015,5
+2015-05-31,Marketable,Treasury Floating Rate Notes (FRN),0.084,2015,5
+2015-04-30,Marketable,Treasury Bills,0.088,2015,4
+2015-04-30,Marketable,Treasury Notes,1.805,2015,4
+2015-04-30,Marketable,Treasury Bonds,4.761,2015,4
+2015-04-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.887,2015,4
+2015-04-30,Marketable,Federal Financing Bank,3.516,2015,4
+2015-04-30,Marketable,Total Marketable,2.011,2015,4
+2015-04-30,Non-marketable,Domestic Series,7.949,2015,4
+2015-04-30,Non-marketable,Foreign Series,7.312,2015,4
+2015-04-30,Non-marketable,State and Local Government Series,1.003,2015,4
+2015-04-30,Non-marketable,United States Savings Securities,3.21,2015,4
+2015-04-30,Non-marketable,United States Savings Inflation Securities,3.159,2015,4
+2015-04-30,Non-marketable,Government Account Series,3.23,2015,4
+2015-04-30,Non-marketable,Government Account Series Inflation Securities,1.281,2015,4
+2015-04-30,Non-marketable,Total Non-marketable,3.191,2015,4
+2015-04-30,Interest-bearing Debt,Total Interest-bearing Debt,2.363,2015,4
+2015-04-30,Marketable,Treasury Floating Rate Notes (FRN),0.089,2015,4
+2015-04-30,Non-marketable,Hope Bonds,0.02,2015,4
+2015-03-31,Interest-bearing Debt,Total Interest-bearing Debt,2.356,2015,3
+2015-03-31,Marketable,Treasury Bills,0.078,2015,3
+2015-03-31,Marketable,Treasury Notes,1.804,2015,3
+2015-03-31,Marketable,Treasury Bonds,4.778,2015,3
+2015-03-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.889,2015,3
+2015-03-31,Marketable,Federal Financing Bank,3.516,2015,3
+2015-03-31,Marketable,Total Marketable,2.001,2015,3
+2015-03-31,Non-marketable,Domestic Series,7.949,2015,3
+2015-03-31,Non-marketable,Foreign Series,7.312,2015,3
+2015-03-31,Non-marketable,State and Local Government Series,0.997,2015,3
+2015-03-31,Non-marketable,United States Savings Securities,3.205,2015,3
+2015-03-31,Non-marketable,United States Savings Inflation Securities,3.222,2015,3
+2015-03-31,Non-marketable,Government Account Series,3.233,2015,3
+2015-03-31,Non-marketable,Government Account Series Inflation Securities,1.278,2015,3
+2015-03-31,Non-marketable,Hope Bonds,0.04,2015,3
+2015-03-31,Non-marketable,Total Non-marketable,3.193,2015,3
+2015-03-31,Marketable,Treasury Floating Rate Notes (FRN),0.103,2015,3
+2015-02-28,Interest-bearing Debt,Total Interest-bearing Debt,2.358,2015,2
+2015-02-28,Marketable,Treasury Bills,0.071,2015,2
+2015-02-28,Marketable,Treasury Notes,1.808,2015,2
+2015-02-28,Marketable,Treasury Bonds,4.795,2015,2
+2015-02-28,Marketable,Treasury Inflation-Protected Securities (TIPS),0.898,2015,2
+2015-02-28,Marketable,Federal Financing Bank,3.516,2015,2
+2015-02-28,Marketable,Total Marketable,2.005,2015,2
+2015-02-28,Non-marketable,Domestic Series,7.949,2015,2
+2015-02-28,Non-marketable,Foreign Series,7.312,2015,2
+2015-02-28,Non-marketable,State and Local Government Series,1.018,2015,2
+2015-02-28,Non-marketable,United States Savings Securities,3.203,2015,2
+2015-02-28,Non-marketable,United States Savings Inflation Securities,3.279,2015,2
+2015-02-28,Non-marketable,Government Account Series,3.202,2015,2
+2015-02-28,Non-marketable,Government Account Series Inflation Securities,1.278,2015,2
+2015-02-28,Non-marketable,Hope Bonds,0.04,2015,2
+2015-02-28,Non-marketable,Total Non-marketable,3.167,2015,2
+2015-02-28,Marketable,Treasury Floating Rate Notes (FRN),0.087,2015,2
+2015-01-31,Marketable,Federal Financing Bank,3.516,2015,1
+2015-01-31,Non-marketable,Domestic Series,7.949,2015,1
+2015-01-31,Non-marketable,Foreign Series,7.312,2015,1
+2015-01-31,Non-marketable,State and Local Government Series,1.002,2015,1
+2015-01-31,Non-marketable,United States Savings Securities,3.198,2015,1
+2015-01-31,Non-marketable,United States Savings Inflation Securities,3.335,2015,1
+2015-01-31,Non-marketable,Government Account Series,3.231,2015,1
+2015-01-31,Non-marketable,Government Account Series Inflation Securities,1.279,2015,1
+2015-01-31,Non-marketable,Total Non-marketable,3.194,2015,1
+2015-01-31,Interest-bearing Debt,Total Interest-bearing Debt,2.384,2015,1
+2015-01-31,Marketable,Treasury Floating Rate Notes (FRN),0.084,2015,1
+2015-01-31,Marketable,Treasury Bills,0.07,2015,1
+2015-01-31,Marketable,Treasury Notes,1.816,2015,1
+2015-01-31,Marketable,Treasury Bonds,4.86,2015,1
+2015-01-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.898,2015,1
+2015-01-31,Marketable,Total Marketable,2.029,2015,1
+2015-01-31,Non-marketable,Hope Bonds,0.04,2015,1
+2014-12-31,Non-marketable,Government Account Series Inflation Securities,1.276,2014,12
+2014-12-31,Non-marketable,Hope Bonds,0.02,2014,12
+2014-12-31,Non-marketable,Total Non-marketable,3.182,2014,12
+2014-12-31,Interest-bearing Debt,Total Interest-bearing Debt,2.369,2014,12
+2014-12-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.924,2014,12
+2014-12-31,Marketable,Treasury Bills,0.063,2014,12
+2014-12-31,Marketable,Treasury Notes,1.808,2014,12
+2014-12-31,Marketable,Treasury Bonds,4.883,2014,12
+2014-12-31,Marketable,Federal Financing Bank,3.516,2014,12
+2014-12-31,Non-marketable,Domestic Series,7.949,2014,12
+2014-12-31,Non-marketable,Foreign Series,7.312,2014,12
+2014-12-31,Non-marketable,State and Local Government Series,0.995,2014,12
+2014-12-31,Non-marketable,United States Savings Securities,3.195,2014,12
+2014-12-31,Non-marketable,United States Savings Inflation Securities,3.4,2014,12
+2014-12-31,Non-marketable,Government Account Series,3.22,2014,12
+2014-12-31,Marketable,Treasury Floating Rate Notes (FRN),0.079,2014,12
+2014-12-31,Marketable,Total Marketable,2.013,2014,12
+2014-11-30,Interest-bearing Debt,Total Interest-bearing Debt,2.38,2014,11
+2014-11-30,Marketable,Treasury Bills,0.059,2014,11
+2014-11-30,Marketable,Treasury Notes,1.809,2014,11
+2014-11-30,Marketable,Treasury Bonds,4.9,2014,11
+2014-11-30,Marketable,Federal Financing Bank,3.516,2014,11
+2014-11-30,Marketable,Total Marketable,2.017,2014,11
+2014-11-30,Non-marketable,Domestic Series,7.949,2014,11
+2014-11-30,Non-marketable,Foreign Series,7.312,2014,11
+2014-11-30,Non-marketable,State and Local Government Series,1.088,2014,11
+2014-11-30,Non-marketable,United States Savings Securities,3.204,2014,11
+2014-11-30,Non-marketable,United States Savings Inflation Securities,3.458,2014,11
+2014-11-30,Non-marketable,Government Account Series,3.241,2014,11
+2014-11-30,Non-marketable,Government Account Series Inflation Securities,1.275,2014,11
+2014-11-30,Non-marketable,Hope Bonds,0.02,2014,11
+2014-11-30,Non-marketable,Total Non-marketable,3.206,2014,11
+2014-11-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.932,2014,11
+2014-11-30,Marketable,Treasury Floating Rate Notes (FRN),0.081,2014,11
+2014-10-31,Interest-bearing Debt,Total Interest-bearing Debt,2.384,2014,10
+2014-10-31,Marketable,Treasury Notes,1.807,2014,10
+2014-10-31,Marketable,Treasury Bonds,4.919,2014,10
+2014-10-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.937,2014,10
+2014-10-31,Marketable,Federal Financing Bank,3.516,2014,10
+2014-10-31,Marketable,Total Marketable,2.016,2014,10
+2014-10-31,Non-marketable,Domestic Series,7.949,2014,10
+2014-10-31,Non-marketable,Foreign Series,7.312,2014,10
+2014-10-31,Non-marketable,State and Local Government Series,1.149,2014,10
+2014-10-31,Non-marketable,United States Savings Securities,3.2,2014,10
+2014-10-31,Non-marketable,United States Savings Inflation Securities,3.516,2014,10
+2014-10-31,Non-marketable,Government Account Series,3.257,2014,10
+2014-10-31,Non-marketable,Government Account Series Inflation Securities,1.276,2014,10
+2014-10-31,Non-marketable,Hope Bonds,0.02,2014,10
+2014-10-31,Non-marketable,Total Non-marketable,3.225,2014,10
+2014-10-31,Marketable,Treasury Floating Rate Notes (FRN),0.08,2014,10
+2014-10-31,Marketable,Treasury Bills,0.056,2014,10
+2014-09-30,Interest-bearing Debt,Total Interest-bearing Debt,2.401,2014,9
+2014-09-30,Marketable,Treasury Bills,0.057,2014,9
+2014-09-30,Marketable,Treasury Notes,1.805,2014,9
+2014-09-30,Marketable,Treasury Bonds,4.934,2014,9
+2014-09-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.937,2014,9
+2014-09-30,Marketable,Federal Financing Bank,3.516,2014,9
+2014-09-30,Marketable,Total Marketable,2.037,2014,9
+2014-09-30,Non-marketable,Domestic Series,7.949,2014,9
+2014-09-30,Non-marketable,Foreign Series,8.087,2014,9
+2014-09-30,Non-marketable,State and Local Government Series,1.188,2014,9
+2014-09-30,Non-marketable,United States Savings Securities,3.191,2014,9
+2014-09-30,Non-marketable,United States Savings Inflation Securities,3.401,2014,9
+2014-09-30,Non-marketable,Government Account Series,3.26,2014,9
+2014-09-30,Non-marketable,Government Account Series Inflation Securities,1.278,2014,9
+2014-09-30,Non-marketable,Hope Bonds,0.03,2014,9
+2014-09-30,Non-marketable,Total Non-marketable,3.23,2014,9
+2014-09-30,Marketable,Treasury Floating Rate Notes (FRN),0.076,2014,9
+2014-08-31,Marketable,Treasury Bills,0.062,2014,8
+2014-08-31,Marketable,Treasury Notes,1.803,2014,8
+2014-08-31,Marketable,Treasury Bonds,4.949,2014,8
+2014-08-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.941,2014,8
+2014-08-31,Marketable,Federal Financing Bank,3.516,2014,8
+2014-08-31,Marketable,Total Marketable,2.028,2014,8
+2014-08-31,Non-marketable,Domestic Series,7.949,2014,8
+2014-08-31,Non-marketable,Foreign Series,8.087,2014,8
+2014-08-31,Non-marketable,State and Local Government Series,1.202,2014,8
+2014-08-31,Non-marketable,United States Savings Securities,3.183,2014,8
+2014-08-31,Non-marketable,United States Savings Inflation Securities,3.291,2014,8
+2014-08-31,Non-marketable,Government Account Series,3.284,2014,8
+2014-08-31,Non-marketable,Government Account Series Inflation Securities,1.274,2014,8
+2014-08-31,Non-marketable,Hope Bonds,0.03,2014,8
+2014-08-31,Non-marketable,Total Non-marketable,3.252,2014,8
+2014-08-31,Interest-bearing Debt,Total Interest-bearing Debt,2.402,2014,8
+2014-08-31,Marketable,Treasury Floating Rate Notes (FRN),0.093,2014,8
+2014-07-31,Marketable,Treasury Bills,0.066,2014,7
+2014-07-31,Marketable,Treasury Notes,1.803,2014,7
+2014-07-31,Marketable,Treasury Bonds,4.967,2014,7
+2014-07-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.961,2014,7
+2014-07-31,Marketable,Federal Financing Bank,3.516,2014,7
+2014-07-31,Marketable,Total Marketable,2.03,2014,7
+2014-07-31,Non-marketable,Domestic Series,7.948,2014,7
+2014-07-31,Non-marketable,Foreign Series,8.087,2014,7
+2014-07-31,Non-marketable,State and Local Government Series,1.205,2014,7
+2014-07-31,Non-marketable,United States Savings Securities,3.173,2014,7
+2014-07-31,Non-marketable,United States Savings Inflation Securities,3.182,2014,7
+2014-07-31,Non-marketable,Government Account Series,3.278,2014,7
+2014-07-31,Non-marketable,Government Account Series Inflation Securities,1.274,2014,7
+2014-07-31,Non-marketable,Hope Bonds,0.03,2014,7
+2014-07-31,Non-marketable,Total Non-marketable,3.245,2014,7
+2014-07-31,Interest-bearing Debt,Total Interest-bearing Debt,2.402,2014,7
+2014-07-31,Marketable,Treasury Floating Rate Notes (FRN),0.089,2014,7
+2014-06-30,Interest-bearing Debt,Total Interest-bearing Debt,2.403,2014,6
+2014-06-30,Marketable,Treasury Bills,0.068,2014,6
+2014-06-30,Marketable,Treasury Notes,1.8,2014,6
+2014-06-30,Marketable,Treasury Bonds,4.981,2014,6
+2014-06-30,Marketable,Treasury Inflation-Protected Securities (TIPS),0.994,2014,6
+2014-06-30,Marketable,Federal Financing Bank,3.516,2014,6
+2014-06-30,Marketable,Total Marketable,2.029,2014,6
+2014-06-30,Non-marketable,Domestic Series,7.948,2014,6
+2014-06-30,Non-marketable,Foreign Series,8.086,2014,6
+2014-06-30,Non-marketable,State and Local Government Series,1.233,2014,6
+2014-06-30,Non-marketable,United States Savings Securities,3.164,2014,6
+2014-06-30,Non-marketable,United States Savings Inflation Securities,3.064,2014,6
+2014-06-30,Non-marketable,Government Account Series,3.277,2014,6
+2014-06-30,Non-marketable,Government Account Series Inflation Securities,1.285,2014,6
+2014-06-30,Non-marketable,Hope Bonds,0.04,2014,6
+2014-06-30,Non-marketable,Total Non-marketable,3.243,2014,6
+2014-06-30,Marketable,Treasury Floating Rate Notes (FRN),0.088,2014,6
+2014-05-31,Marketable,Treasury Bills,0.072,2014,5
+2014-05-31,Marketable,Treasury Notes,1.805,2014,5
+2014-05-31,Marketable,Treasury Bonds,4.994,2014,5
+2014-05-31,Marketable,Treasury Inflation-Protected Securities (TIPS),0.993,2014,5
+2014-05-31,Marketable,Federal Financing Bank,3.619,2014,5
+2014-05-31,Marketable,Total Marketable,2.008,2014,5
+2014-05-31,Non-marketable,Domestic Series,7.948,2014,5
+2014-05-31,Non-marketable,Foreign Series,8.086,2014,5
+2014-05-31,Non-marketable,State and Local Government Series,1.289,2014,5
+2014-05-31,Non-marketable,United States Savings Securities,3.154,2014,5
+2014-05-31,Non-marketable,United States Savings Inflation Securities,2.962,2014,5

@@ -16,10 +16,11 @@ const out = join(__dirname, "../../supabase/seed-heroes.sql");
 
 const lines = [];
 lines.push(`-- Hand-crafted ~20 hero marketplace listings (DataOnly house brands).`);
+lines.push(`-- Files are real open-data extracts (see scripts/seed-marketplace/extracts/).`);
 lines.push(`-- Paste AFTER migrations including 20260331000000_seed_marketplace.sql`);
 lines.push(`-- Then run: npm run seed:heroes -- --upload`);
 lines.push(`-- (uploads sample + full ZIP with LICENSE+README into private datacuts bucket)`);
-lines.push(`-- Safe to re-run: upserts by id / unique slug.`);
+lines.push(`-- Safe to re-run: upserts by id / unique slug (also refreshes titles/descriptions/licenses).`);
 lines.push(``);
 
 lines.push(`-- House creators (user_id null — curated / shared Connect)`);

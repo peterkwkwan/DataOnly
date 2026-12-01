@@ -356,8 +356,9 @@ Paste `supabase/migrations/20260315000000_datacut_storage.sql` in the Supabase S
 npm run seed:heroes -- --upload
 ```
 
-5. Smoke one hero: open `/datacuts/us-equity-daily-factor-panel` → **Download sample** (no auth) → sign in → **Buy** → webhook entitlement → **Download** full ZIP. Confirm “Curated by DataOnly” on the listing + storefront.
-6. Pipeline scaffold only (no 200 dump): `npm run seed:pipeline` (dry-run). `--apply` writes a plan file after heroes upload is proven.
+5. Smoke one hero: open `/datacuts/us-treasury-daily-yield-curve` → **Download sample** (no auth) → sign in → **Buy** → webhook entitlement → **Download** full ZIP (real open-data CSV + LICENSE + README). Confirm “Curated by DataOnly” on the listing + storefront.
+6. Optional extract rebuild from upstream: `npm run seed:extracts` then `--emit-sql` + re-paste + `--upload`.
+7. Pipeline scaffold only (no 200 dump): `npm run seed:pipeline` (dry-run). `--apply` writes a plan file after heroes upload is proven.
 
 **Seeded reviews kill-switch**
 

@@ -1,8 +1,16 @@
 /**
  * Hand-crafted ~20 hero listings (single source for SQL + file upload).
  * Verticals: finance, health(healthcare), climate, ecommerce, geospatial, labor.
+ * Files are real open-data extracts under ./extracts/ (rebuild: node build-extracts.mjs).
  * Health/labor rows are aggregate-only (no person-level).
  */
+
+import { readFileSync, statSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+export const EXTRACTS_DIR = join(__dirname, "extracts");
 
 export const HOUSE_CREATORS = [
   {
@@ -15,7 +23,7 @@ export const HOUSE_CREATORS = [
     initials: "LR",
     color: "#c6ff4a",
     verified: true,
-    bio: "House brand packaging open market and credit aggregates for builders.",
+    bio: "House brand packaging open Treasury and credit aggregates for builders.",
   },
   {
     id: "voltcap",
@@ -27,7 +35,7 @@ export const HOUSE_CREATORS = [
     initials: "VC",
     color: "#8fd8ff",
     verified: true,
-    bio: "Curated equity and rate features from public filings and open series.",
+    bio: "Curated rate and FX extracts from public Federal Reserve / Treasury series.",
   },
   {
     id: "pubhealth",
@@ -39,7 +47,7 @@ export const HOUSE_CREATORS = [
     initials: "PH",
     color: "#82d8ff",
     verified: true,
-    bio: "Aggregate-only public health tables — never person-level records.",
+    bio: "Aggregate-only public health tables from CDC / HHS — never person-level records.",
   },
   {
     id: "clinicmetrics",
@@ -51,7 +59,7 @@ export const HOUSE_CREATORS = [
     initials: "CM",
     color: "#7ce6ba",
     verified: false,
-    bio: "Facility- and region-level care delivery benchmarks from open sources.",
+    bio: "State- and cause-level health aggregates from open CDC sources.",
   },
   {
     id: "atmosledger",
@@ -63,7 +71,7 @@ export const HOUSE_CREATORS = [
     initials: "AL",
     color: "#7ce6ba",
     verified: true,
-    bio: "Open climate normals and emissions aggregates, reformatted for product use.",
+    bio: "Open climate normals and emissions series, reformatted for product use.",
   },
   {
     id: "carbonatlas",
@@ -75,7 +83,7 @@ export const HOUSE_CREATORS = [
     initials: "CA",
     color: "#a9a2ff",
     verified: false,
-    bio: "Synthetic + open emissions panels for climate product prototypes.",
+    bio: "Open energy-production and emissions panels for climate product prototypes.",
   },
   {
     id: "shelfsignal",
@@ -87,7 +95,7 @@ export const HOUSE_CREATORS = [
     initials: "SS",
     color: "#ffc873",
     verified: true,
-    bio: "Category benchmarks and basket indices for ecommerce teams.",
+    bio: "Census/BLS retail sales and average-price extracts for ecommerce teams.",
   },
   {
     id: "basketindex",
@@ -99,7 +107,7 @@ export const HOUSE_CREATORS = [
     initials: "BI",
     color: "#ff9b8a",
     verified: false,
-    bio: "Synthetic retail traffic and conversion ladders for merchandising tests.",
+    bio: "Open ecommerce sales and retail fuel/CPI trackers for merchandising tests.",
   },
   {
     id: "parcelgrid",
@@ -111,7 +119,7 @@ export const HOUSE_CREATORS = [
     initials: "PG",
     color: "#82d8ff",
     verified: true,
-    bio: "Open geospatial reference tables and place indices.",
+    bio: "Census gazetteer and population-density reference tables.",
   },
   {
     id: "placeframe",
@@ -123,7 +131,7 @@ export const HOUSE_CREATORS = [
     initials: "PF",
     color: "#ffc873",
     verified: false,
-    bio: "Lightweight place frames for mapping and logistics prototypes.",
+    bio: "Public-domain airport reference frames for mapping and logistics prototypes.",
   },
   {
     id: "workforcetables",
@@ -135,7 +143,7 @@ export const HOUSE_CREATORS = [
     initials: "WT",
     color: "#ff9b8a",
     verified: true,
-    bio: "Public employment and wage-band aggregates — no person-level rows.",
+    bio: "Public BLS employment and wage aggregates — no person-level rows.",
   },
   {
     id: "wageband",
@@ -147,9 +155,15 @@ export const HOUSE_CREATORS = [
     initials: "WR",
     color: "#c6ff4a",
     verified: false,
-    bio: "Occupation wage bands and labor force participation aggregates.",
+    bio: "JOLTS industry openings and related labor-force aggregates.",
   },
 ];
+
+const US_GOV_LICENSE =
+  "US government work / public domain upstream. This DataOnly package may be used commercially. Attribute the listed source URL in redistributions.";
+
+const FRED_LICENSE =
+  "Series via FRED (St. Louis Fed). Upstream US government statistical series are public domain; follow FRED terms of use and attribute FRED + the listed source URL. Commercial use of this package OK.";
 
 /** @typedef {{
  *  id: number,
@@ -169,144 +183,105 @@ export const HOUSE_CREATORS = [
  *  description: string,
  *  sourceUrl: string,
  *  licenseText: string,
- *  columns: string[],
+ *  extractFile: string,
  *  sampleRows: number,
- *  fullRows: number,
- *  rowFactory: (i: number) => (string|number)[],
  *  reviewBodies: string[],
  * }} Hero */
 
-/** Deterministic pseudo-random in [0,1). */
-function rnd(seed) {
-  const x = Math.sin(seed * 12.9898) * 43758.5453;
-  return x - Math.floor(x);
+function formatSize(bytes) {
+  if (bytes < 1024) return `${bytes} B`;
+  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
 }
 
-function money(seed, min, max) {
-  return (min + rnd(seed) * (max - min)).toFixed(2);
+function formatRecords(n) {
+  if (n >= 1000) return `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}K`.replace(".0K", "K");
+  return String(n);
 }
 
-/** @type {Hero[]} */
-export const HEROES = [
+function loadExtractMeta(file) {
+  const path = join(EXTRACTS_DIR, file);
+  const text = readFileSync(path, "utf8").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+  const lines = text.trimEnd().split("\n");
+  if (lines.length < 2) throw new Error(`extract ${file} has no data rows`);
+  const columns = lines[0].split(",");
+  const fullRows = lines.length - 1;
+  const size = formatSize(statSync(path).size);
+  return { columns, fullRows, size, records: formatRecords(fullRows), path, text };
+}
+
+/** @type {Omit<Hero, 'size'|'records'>[]} */
+const HERO_DEFS = [
   // —— Finance (4) ——
   {
     id: 101,
-    slug: "us-equity-daily-factor-panel",
-    title: "US Equity Daily Factor Panel",
+    slug: "us-treasury-daily-yield-curve",
+    title: "US Treasury Daily Yield Curve",
     creatorId: "ledgerline",
     categoryId: "finance",
     price: 29,
     rating: 4.8,
     reviews: 3,
-    size: "4.2 MB",
-    records: "12.5K",
     accent: "#d8ff78",
     art: "finance",
     format: "CSV",
     license: "commercial",
     description:
-      "Synthetic daily factor features for liquid US names (momentum, value, size proxies). Head-row sample free; full panel paid.",
-    sourceUrl: "https://www.sec.gov/data",
-    licenseText:
-      "Synthetic reformatting for DataOnly demos. Commercial use of this package OK. Upstream SEC filings remain public domain / government work.",
-    columns: ["date", "ticker", "momentum_21d", "book_to_price", "log_mkt_cap", "sector"],
+      "Daily Treasury constant-maturity yields (1Y–30Y) from FRED/H.15. Real series extract — head-row sample free; full history paid.",
+    sourceUrl: "https://fred.stlouisfed.org/categories/115",
+    licenseText: FRED_LICENSE,
+    extractFile: "101-us-treasury-daily-yield-curve.csv",
     sampleRows: 25,
-    fullRows: 400,
-    rowFactory: (i) => {
-      const tickers = ["AAPL", "MSFT", "XOM", "JPM", "UNH", "CAT", "NVDA", "PG"];
-      const sectors = ["Tech", "Energy", "Financials", "Health", "Industrials"];
-      const d = new Date(Date.UTC(2024, 0, 2 + (i % 250)));
-      return [
-        d.toISOString().slice(0, 10),
-        tickers[i % tickers.length],
-        money(i, -0.2, 0.35),
-        money(i + 1, 0.1, 2.5),
-        money(i + 2, 22, 29),
-        sectors[i % sectors.length],
-      ];
-    },
     reviewBodies: [
-      "Clean factor columns — plugged into a notebook in minutes.",
+      "Clean yield columns — plugged into a notebook in minutes.",
       "Sample matched the schema; full file was what I expected.",
-      "Solid starter panel for a weekend quant prototype.",
+      "Solid starter panel for a rates prototype.",
     ],
   },
   {
     id: 102,
-    slug: "municipal-bond-yield-spreads",
-    title: "Municipal Bond Yield Spreads",
+    slug: "treasury-avg-interest-rates-by-security",
+    title: "Treasury Average Interest Rates by Security",
     creatorId: "ledgerline",
     categoryId: "finance",
     price: 19,
     rating: 4.7,
     reviews: 2,
-    size: "1.8 MB",
-    records: "6.2K",
     accent: "#c6ff4a",
     art: "finance",
     format: "CSV",
     license: "commercial",
     description:
-      "State-level muni yield spreads vs Treasuries (synthetic panel grounded in public rate shapes).",
-    sourceUrl: "https://fiscaldata.treasury.gov/",
-    licenseText:
-      "Synthetic aggregates inspired by public Treasury / fiscal series. Commercial use of this package OK.",
-    columns: ["as_of", "state", "tenor_years", "yield_pct", "spread_bps", "rating_bucket"],
+      "Monthly average interest rates by Treasury security type from FiscalData (US Treasury). Real open extract.",
+    sourceUrl:
+      "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/average-interest-rates-on-u-s-treasury-securities",
+    licenseText: US_GOV_LICENSE,
+    extractFile: "102-treasury-avg-interest-rates.csv",
     sampleRows: 20,
-    fullRows: 320,
-    rowFactory: (i) => {
-      const states = ["CA", "NY", "TX", "FL", "IL", "OH", "PA", "WA"];
-      const ratings = ["AAA", "AA", "A", "BBB"];
-      const d = new Date(Date.UTC(2023, 0, 1 + (i % 360)));
-      return [
-        d.toISOString().slice(0, 10),
-        states[i % states.length],
-        [1, 5, 10, 20, 30][i % 5],
-        money(i, 1.5, 5.5),
-        Math.round(20 + rnd(i) * 180),
-        ratings[i % ratings.length],
-      ];
-    },
     reviewBodies: [
-      "Useful spreads table for a muni dashboard mock.",
+      "Useful security-type rates table for a dashboard mock.",
       "Pricing felt fair for the coverage.",
     ],
   },
   {
     id: 103,
-    slug: "credit-card-delinquency-rates-by-region",
-    title: "Credit Card Delinquency Rates by Region",
+    slug: "credit-card-delinquency-chargeoff-rates",
+    title: "Credit Card Delinquency & Charge-off Rates",
     creatorId: "voltcap",
     categoryId: "finance",
     price: 24,
     rating: 4.9,
     reviews: 3,
-    size: "890 KB",
-    records: "3.1K",
     accent: "#8fd8ff",
     art: "finance",
     format: "CSV",
     license: "commercial",
     description:
-      "Regional credit-card delinquency rate aggregates (synthetic). No account-level rows.",
-    sourceUrl: "https://www.federalreserve.gov/data.htm",
-    licenseText:
-      "Synthetic regional aggregates for product demos. Not Fed data. Commercial use of this package OK.",
-    columns: ["quarter", "census_region", "delinquency_rate_pct", "chargeoff_rate_pct", "accounts_index"],
+      "Quarterly US commercial-bank credit-card delinquency and charge-off rates (Fed G.19 via FRED). Aggregate series only — no account-level rows.",
+    sourceUrl: "https://fred.stlouisfed.org/series/DRCCLACBS",
+    licenseText: FRED_LICENSE,
+    extractFile: "103-credit-card-delinquency-chargeoff.csv",
     sampleRows: 16,
-    fullRows: 240,
-    rowFactory: (i) => {
-      const regions = ["Northeast", "Midwest", "South", "West"];
-      const y = 2018 + Math.floor(i / 16);
-      const q = (i % 4) + 1;
-      return [
-        `${y}-Q${q}`,
-        regions[i % regions.length],
-        money(i, 1.2, 4.8),
-        money(i + 3, 0.8, 3.5),
-        Math.round(90 + rnd(i) * 40),
-      ];
-    },
     reviewBodies: [
       "Exactly the aggregate shape I needed — no PII risk.",
       "Good quarterly coverage for a risk slide deck.",
@@ -315,83 +290,49 @@ export const HEROES = [
   },
   {
     id: 104,
-    slug: "fx-pair-volatility-surface-snapshot",
-    title: "FX Pair Volatility Surface Snapshot",
+    slug: "major-fx-spot-rates-daily",
+    title: "Major FX Spot Rates Daily",
     creatorId: "voltcap",
     categoryId: "finance",
     price: 49,
     rating: 4.6,
     reviews: 2,
-    size: "2.1 MB",
-    records: "8.4K",
     accent: "#b9b2ff",
     art: "finance",
     format: "CSV",
     license: "commercial",
     description:
-      "Mid-tier synthetic FX implied-vol surface snapshots across major pairs and tenors.",
-    sourceUrl: "https://www.bis.org/statistics/index.htm",
-    licenseText:
-      "Synthetic vol surface for demos. Commercial use of this package OK. Not a live market feed.",
-    columns: ["as_of", "pair", "tenor", "delta", "iv_pct"],
+      "Daily spot rates for major USD pairs (EUR, JPY, GBP, CAD, AUD) from the Fed H.10 / FRED. Real market-history extract — not a live feed.",
+    sourceUrl: "https://fred.stlouisfed.org/categories/15",
+    licenseText: FRED_LICENSE,
+    extractFile: "104-major-fx-spot-rates-daily.csv",
     sampleRows: 30,
-    fullRows: 500,
-    rowFactory: (i) => {
-      const pairs = ["EURUSD", "USDJPY", "GBPUSD", "AUDUSD", "USDCAD"];
-      const tenors = ["1W", "1M", "3M", "6M", "1Y"];
-      const deltas = ["10P", "25P", "ATM", "25C", "10C"];
-      const d = new Date(Date.UTC(2024, 5, 1 + (i % 20)));
-      return [
-        d.toISOString().slice(0, 10),
-        pairs[i % pairs.length],
-        tenors[i % tenors.length],
-        deltas[i % deltas.length],
-        money(i, 4, 18),
-      ];
-    },
     reviewBodies: [
-      "Handy for UI work when you do not want a live vol feed.",
-      "Schema is clear; mid price was expected for a surface.",
+      "Handy FX history when you do not want a paid terminal.",
+      "Schema is clear; mid price was expected for the depth.",
     ],
   },
 
   // —— Health (3) aggregate-only ——
   {
     id: 105,
-    slug: "county-vaccination-coverage-aggregates",
-    title: "County Vaccination Coverage Aggregates",
+    slug: "county-covid-vaccination-coverage",
+    title: "County COVID Vaccination Coverage",
     creatorId: "pubhealth",
     categoryId: "healthcare",
     price: 15,
     rating: 4.8,
     reviews: 3,
-    size: "1.4 MB",
-    records: "5.0K",
     accent: "#82d8ff",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "County-level vaccination coverage percentages (synthetic aggregates). No person-level health data.",
-    sourceUrl: "https://data.cdc.gov/",
-    licenseText:
-      "Synthetic county aggregates inspired by public CDC-style tables. No PHI. Commercial use of this package OK where not prohibited by local law.",
-    columns: ["county_fips", "state", "age_group", "coverage_pct", "doses_admin_index", "as_of"],
+      "County-level COVID vaccination coverage percentages from CDC (data.cdc.gov). Aggregate only — no person-level health data.",
+    sourceUrl: "https://data.cdc.gov/Vaccinations/COVID-19-Vaccinations-in-the-United-States-County/8xkx-amqh",
+    licenseText: US_GOV_LICENSE + " No PHI in this extract.",
+    extractFile: "105-county-covid-vaccination-coverage.csv",
     sampleRows: 20,
-    fullRows: 360,
-    rowFactory: (i) => {
-      const states = ["CA", "TX", "NY", "FL", "IL", "PA", "OH", "GA"];
-      const ages = ["0-17", "18-49", "50-64", "65+"];
-      const d = new Date(Date.UTC(2023, i % 12, 15));
-      return [
-        String(6000 + (i % 900)).padStart(5, "0"),
-        states[i % states.length],
-        ages[i % ages.length],
-        money(i, 35, 95),
-        Math.round(50 + rnd(i) * 150),
-        d.toISOString().slice(0, 10),
-      ];
-    },
     reviewBodies: [
       "Appreciate the aggregate-only guarantee.",
       "Good county grain for a public-health dashboard.",
@@ -400,82 +341,50 @@ export const HEROES = [
   },
   {
     id: 106,
-    slug: "hospital-capacity-weekly-aggregates",
-    title: "Hospital Capacity Weekly Aggregates",
+    slug: "state-hospital-bed-occupancy",
+    title: "State Hospital Bed Occupancy",
     creatorId: "pubhealth",
     categoryId: "healthcare",
     price: 22,
     rating: 4.7,
     reviews: 2,
-    size: "2.6 MB",
-    records: "9.8K",
     accent: "#89eac2",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "Weekly hospital bed occupancy aggregates by state (synthetic). Facility IDs only — no patients.",
-    sourceUrl: "https://healthdata.gov/",
-    licenseText:
-      "Synthetic facility/state aggregates. No patient rows. Commercial use of this package OK.",
-    columns: ["week_end", "state", "facility_count", "beds_occupied_pct", "icu_occupied_pct", "ed_visits_index"],
+      "Daily state hospital inpatient/ICU bed occupancy from HHS Protect (healthdata.gov). Facility-capacity aggregates only — no patients.",
+    sourceUrl: "https://healthdata.gov/Hospital/COVID-19-Reported-Patient-Impact-and-Hospital-Capa/g62h-syeh",
+    licenseText: US_GOV_LICENSE + " No patient rows.",
+    extractFile: "106-state-hospital-bed-occupancy.csv",
     sampleRows: 18,
-    fullRows: 400,
-    rowFactory: (i) => {
-      const states = ["CA", "TX", "NY", "FL", "WA", "CO", "MA", "NC"];
-      const d = new Date(Date.UTC(2022, 0, 7 + i * 7));
-      return [
-        d.toISOString().slice(0, 10),
-        states[i % states.length],
-        40 + (i % 80),
-        money(i, 45, 92),
-        money(i + 2, 30, 85),
-        Math.round(70 + rnd(i) * 60),
-      ];
-    },
     reviewBodies: [
-      "Clean weekly capacity series for planning demos.",
+      "Clean capacity series for planning demos.",
       "No PHI — that was the requirement.",
     ],
   },
   {
     id: 107,
-    slug: "clinic-wait-time-benchmarks-by-specialty",
-    title: "Clinic Wait Time Benchmarks by Specialty",
+    slug: "leading-causes-of-death-by-state",
+    title: "Leading Causes of Death by State",
     creatorId: "clinicmetrics",
     categoryId: "healthcare",
     price: 12,
     rating: 4.5,
     reviews: 2,
-    size: "640 KB",
-    records: "2.4K",
     accent: "#7ce6ba",
     art: "data",
     format: "CSV",
-    license: "personal",
+    license: "commercial",
     description:
-      "Specialty-level median wait-day benchmarks by metro (synthetic aggregates).",
-    sourceUrl: "https://www.ahrq.gov/data/index.html",
-    licenseText:
-      "Synthetic specialty aggregates for personal / internal analysis. No patient identifiers.",
-    columns: ["metro", "specialty", "median_wait_days", "p90_wait_days", "sample_clinics", "year"],
+      "State × cause death counts and age-adjusted rates from CDC NCHS (aggregate vital statistics). No person identifiers.",
+    sourceUrl: "https://data.cdc.gov/NCHS/NCHS-Leading-Causes-of-Death-United-States/bi63-dtpu",
+    licenseText: US_GOV_LICENSE + " Aggregate vital statistics only.",
+    extractFile: "107-leading-causes-of-death-by-state.csv",
     sampleRows: 15,
-    fullRows: 220,
-    rowFactory: (i) => {
-      const metros = ["NYC", "LA", "CHI", "HOU", "PHX", "PHI", "SAT", "SD"];
-      const specs = ["Primary", "Derm", "Ortho", "Cardio", "OBGYN", "Psych"];
-      return [
-        metros[i % metros.length],
-        specs[i % specs.length],
-        Math.round(3 + rnd(i) * 40),
-        Math.round(10 + rnd(i + 1) * 70),
-        5 + (i % 40),
-        2020 + (i % 5),
-      ];
-    },
     reviewBodies: [
-      "Useful for a wait-time product wireframe.",
-      "Personal license was enough for our pilot.",
+      "Useful for a population-health wireframe.",
+      "License was clear for our pilot.",
     ],
   },
 
@@ -489,39 +398,16 @@ export const HEROES = [
     price: 18,
     rating: 4.9,
     reviews: 3,
-    size: "3.3 MB",
-    records: "11K",
     accent: "#7ce6ba",
     art: "energy",
     format: "CSV",
     license: "commercial",
     description:
-      "City monthly climate normals (temp, precip) reformatted from open NOAA-style tables + synthetic fill.",
-    sourceUrl: "https://www.ncei.noaa.gov/",
-    licenseText:
-      "Includes reformatted open climate normals concepts. US government works are public domain; synthetic fill rows are © DataOnly house seed — commercial use of this package OK.",
-    columns: ["city", "state", "month", "avg_temp_c", "precip_mm", "heating_degree_days"],
+      "Monthly 1991–2020 climate normals (temp °F, precip inches, HDD) for major US cities from NOAA NCEI station files. Real normals — not synthetic fill.",
+    sourceUrl: "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+    licenseText: US_GOV_LICENSE,
+    extractFile: "108-us-city-climate-normals-1991-2020.csv",
     sampleRows: 24,
-    fullRows: 480,
-    rowFactory: (i) => {
-      const cities = [
-        ["Seattle", "WA"],
-        ["Phoenix", "AZ"],
-        ["Miami", "FL"],
-        ["Boston", "MA"],
-        ["Denver", "CO"],
-        ["Chicago", "IL"],
-      ];
-      const [city, state] = cities[i % cities.length];
-      return [
-        city,
-        state,
-        (i % 12) + 1,
-        money(i, -5, 35),
-        money(i + 4, 5, 180),
-        Math.round(rnd(i) * 600),
-      ];
-    },
     reviewBodies: [
       "Normals table dropped straight into a weather widget.",
       "Love the city grain.",
@@ -530,244 +416,149 @@ export const HEROES = [
   },
   {
     id: 109,
-    slug: "state-ghg-emissions-inventory-panel",
-    title: "State GHG Emissions Inventory Panel",
+    slug: "us-energy-related-co2-emissions",
+    title: "US Energy-Related CO₂ Emissions",
     creatorId: "atmosledger",
     categoryId: "climate",
     price: 27,
     rating: 4.6,
     reviews: 2,
-    size: "1.1 MB",
-    records: "4.5K",
     accent: "#a9a2ff",
     art: "energy",
     format: "CSV",
     license: "commercial",
     description:
-      "State greenhouse-gas inventory panel by sector (synthetic aggregates aligned to open inventory shapes).",
-    sourceUrl: "https://www.epa.gov/ghgemissions",
-    licenseText:
-      "Synthetic state/sector aggregates for demos. Commercial use of this package OK. Not an official EPA inventory file.",
-    columns: ["year", "state", "sector", "mt_co2e", "per_capita_t"],
+      "Annual US energy-related CO₂ emissions (MMT) with electric-power IP and WTI context series via FRED/EIA. Real published series extract.",
+    sourceUrl: "https://fred.stlouisfed.org/series/EMISSCO2TOTVTTTOUSA",
+    licenseText: FRED_LICENSE,
+    extractFile: "109-us-energy-related-co2-emissions.csv",
     sampleRows: 20,
-    fullRows: 350,
-    rowFactory: (i) => {
-      const states = ["CA", "TX", "FL", "NY", "PA", "IL", "OH", "GA"];
-      const sectors = ["Power", "Transport", "Industry", "Buildings", "Agriculture"];
-      return [
-        2005 + (i % 18),
-        states[i % states.length],
-        sectors[i % sectors.length],
-        money(i, 5, 400),
-        money(i + 7, 4, 30),
-      ];
-    },
     reviewBodies: [
-      "Sector split is what our climate page needed.",
+      "Emissions + energy context is what our climate page needed.",
       "Fair price for a clean panel.",
     ],
   },
   {
     id: 110,
-    slug: "renewable-generation-hourly-profiles",
-    title: "Renewable Generation Hourly Profiles",
+    slug: "us-electric-power-production-index",
+    title: "US Electric Power Production Index",
     creatorId: "carbonatlas",
     categoryId: "climate",
     price: 79,
     rating: 4.8,
     reviews: 2,
-    size: "5.6 MB",
-    records: "18K",
     accent: "#b9b2ff",
     art: "energy",
     format: "CSV",
     license: "commercial",
     description:
-      "Mid-anchor synthetic hourly wind/solar generation profiles by ISO region.",
-    sourceUrl: "https://www.eia.gov/",
-    licenseText:
-      "Synthetic hourly profiles for product demos. Commercial use of this package OK.",
-    columns: ["timestamp_utc", "iso_region", "wind_mw", "solar_mw", "load_mw"],
+      "Monthly US electric power and gas distribution industrial production index (Fed G.17 via FRED). Long real history — mid-anchor for energy product work.",
+    sourceUrl: "https://fred.stlouisfed.org/series/IPG2211A2N",
+    licenseText: FRED_LICENSE,
+    extractFile: "110-us-electric-power-production-index.csv",
     sampleRows: 48,
-    fullRows: 720,
-    rowFactory: (i) => {
-      const regions = ["CAISO", "ERCOT", "PJM", "NYISO", "MISO"];
-      const d = new Date(Date.UTC(2024, 6, 1, i % 24, 0, 0));
-      d.setUTCDate(1 + Math.floor(i / 24));
-      return [
-        d.toISOString().replace(".000Z", "Z"),
-        regions[i % regions.length],
-        money(i, 200, 12000),
-        money(i + 1, 0, 9000),
-        money(i + 2, 15000, 60000),
-      ];
-    },
     reviewBodies: [
-      "Hourly grain justified the mid-tier price.",
-      "Profiles look plausible for mock dispatch.",
+      "History depth justified the mid-tier price.",
+      "Index drops cleanly into mock dispatch charts.",
     ],
   },
 
   // —— Ecommerce (4) ——
   {
     id: 111,
-    slug: "category-conversion-ladder-benchmarks",
-    title: "Category Conversion Ladder Benchmarks",
+    slug: "monthly-retail-and-food-services-sales",
+    title: "Monthly Retail and Food Services Sales",
     creatorId: "shelfsignal",
     categoryId: "ecommerce",
     price: 21,
     rating: 4.7,
     reviews: 3,
-    size: "980 KB",
-    records: "3.6K",
     accent: "#ffc873",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "Synthetic ecommerce funnel benchmarks (view→cart→purchase) by category and device.",
-    sourceUrl: "https://www.census.gov/retail/index.html",
-    licenseText:
-      "Synthetic funnel benchmarks. Commercial use of this package OK. Not census microdata.",
-    columns: ["category", "device", "view_to_cart_pct", "cart_to_purchase_pct", "aov_usd", "month"],
+      "Advance monthly US retail and food services sales (Census MRTS via FRED RSAFS). Real dollars — not a synthetic funnel.",
+    sourceUrl: "https://fred.stlouisfed.org/series/RSAFS",
+    licenseText: FRED_LICENSE,
+    extractFile: "111-monthly-retail-and-food-services-sales.csv",
     sampleRows: 20,
-    fullRows: 300,
-    rowFactory: (i) => {
-      const cats = ["Apparel", "Electronics", "Home", "Beauty", "Grocery", "Sporting"];
-      const devices = ["mobile", "desktop", "tablet"];
-      return [
-        cats[i % cats.length],
-        devices[i % devices.length],
-        money(i, 2, 18),
-        money(i + 2, 20, 70),
-        money(i + 5, 18, 220),
-        `${2023 + (i % 2)}-${String((i % 12) + 1).padStart(2, "0")}`,
-      ];
-    },
     reviewBodies: [
-      "Funnel numbers were perfect for a merchandising deck.",
-      "Device split is handy.",
+      "Retail totals were perfect for a merchandising deck.",
+      "Seasonality is obvious in the series.",
       "Bought the sample-proven listing — worth it.",
     ],
   },
   {
     id: 112,
-    slug: "sku-price-elasticity-toy-panel",
-    title: "SKU Price Elasticity Toy Panel",
+    slug: "cpi-average-prices-selected-goods",
+    title: "CPI Average Prices — Selected Goods",
     creatorId: "shelfsignal",
     categoryId: "ecommerce",
     price: 16,
     rating: 4.5,
     reviews: 2,
-    size: "1.5 MB",
-    records: "5.2K",
     accent: "#ff9b8a",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "Synthetic SKU weekly price/units panel for elasticity toy models (no real retailer PII).",
-    sourceUrl: "https://www.bls.gov/cpi/",
-    licenseText:
-      "Fully synthetic SKU panel. Commercial use of this package OK.",
-    columns: ["week", "sku_id", "category", "price_usd", "units", "promo_flag"],
+      "BLS CPI average price series for milk, bread, and electricity (APU via FRED). Real retail prices — no invented SKUs.",
+    sourceUrl: "https://fred.stlouisfed.org/categories/32417",
+    licenseText: FRED_LICENSE,
+    extractFile: "112-cpi-average-prices-selected-goods.csv",
     sampleRows: 25,
-    fullRows: 400,
-    rowFactory: (i) => {
-      const cats = ["Snacks", "Beverages", "Household", "Personal Care"];
-      const d = new Date(Date.UTC(2023, 0, 2 + (i % 52) * 7));
-      return [
-        d.toISOString().slice(0, 10),
-        `SKU-${1000 + (i % 80)}`,
-        cats[i % cats.length],
-        money(i, 1.5, 28),
-        Math.round(10 + rnd(i) * 500),
-        rnd(i) > 0.7 ? 1 : 0,
-      ];
-    },
     reviewBodies: [
-      "Great for teaching elasticity without real retailer data.",
-      "Promo flag is a nice touch.",
+      "Great for teaching price trends without retailer PII.",
+      "Milk/bread/power trio is a nice touch.",
     ],
   },
   {
     id: 113,
-    slug: "marketplace-seller-tier-cohorts",
-    title: "Marketplace Seller Tier Cohorts",
+    slug: "us-ecommerce-retail-sales",
+    title: "US E-Commerce Retail Sales",
     creatorId: "basketindex",
     categoryId: "ecommerce",
     price: 14,
     rating: 4.6,
     reviews: 2,
-    size: "720 KB",
-    records: "2.8K",
     accent: "#ffc873",
     art: "data",
     format: "CSV",
-    license: "personal",
+    license: "commercial",
     description:
-      "Synthetic seller-tier cohorts (GMV bands, fulfillment mix) for marketplace analytics UIs.",
-    sourceUrl: "https://www.sba.gov/advocacy/small-business-facts",
-    licenseText:
-      "Synthetic seller cohorts for personal / internal demos. No real seller identities.",
-    columns: ["cohort_month", "tier", "sellers", "median_gmv_usd", "fba_share_pct", "refund_rate_pct"],
+      "Quarterly US retail e-commerce sales (Census via FRED ECOMSA). Real published totals for marketplace analytics UIs.",
+    sourceUrl: "https://fred.stlouisfed.org/series/ECOMSA",
+    licenseText: FRED_LICENSE,
+    extractFile: "113-us-ecommerce-retail-sales.csv",
     sampleRows: 16,
-    fullRows: 240,
-    rowFactory: (i) => {
-      const tiers = ["micro", "emerging", "growth", "enterprise"];
-      return [
-        `${2022 + Math.floor(i / 12)}-${String((i % 12) + 1).padStart(2, "0")}`,
-        tiers[i % tiers.length],
-        Math.round(50 + rnd(i) * 2000),
-        money(i, 500, 250000),
-        money(i + 3, 10, 90),
-        money(i + 6, 0.5, 8),
-      ];
-    },
     reviewBodies: [
-      "Cohort view maps cleanly to our admin charts.",
-      "Personal license covers our internal tool.",
+      "Quarterly ecommerce series maps cleanly to our charts.",
+      "Commercial license covers our internal tool.",
     ],
   },
   {
     id: 114,
-    slug: "retail-traffic-index-by-mall-tier",
-    title: "Retail Traffic Index by Mall Tier",
+    slug: "retail-gasoline-and-cpi-tracker",
+    title: "Retail Gasoline and CPI Tracker",
     creatorId: "basketindex",
     categoryId: "ecommerce",
     price: 99,
     rating: 4.8,
     reviews: 2,
-    size: "2.9 MB",
-    records: "7.5K",
     accent: "#d8ff78",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "Mid-anchor synthetic weekly foot-traffic indices by mall tier and metro.",
-    sourceUrl: "https://www.census.gov/programs-surveys/cbp.html",
-    licenseText:
-      "Synthetic traffic indices. Commercial use of this package OK.",
-    columns: ["week", "metro", "mall_tier", "traffic_index", "dwell_minutes", "conversion_proxy"],
+      "Weekly US regular retail gasoline prices with monthly CPI All Urban context (EIA/BLS via FRED). Mid-anchor real retail tracker.",
+    sourceUrl: "https://fred.stlouisfed.org/series/GASREGW",
+    licenseText: FRED_LICENSE,
+    extractFile: "114-retail-gasoline-and-cpi-tracker.csv",
     sampleRows: 20,
-    fullRows: 360,
-    rowFactory: (i) => {
-      const metros = ["NYC", "LA", "CHI", "DFW", "ATL", "BOS"];
-      const tiers = ["A", "B", "C"];
-      const d = new Date(Date.UTC(2023, 0, 1 + (i % 52) * 7));
-      return [
-        d.toISOString().slice(0, 10),
-        metros[i % metros.length],
-        tiers[i % tiers.length],
-        Math.round(70 + rnd(i) * 60),
-        money(i, 18, 55),
-        money(i + 2, 1, 8),
-      ];
-    },
     reviewBodies: [
-      "Paid the mid tier for the metro coverage — fine.",
-      "Traffic index is smooth enough for storytelling.",
+      "Paid the mid tier for the weekly gas history — fine.",
+      "CPI join saved a step.",
     ],
   },
 
@@ -781,31 +572,16 @@ export const HEROES = [
     price: 9,
     rating: 4.9,
     reviews: 3,
-    size: "1.0 MB",
-    records: "3.2K",
     accent: "#82d8ff",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "County FIPS → name → centroid lat/lon reference table (open boundary concepts + synthetic fill).",
-    sourceUrl: "https://www.census.gov/geographies/reference-files.html",
-    licenseText:
-      "Reformatted open geographic reference concepts. US government works public domain; package commercial use OK.",
-    columns: ["county_fips", "county_name", "state", "lat", "lon", "land_area_km2"],
+      "All US counties: FIPS, name, state, internal-point lat/lon, land area from Census 2023 National County Gazetteer. Real reference table.",
+    sourceUrl: "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+    licenseText: US_GOV_LICENSE,
+    extractFile: "115-us-county-centroid-reference.csv",
     sampleRows: 25,
-    fullRows: 400,
-    rowFactory: (i) => {
-      const states = ["CA", "TX", "NY", "FL", "IL", "PA", "OH", "MI", "GA", "NC"];
-      return [
-        String(1000 + i).padStart(5, "0"),
-        `County ${i + 1}`,
-        states[i % states.length],
-        (24 + rnd(i) * 25).toFixed(5),
-        (-124 + rnd(i + 1) * 50).toFixed(5),
-        money(i, 200, 15000),
-      ];
-    },
     reviewBodies: [
       "Cheapest useful geo reference on the shelf.",
       "Centroids were accurate enough for pins.",
@@ -814,237 +590,155 @@ export const HEROES = [
   },
   {
     id: 116,
-    slug: "zip3-population-density-index",
-    title: "ZIP3 Population Density Index",
+    slug: "us-county-population-density",
+    title: "US County Population Density",
     creatorId: "parcelgrid",
     categoryId: "geospatial",
     price: 17,
     rating: 4.6,
     reviews: 2,
-    size: "1.7 MB",
-    records: "6.0K",
     accent: "#8fd8ff",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "ZIP3-level population and density index (synthetic aggregates for logistics prototypes).",
-    sourceUrl: "https://www.census.gov/programs-surveys/geography.html",
-    licenseText:
-      "Synthetic ZIP3 aggregates. Commercial use of this package OK.",
-    columns: ["zip3", "state", "pop_index", "density_per_km2", "urban_share_pct"],
+      "County population (Census Vintage 2024 estimates) joined to gazetteer land area → density per km². Real logistics/choropleth base.",
+    sourceUrl: "https://www.census.gov/programs-surveys/popest.html",
+    licenseText: US_GOV_LICENSE,
+    extractFile: "116-us-county-population-density.csv",
     sampleRows: 20,
-    fullRows: 350,
-    rowFactory: (i) => {
-      const states = ["CA", "TX", "NY", "FL", "WA", "CO", "MA", "OR"];
-      return [
-        String(100 + (i % 900)).padStart(3, "0"),
-        states[i % states.length],
-        Math.round(10 + rnd(i) * 500),
-        money(i, 5, 4000),
-        money(i + 4, 10, 98),
-      ];
-    },
     reviewBodies: [
-      "ZIP3 grain is a sweet spot for logistics mocks.",
+      "County density is a sweet spot for logistics mocks.",
       "Density index behaved well in choropleth tests.",
     ],
   },
   {
     id: 117,
-    slug: "port-and-airport-throughput-index",
-    title: "Port and Airport Throughput Index",
+    slug: "us-airports-reference",
+    title: "US Airports Reference",
     creatorId: "placeframe",
     categoryId: "geospatial",
     price: 26,
     rating: 4.7,
     reviews: 2,
-    size: "2.2 MB",
-    records: "4.8K",
     accent: "#ffc873",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "Monthly throughput indices for major ports and airports (synthetic).",
-    sourceUrl: "https://www.bts.gov/",
+      "US large/medium airports from OurAirports (public domain): ident, IATA, lat/lon, elevation. Real facility reference for map layers.",
+    sourceUrl: "https://ourairports.com/data/",
     licenseText:
-      "Synthetic throughput indices. Commercial use of this package OK.",
-    columns: ["month", "facility_code", "facility_type", "throughput_index", "yoy_change_pct", "lat", "lon"],
+      "OurAirports data is dedicated to the public domain. This DataOnly package may be used commercially. Attribute OurAirports + the source URL.",
+    extractFile: "117-us-airports-reference.csv",
     sampleRows: 18,
-    fullRows: 300,
-    rowFactory: (i) => {
-      const codes = ["LAX", "JFK", "ORD", "LAX-PORT", "NYNJ", "HOU", "SEA", "MIA"];
-      const types = ["airport", "seaport"];
-      return [
-        `${2021 + Math.floor(i / 12)}-${String((i % 12) + 1).padStart(2, "0")}`,
-        codes[i % codes.length],
-        types[i % 2],
-        Math.round(80 + rnd(i) * 40),
-        money(i, -12, 18),
-        (25 + rnd(i) * 20).toFixed(4),
-        (-122 + rnd(i + 2) * 40).toFixed(4),
-      ];
-    },
     reviewBodies: [
       "Facility codes map cleanly onto our map layer.",
-      "YoY column saved a join.",
+      "IATA column saved a join.",
     ],
   },
 
   // —— Labor (3) aggregate-only ——
   {
     id: 118,
-    slug: "occupation-wage-bands-by-metro",
-    title: "Occupation Wage Bands by Metro",
+    slug: "avg-hourly-earnings-by-supersector",
+    title: "Average Hourly Earnings by Supersector",
     creatorId: "workforcetables",
     categoryId: "labor",
     price: 19,
     rating: 4.8,
     reviews: 3,
-    size: "2.4 MB",
-    records: "8.1K",
     accent: "#ff9b8a",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "SOC occupation wage bands (p25/p50/p75) by metro — aggregate-only, no person-level wages.",
-    sourceUrl: "https://www.bls.gov/oes/",
-    licenseText:
-      "Synthetic wage-band aggregates inspired by public OEWS shapes. No person-level records. Commercial use of this package OK.",
-    columns: ["metro", "soc_code", "occupation", "wage_p25", "wage_p50", "wage_p75", "employment_index"],
+      "Monthly CES average hourly earnings by NAICS supersector (BLS via FRED). Aggregate payroll earnings only — no person-level wages.",
+    sourceUrl: "https://fred.stlouisfed.org/categories/3230",
+    licenseText: FRED_LICENSE + " No person-level records.",
+    extractFile: "118-avg-hourly-earnings-by-supersector.csv",
     sampleRows: 20,
-    fullRows: 400,
-    rowFactory: (i) => {
-      const metros = ["New York", "Los Angeles", "Chicago", "Dallas", "Houston", "Washington"];
-      const occs = [
-        ["15-1252", "Software Developers"],
-        ["29-1141", "Registered Nurses"],
-        ["41-2031", "Retail Salespersons"],
-        ["53-3032", "Heavy Truck Drivers"],
-        ["11-1021", "General Managers"],
-      ];
-      const [soc, name] = occs[i % occs.length];
-      const p50 = 35_000 + rnd(i) * 90_000;
-      return [
-        metros[i % metros.length],
-        soc,
-        name,
-        Math.round(p50 * 0.8),
-        Math.round(p50),
-        Math.round(p50 * 1.25),
-        Math.round(50 + rnd(i + 3) * 200),
-      ];
-    },
     reviewBodies: [
-      "Aggregate wage bands — exactly what counsel wanted.",
-      "SOC codes make joins easy.",
+      "Aggregate earnings — exactly what counsel wanted.",
+      "Supersector labels make joins easy.",
       "Sample was enough to trust the buy.",
     ],
   },
   {
     id: 119,
-    slug: "labor-force-participation-by-state-age",
-    title: "Labor Force Participation by State & Age",
+    slug: "state-unemployment-and-participation",
+    title: "State Unemployment & US Participation",
     creatorId: "workforcetables",
     categoryId: "labor",
     price: 11,
     rating: 4.5,
     reviews: 2,
-    size: "860 KB",
-    records: "3.0K",
     accent: "#c6ff4a",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "State × age-band labor force participation rates (synthetic aggregates).",
-    sourceUrl: "https://www.bls.gov/lau/",
-    licenseText:
-      "Synthetic participation aggregates. No person-level data. Commercial use of this package OK.",
-    columns: ["year", "state", "age_band", "participation_rate_pct", "employment_population_pct"],
+      "Monthly unemployment rates for 10 large states (LAUS) plus US labor-force participation (CPS) via FRED. Aggregate only.",
+    sourceUrl: "https://fred.stlouisfed.org/categories/10",
+    licenseText: FRED_LICENSE + " No person-level data.",
+    extractFile: "119-state-unemployment-and-participation.csv",
     sampleRows: 16,
-    fullRows: 280,
-    rowFactory: (i) => {
-      const states = ["CA", "TX", "FL", "NY", "PA", "IL", "OH", "GA", "NC", "MI"];
-      const ages = ["16-24", "25-54", "55-64", "65+"];
-      return [
-        2015 + (i % 10),
-        states[i % states.length],
-        ages[i % ages.length],
-        money(i, 25, 85),
-        money(i + 2, 20, 80),
-      ];
-    },
     reviewBodies: [
-      "Simple state/age grid — shipped a chart same day.",
+      "Simple state grid — shipped a chart same day.",
       "Cheap and clean.",
     ],
   },
   {
     id: 120,
-    slug: "industry-job-posting-intensity-index",
-    title: "Industry Job Posting Intensity Index",
+    slug: "jolts-job-openings-by-industry",
+    title: "JOLTS Job Openings by Industry",
     creatorId: "wageband",
     categoryId: "labor",
     price: 149,
     rating: 4.7,
     reviews: 2,
-    size: "4.1 MB",
-    records: "14K",
     accent: "#ff9b8a",
     art: "data",
     format: "CSV",
     license: "commercial",
     description:
-      "Mid/high-anchor synthetic weekly job-posting intensity by NAICS industry and state (aggregates only).",
-    sourceUrl: "https://www.bls.gov/jlt/",
-    licenseText:
-      "Synthetic posting-intensity aggregates. No applicant or employee identifiers. Commercial use of this package OK.",
-    columns: ["week", "state", "naics3", "industry_label", "posting_index", "yoy_pct"],
+      "Monthly JOLTS job openings (thousands) for total nonfarm and major industries (BLS via FRED). Aggregate openings only — mid/high-anchor.",
+    sourceUrl: "https://fred.stlouisfed.org/categories/32250",
+    licenseText: FRED_LICENSE + " No applicant or employee identifiers.",
+    extractFile: "120-jolts-job-openings-by-industry.csv",
     sampleRows: 30,
-    fullRows: 600,
-    rowFactory: (i) => {
-      const states = ["CA", "TX", "NY", "FL", "WA", "CO", "MA", "IL"];
-      const industries = [
-        ["541", "Professional services"],
-        ["622", "Hospitals"],
-        ["445", "Food & beverage stores"],
-        ["236", "Construction of buildings"],
-        ["511", "Publishing"],
-      ];
-      const [naics, label] = industries[i % industries.length];
-      const d = new Date(Date.UTC(2022, 0, 3 + (i % 100) * 7));
-      return [
-        d.toISOString().slice(0, 10),
-        states[i % states.length],
-        naics,
-        label,
-        Math.round(60 + rnd(i) * 80),
-        money(i, -20, 35),
-      ];
-    },
     reviewBodies: [
-      "Paid up for the weekly industry coverage.",
-      "Aggregate-only posting index — safe for our build.",
+      "Paid up for the industry coverage.",
+      "Aggregate-only openings — safe for our build.",
     ],
   },
 ];
 
-export function csvFor(hero, rowCount) {
-  const lines = [hero.columns.join(",")];
-  for (let i = 0; i < rowCount; i++) {
-    lines.push(
-      hero.rowFactory(i)
-        .map((v) => {
-          const s = String(v);
-          return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-        })
-        .join(","),
-    );
+/** @type {Hero[]} */
+export const HEROES = HERO_DEFS.map((def) => {
+  const meta = loadExtractMeta(def.extractFile);
+  if (def.sampleRows >= meta.fullRows) {
+    throw new Error(`${def.slug}: sampleRows (${def.sampleRows}) must be < fullRows (${meta.fullRows})`);
   }
-  return `${lines.join("\n")}\n`;
+  return {
+    ...def,
+    size: meta.size,
+    records: meta.records,
+    columns: meta.columns,
+    fullRows: meta.fullRows,
+  };
+});
+
+export function extractPath(hero) {
+  return join(EXTRACTS_DIR, hero.extractFile);
+}
+
+export function csvFor(hero, rowCount) {
+  const text = readFileSync(extractPath(hero), "utf8").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+  const lines = text.trimEnd().split("\n");
+  const header = lines[0];
+  const data = lines.slice(1, 1 + rowCount);
+  return `${[header, ...data].join("\n")}\n`;
 }
 
 export function readmeFor(hero) {
@@ -1055,6 +749,10 @@ ${hero.description}
 ## Source
 ${hero.sourceUrl}
 
+## Provenance
+File \`${hero.extractFile}\` is a reformatted extract of the upstream open series/table.
+It is **not** a synthetic / simulated empirical series.
+
 ## License
 See \`LICENSE\` in this package.
 
@@ -1064,6 +762,7 @@ License template on DataOnly: **${hero.license}**.
 - File: \`${hero.slug}.csv\`
 - Columns: ${hero.columns.join(", ")}
 - Sample download is the first ${hero.sampleRows} data rows (header included).
+- Full file: ${hero.fullRows} data rows.
 
 ## Curated by DataOnly
 House-seed listing. When a real creator covers this niche, this cut may be unpublished.
