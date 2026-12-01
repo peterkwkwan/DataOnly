@@ -16,14 +16,15 @@ export function Logo() {
 }
 
 export function Art({ type }: { type: string }) {
+  const kind = (type ?? "").trim() || "data";
   return (
-    <div className={`data-art ${type}`}>
+    <div className={`data-art ${kind}`}>
       <div className="art-grid" />
       <span className="orb orb-one" />
       <span className="orb orb-two" />
       <span className="art-line line-one" />
       <span className="art-line line-two" />
-      <span className="art-label">DO / {type.toUpperCase()}</span>
+      <span className="art-label">DO / {kind.toUpperCase()}</span>
     </div>
   );
 }

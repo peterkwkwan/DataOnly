@@ -22,6 +22,9 @@ export const catalog: CatalogRepository = mockCatalog;
  *
  * Always request-dynamic: without this, Explore/Creators/etc. prerender at build and
  * Vercel CDN keeps serving that snapshot after SQL seeds land in Supabase.
+ *
+ * Callers on dynamic segments must NOT export generateStaticParams (especially empty
+ * mock lists): SSG + connection() on on-demand paths → DYNAMIC_SERVER_USAGE → 500.
  */
 export async function getCatalog(): Promise<AsyncCatalogRepository> {
   await connection();

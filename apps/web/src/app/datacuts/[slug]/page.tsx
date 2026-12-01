@@ -5,28 +5,39 @@ import { Suspense } from "react";
 import { DatacutCard } from "@/components/datacut-card";
 import { DatacutDetailClient } from "@/components/datacut-detail-client";
 import { Icon } from "@/components/icons";
-import { catalog as mockCatalog, getCatalog } from "@/lib/catalog";
+import { getCatalog } from "@/lib/catalog";
 
 type Props = { params: Promise<{ slug: string }> };
 
-export async function generateStaticParams() {
-  return mockCatalog.getDatacuts().map((c) => ({ slug: c.slug }));
-}
+/**
+ * Do not export generateStaticParams here. getCatalog() awaits connection()
+ * (request-dynamic). An empty/mock generateStaticParams marks the segment SSG;
+ * on-demand paths then throw DYNAMIC_SERVER_USAGE → production 500 for every slug.
+ */
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const catalog = await getCatalog();
-  const cut = await catalog.getDatacutBySlug(slug);
-  return {
-    title: cut?.title ?? "Datacut",
-    description: cut?.description,
-  };
+  try {
+    const cut = await catalog.getDatacutBySlug(slug);
+    return {
+      title: cut?.title ?? "Datacut",
+      description: cut?.description,
+    };
+  } catch {
+    return { title: "Datacut" };
+  }
 }
 
 export default async function DatacutDetailPage({ params }: Props) {
   const { slug } = await params;
   const catalog = await getCatalog();
-  const cut = await catalog.getDatacutBySlug(slug);
+  let cut;
+  try {
+    cut = await catalog.getDatacutBySlug(slug);
+  } catch {
+    notFound();
+  }
   if (!cut) notFound();
   const creators = await catalog.getCreators();
   const categories = await catalog.getCategories();

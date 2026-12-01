@@ -167,10 +167,18 @@ export function createSupabaseCatalog(client: SupabaseClient): AsyncCatalogRepos
         .eq("slug", slug)
         .eq("status", "published")
         .maybeSingle();
-      if (error) throw error;
+      // Missing / malformed embed → treat as absent (page → notFound), not 500.
+      if (error) {
+        if (error.code === "PGRST116") return undefined;
+        throw error;
+      }
       if (!data) return undefined;
-      const [cut] = await mapDatacutRows([data as DatacutRow]);
-      return cut;
+      try {
+        const [cut] = await mapDatacutRows([data as DatacutRow]);
+        return cut;
+      } catch {
+        return undefined;
+      }
     },
 
     async getPopularDatacuts(limit = 4) {

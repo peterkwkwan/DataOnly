@@ -2,25 +2,35 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ExploreCategoryPills } from "@/components/explore-category-pills";
 import { ExploreResults } from "@/components/explore-results";
-import { catalog as mockCatalog, getCatalog } from "@/lib/catalog";
+import { getCatalog } from "@/lib/catalog";
 
 type Props = { params: Promise<{ slug: string }> };
 
-export async function generateStaticParams() {
-  return mockCatalog.getCategories().map((c) => ({ slug: c.slug }));
-}
+/**
+ * No generateStaticParams — getCatalog() uses connection(); SSG + on-demand
+ * paths hit DYNAMIC_SERVER_USAGE (same failure mode as /datacuts/[slug]).
+ */
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const catalog = await getCatalog();
-  const category = await catalog.getCategoryBySlug(slug);
-  return { title: category?.name ?? "Category" };
+  try {
+    const category = await catalog.getCategoryBySlug(slug);
+    return { title: category?.name ?? "Category" };
+  } catch {
+    return { title: "Category" };
+  }
 }
 
 export default async function CategoryPage({ params }: Props) {
   const { slug } = await params;
   const catalog = await getCatalog();
-  const category = await catalog.getCategoryBySlug(slug);
+  let category;
+  try {
+    category = await catalog.getCategoryBySlug(slug);
+  } catch {
+    notFound();
+  }
   if (!category) notFound();
 
   const categories = await catalog.getCategories();

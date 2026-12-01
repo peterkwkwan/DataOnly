@@ -7,25 +7,35 @@ import { DatacutCard } from "@/components/datacut-card";
 import { FollowButton } from "@/components/follow-button";
 import { Icon } from "@/components/icons";
 import { ReportButton } from "@/components/report-button";
-import { catalog as mockCatalog, getCatalog } from "@/lib/catalog";
+import { getCatalog } from "@/lib/catalog";
 
 type Props = { params: Promise<{ slug: string }> };
 
-export async function generateStaticParams() {
-  return mockCatalog.getCreators().map((c) => ({ slug: c.slug }));
-}
+/**
+ * Do not export generateStaticParams here — same DYNAMIC_SERVER_USAGE trap as
+ * /datacuts/[slug] once getCatalog() awaits connection() and mock creators are empty.
+ */
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const catalog = await getCatalog();
-  const creator = await catalog.getCreatorBySlug(slug);
-  return { title: creator?.name ?? "Creator" };
+  try {
+    const creator = await catalog.getCreatorBySlug(slug);
+    return { title: creator?.name ?? "Creator" };
+  } catch {
+    return { title: "Creator" };
+  }
 }
 
 export default async function CreatorStorefrontPage({ params }: Props) {
   const { slug } = await params;
   const catalog = await getCatalog();
-  const creator = await catalog.getCreatorBySlug(slug);
+  let creator;
+  try {
+    creator = await catalog.getCreatorBySlug(slug);
+  } catch {
+    notFound();
+  }
   if (!creator) notFound();
 
   const cuts = await catalog.getDatacuts({ creatorId: creator.id });
@@ -36,6 +46,8 @@ export default async function CreatorStorefrontPage({ params }: Props) {
           (rated.reduce((sum, c) => sum + c.rating, 0) / rated.length) * 100,
         ) / 100
       : null;
+  const specialty = (creator.specialty ?? "").trim() || "Creator";
+  const bio = (creator.bio ?? "").trim();
 
   return (
     <section className="page-view creators-view">
@@ -58,7 +70,7 @@ export default async function CreatorStorefrontPage({ params }: Props) {
       </div>
       <article className="creator-store" style={{ maxWidth: 720, marginBottom: 40 }}>
         <div className="store-cover cover-1">
-          <span>DATAONLY / {creator.specialty.toUpperCase()}</span>
+          <span>DATAONLY / {specialty.toUpperCase()}</span>
           <div className="cover-shape" />
         </div>
         <div className="store-body">
@@ -82,8 +94,8 @@ export default async function CreatorStorefrontPage({ params }: Props) {
               <span className="curated-badge">{CURATED_BY_DATAONLY}</span>
             ) : null}
           </h2>
-          <p>{creator.specialty} · Steam-like shop for expert-curated datacuts.</p>
-          {creator.bio.trim() ? <p>{creator.bio}</p> : null}
+          <p>{specialty} · Steam-like shop for expert-curated datacuts.</p>
+          {bio ? <p>{bio}</p> : null}
           <div className="store-stats">
             <span>
               <b>{creator.cuts}</b> Datacuts
