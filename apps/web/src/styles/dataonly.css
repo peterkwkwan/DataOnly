@@ -1285,6 +1285,15 @@
   color: white;
   border-color: var(--ink);
 }
+.explore-results-pending {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 35px 0 25px;
+  min-height: 180px;
+  color: var(--muted);
+  font-size: 14px;
+}
 .results-header {
   display: flex;
   justify-content: space-between;

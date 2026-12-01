@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { ExploreCategoryPills } from "@/components/explore-category-pills";
 import { ExploreResults } from "@/components/explore-results";
 import { getCatalog } from "@/lib/catalog";
 
@@ -22,17 +22,9 @@ export default async function ExplorePage() {
           project.
         </p>
       </div>
-      <div className="filter-row">
-        <Link className="active" href="/explore">
-          All data
-        </Link>
-        {categories.map((category) => (
-          <Link key={category.id} href={`/explore/${category.slug}`}>
-            {category.name}
-          </Link>
-        ))}
-      </div>
-      <ExploreResults cuts={cuts} heading="Datacuts" />
+      <ExploreCategoryPills categories={categories}>
+        <ExploreResults cuts={cuts} heading="Datacuts" />
+      </ExploreCategoryPills>
     </section>
   );
 }

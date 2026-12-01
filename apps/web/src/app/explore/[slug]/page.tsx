@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ExploreCategoryPills } from "@/components/explore-category-pills";
 import { ExploreResults } from "@/components/explore-results";
 import { catalog as mockCatalog, getCatalog } from "@/lib/catalog";
 
@@ -34,19 +34,9 @@ export default async function CategoryPage({ params }: Props) {
         <h1>{category.name} data.</h1>
         <p>{category.blurb}</p>
       </div>
-      <div className="filter-row">
-        <Link href="/explore">All data</Link>
-        {categories.map((item) => (
-          <Link
-            key={item.id}
-            href={`/explore/${item.slug}`}
-            className={item.id === category.id ? "active" : undefined}
-          >
-            {item.name}
-          </Link>
-        ))}
-      </div>
-      <ExploreResults cuts={cuts} heading={category.name} />
+      <ExploreCategoryPills categories={categories}>
+        <ExploreResults cuts={cuts} heading={category.name} />
+      </ExploreCategoryPills>
     </section>
   );
 }
